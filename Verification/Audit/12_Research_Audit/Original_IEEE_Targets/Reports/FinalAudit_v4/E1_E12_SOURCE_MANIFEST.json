@@ -1,0 +1,75 @@
+{
+  "entries": [
+    {
+      "experiment": "E01",
+      "path": "DMSFA_Experiments/Experiment_01/Reports/Current_v4_From_E12/E1_V4_VALIDATION_REPORT.md",
+      "sha256": "cb77d3b95dd36ddf410110b5689ca72bc96ab70898bb71288ed5395ecfa4cbee"
+    },
+    {
+      "experiment": "E02",
+      "path": "DMSFA_Experiments/Experiment_02/Reports/FedFeRe_SameProtocol_MLP/FEDFERE_SAMEPROTOCOL_REPORT.md",
+      "sha256": "ea1a0ca9be639e20646bf42c4204ca8b99d734643f54121a2fa4d2aff13547ab"
+    },
+    {
+      "experiment": "E03",
+      "path": "DMSFA_Experiments/Experiment_03/Results/FeasibilityGrid_v4/Aggregate_5Seeds/E3_FIVESEED_FEASIBILITY_REPORT.md",
+      "sha256": "062f5a65c8607014f9fa54e6468a882ecfe0588a841acc7c8b16c36c90f18b4d"
+    },
+    {
+      "experiment": "E04",
+      "path": "DMSFA_Experiments/Experiment_04/Reports/ResourceProfiles_v4/E4_FIVESEED_REPORT.md",
+      "sha256": "56e110aded8321b38e00f744f2887302357249d52c577543a01a5d9a5ae8fe83"
+    },
+    {
+      "experiment": "E05",
+      "path": "DMSFA_Experiments/Experiment_05/Reports/ControlledRisk_v4/E5_FIVESEED_REPORT.md",
+      "sha256": "9bf4e2a62f427c8f8e972a0a77834aa093aaca57fdbac3a18bb6c5f4e4f85deb"
+    },
+    {
+      "experiment": "E06",
+      "path": "DMSFA_Experiments/Experiment_06/Reports/ControlledShock_v4/E6_SHOCK_REPORT.md",
+      "sha256": "8704b1c9b4ce7e57aa36fbe3c78c3b03b383a0faec7af0dde80d53612be4c232"
+    },
+    {
+      "experiment": "E07",
+      "path": "DMSFA_Experiments/Experiment_07/Reports/BinaryMulticlass_v4/E7_FIVESEED_REPORT.md",
+      "sha256": "874cac3bf1f70cea1f02ff0ac9a8463d29de39e4a27ce1933c354f989f5f1d0e"
+    },
+    {
+      "experiment": "E08",
+      "path": "DMSFA_Experiments/Experiment_08/Reports/IID_nonIID_v4/E8_FIVESEED_REPORT.md",
+      "sha256": "2b8dfcac4c0e06d2723a649158dfff6a6b8624a73be64fc69645392a259e5abc"
+    },
+    {
+      "experiment": "E09",
+      "path": "DMSFA_Experiments/Experiment_09/Reports/E12_v4_Supporting/E9_SUPPORTING_REPORT.md",
+      "sha256": "83e85b2c5700bdaf682077e1f6093e34f82b9f6807a7bba93f7abdc0e7519593"
+    },
+    {
+      "experiment": "E10",
+      "path": "DMSFA_Experiments/Experiment_10/Reports/Scalability_v4/E10_SCALABILITY_REPORT.md",
+      "sha256": "2441d77a58d05864ec62c2356c453b5567eacd9a8341cdbb352f7c7a8cedebe4"
+    },
+    {
+      "experiment": "E11",
+      "path": "DMSFA_Experiments/Experiment_11/Reports/FinalEvidence_Audit_v4/E11_FINAL_EVIDENCE_AUDIT.md",
+      "sha256": "2f451f5beff62cc4277bec4ea8e2be3bfea8f519c83923e3ad0fadf9d49fb912"
+    },
+    {
+      "experiment": "E12",
+      "path": "DMSFA_Experiments/Experiment_12/Reports/ControlledAblation_v4/E12_5r_3e_cand12_seeds42-123-456-789-2026.md",
+      "sha256": "6eab77c98540abf46863ee153a14397017b60fe6c11e92fbd4a682dc56633130"
+    }
+  ],
+  "e12": {
+    "csv": "DMSFA_Experiments/Experiment_12/Reports/ControlledAblation_v4/E12_5r_3e_cand12_seeds42-123-456-789-2026.csv",
+    "found": true,
+    "complete": true,
+    "rows": 30,
+    "missing_arms": [],
+    "unexpected_arms": []
+  },
+  "e9_operator_report_found": true,
+  "audit_mode": "local read-only report audit",
+  "held_out_test_access": false
+}

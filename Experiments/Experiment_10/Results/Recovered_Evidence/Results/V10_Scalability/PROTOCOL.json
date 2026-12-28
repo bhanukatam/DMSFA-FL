@@ -1,0 +1,30 @@
+{
+  "scope": "E10: 5/10/20 simulated clients; fixed total dataset, merged/split original assignments, original profile schedule replicated at 20. Serial CPU, inspected AUDIT, not independent TEST.",
+  "seeds": [
+    42,
+    123,
+    456,
+    789,
+    2026
+  ],
+  "client_counts": [
+    5,
+    10,
+    20
+  ],
+  "rounds": 60,
+  "epochs": 3,
+  "batch": 512,
+  "screen": 768,
+  "steps": 3,
+  "sample_sha256": "794527b70aaec75f6b8e5ab83298fbdaeec9706e881eb16de325ff7be80ce63c",
+  "partition_sha256": "ad8c611167fc885a591aff3040124548128d9e8fc7f85b2ec49570177261ef1c",
+  "preprocessing_sha256": "46064ea5e8d09aca3599e0352a15e7824c81e729ad73882dbc23e5671c51bcf8",
+  "sources": {
+    "DMSFA_NewData_MultiBudgetRobust_v3.py": "571b9c6f9950728d8a6e9fab5d50423b3a91608c4d162712055c6cc9cc0c06ac",
+    "DMSFA_NewData_TightBudget_v9.py": "57eb82a8254698a8161ed7fb2112f872b93b14497dcbc4f0f145403b854ea11c",
+    "DMSFA_NewData_FixedCountRepair_v10.py": "f5fcff8c98493da35a3eaa104be3a66b715f91b5b6c253c49a0c509fc77a2723",
+    "DMSFA_NewData_MatchedBaselines_v7.py": "29b8a7c89ce025766a5c726edadea04fb497e3de5ecccdd73c3627a2771831bc"
+  },
+  "script_sha256": "254876bf292e826be94e77aa14ee14b0326eaded5a6fa306e9bea0ac1608f03f"
+}

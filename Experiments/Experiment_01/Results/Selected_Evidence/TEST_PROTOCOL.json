@@ -1,0 +1,76 @@
+{
+  "scope": "One-shot held-out Gotham binary evaluation, fixed natural-prevalence 2% packet\nsample, five predeclared training seeds, all arms and three fixed phase-5 profiles.\nNo training, recalibration, mask changes, best-head selection or TEST feedback.\nTest label inventory was inspected before training. Group-disjoint, not campaign-independent.\n",
+  "seeds": [
+    42,
+    123,
+    456,
+    789,
+    2026
+  ],
+  "sample_fraction": 0.02,
+  "sample_seed": 20261119,
+  "sampling": "independent Bernoulli sample of rows before label filtering, same sample for all arms and seeds",
+  "phase": 5,
+  "mixed_groups": [
+    "iotsim-ip-camera-museum",
+    "iotsim-ip-camera-street"
+  ],
+  "benign_groups": [
+    "iotsim-combined-cycle-tls",
+    "iotsim-predictive-maintenance",
+    "iotsim-stream-consumer"
+  ],
+  "unknown": "exclude from binary calculation; inventory and sampled counts reported",
+  "overlap": "exclude sampled projected packet identities shared with prepared FIT/LOCAL_SELECT/EXTERNAL_DEV; report exclusions; no dedup within test so packet frequency preserved",
+  "features": [
+    "frame.len",
+    "ip.flags",
+    "ip.ttl",
+    "ip.proto",
+    "tcp.srcport",
+    "tcp.dstport",
+    "tcp.flags",
+    "tcp.window_size_value",
+    "tcp.window_size_scalefactor",
+    "tcp.pdu.size",
+    "udp.srcport",
+    "udp.dstport"
+  ],
+  "prep_manifest_sha256": "219248a29a77a214b606d466d1d035535fff002278288e58e981654a42ebe53d",
+  "frozen_manifest_sha256": {
+    "42": "89463c11ada755f5159f58053715ee1b42b5973c48dfa6c2e2f5d9b721cf770d",
+    "123": "9ac90cbf5c2c288d8e7648d1ddb7dffa4ea6bb07919caa01cb83e5471c6c5033",
+    "456": "7e3a0a8f749207142b3f4695b3bcc8953376f3c93441f431189b54b92f671423",
+    "789": "1f4ba19822ca1929cd1fc2816b2695ff0931a81130e9892c6f69d67b1f1cdef7",
+    "2026": "6fb92a2c27130a43330d29d4d4283ade3ce5d5ceb88bd949c993a4272f677c16"
+  },
+  "script_sha256": "0d4e6d1ad52f5ae3bed7e54c902273a44b7e965dcfc5de4e8e599a4163288856",
+  "test_files": [
+    "iotsim-combined-cycle-tls-1.csv",
+    "iotsim-combined-cycle-tls-2.csv",
+    "iotsim-combined-cycle-tls-3.csv",
+    "iotsim-combined-cycle-tls-4.csv",
+    "iotsim-combined-cycle-tls-5.csv",
+    "iotsim-ip-camera-museum-1.csv",
+    "iotsim-ip-camera-museum-2.csv",
+    "iotsim-ip-camera-street-1.csv",
+    "iotsim-ip-camera-street-2.csv",
+    "iotsim-predictive-maintenance-1.csv",
+    "iotsim-predictive-maintenance-10.csv",
+    "iotsim-predictive-maintenance-11.csv",
+    "iotsim-predictive-maintenance-12.csv",
+    "iotsim-predictive-maintenance-13.csv",
+    "iotsim-predictive-maintenance-14.csv",
+    "iotsim-predictive-maintenance-15.csv",
+    "iotsim-predictive-maintenance-2.csv",
+    "iotsim-predictive-maintenance-3.csv",
+    "iotsim-predictive-maintenance-4.csv",
+    "iotsim-predictive-maintenance-5.csv",
+    "iotsim-predictive-maintenance-6.csv",
+    "iotsim-predictive-maintenance-7.csv",
+    "iotsim-predictive-maintenance-8.csv",
+    "iotsim-predictive-maintenance-9.csv",
+    "iotsim-stream-consumer-1.csv",
+    "iotsim-stream-consumer-2.csv"
+  ]
+}

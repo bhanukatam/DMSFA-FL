@@ -1,0 +1,36 @@
+{
+  "scope": "DEV-only follow-up to Automatic_Resource.py. E2: equal absolute quality\nthresholds, bounded subset search with each method's frozen original mask as\nstarting universe. Report infeasible search outcomes and paired costs ONLY on\ncommon successful cases. E4: host headroom and compact CPU calibration, five\nprespecified synthetic service demands relative to measured full model capacity.\nNo feature count prescribed as resource budget; no actual concurrent stress load,\nphysical bandwidth/energy certificate, training changes or AUDIT/TEST scores.\n",
+  "experiment": 2,
+  "seeds": [
+    42,
+    123,
+    456,
+    789,
+    2026
+  ],
+  "targets": [
+    0.54,
+    0.57,
+    0.6,
+    0.63,
+    0.66
+  ],
+  "demand_multipliers": [
+    0.125,
+    0.25,
+    0.5,
+    1.0,
+    1.5
+  ],
+  "profile_fractions": {
+    "R1": 0.25,
+    "R2": 0.5,
+    "R3": 0.75,
+    "R4": 1.0
+  },
+  "concurrent_clients": 10,
+  "threads": 4,
+  "repeats": 7,
+  "platform": "macOS-26.6.2-arm64-arm-64bit-Mach-O",
+  "script_sha": "a140ae6af3a3c4b0201bb06b1cef25dc47c22557e1511fcdcc068894bb71bb97"
+}

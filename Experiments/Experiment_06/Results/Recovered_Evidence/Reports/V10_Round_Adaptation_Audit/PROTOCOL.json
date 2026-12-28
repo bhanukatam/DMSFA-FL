@@ -1,0 +1,35 @@
+{
+  "scope": "E6 read-only training-trajectory audit. Dynamic V9 training underlying V10\nversus previously retrained E12 No_dynamic control (fixed mask per client).\nUses logged DEV metrics, no data or checkpoint loaded; no new AUDIT/TEST.\nScheduled changes recur every round; report immediate response, not invented\nrecovery delay. Candidate counts and round time are overhead proxies, not\nisolated selection time or physical switching overhead.\n",
+  "seeds": [
+    42,
+    123,
+    456,
+    789,
+    2026
+  ],
+  "source_sha256": {
+    "DMSFA_Experiments/Experiment_12/Results/NewData_TightBudget_v9/seed42_60r/DMSFA_V9_TightBudget/CLIENT_ROUNDS.csv": "951f34f5a41f387a859b8a4247a4afbaa86faa9795a6bdd7c34e83a14e4e475d",
+    "DMSFA_Experiments/Experiment_12/Results/NewData_TightBudget_v9/seed42_60r/DMSFA_V9_TightBudget/ROUNDS.csv": "226f67c97d0a0049c9d9531d4ab206d0f97a8c2a1904eda21c6e74f3babd7fbe",
+    "DMSFA_Experiments/Experiment_12/Results/V10_Component_Ablation/No_dynamic/seed42/V9/CLIENT_ROUNDS.csv": "b37c8503c91d028a990a033cf0afece6b5a5752f04f5848d71f51f54a2cee9a2",
+    "DMSFA_Experiments/Experiment_12/Results/V10_Component_Ablation/No_dynamic/seed42/V9/ROUNDS.csv": "fd50561f0998d34b48b397f9a2e49e1a76793ef149ae3fdd452a2d9dacdda803",
+    "DMSFA_Experiments/Experiment_02/Results/V10_FiveSeed_Replication/seed123/V9/CLIENT_ROUNDS.csv": "011667e12af988db7c14b5fae0802d4b7632045b7c9ef599ae2b06b4eebe72ae",
+    "DMSFA_Experiments/Experiment_02/Results/V10_FiveSeed_Replication/seed123/V9/ROUNDS.csv": "3ee95b1dfc27e6cf3f8307670f2ff911a2686e0bce5f233c5be79d8cc8256289",
+    "DMSFA_Experiments/Experiment_12/Results/V10_Component_Ablation/No_dynamic/seed123/V9/CLIENT_ROUNDS.csv": "ffe548108c066b649283ba1eccb6af515fedb48815b048e31e56d86f450cde3a",
+    "DMSFA_Experiments/Experiment_12/Results/V10_Component_Ablation/No_dynamic/seed123/V9/ROUNDS.csv": "22695c1fcb6a3aea182fd1e5ceccf3e48faa96c2356abdb4a2fcfdd88381e2e8",
+    "DMSFA_Experiments/Experiment_02/Results/V10_FiveSeed_Replication/seed456/V9/CLIENT_ROUNDS.csv": "d1800af2740c0f181306fd385ac8c7f42d31bf34c3dc09ec3b1fec442d133b71",
+    "DMSFA_Experiments/Experiment_02/Results/V10_FiveSeed_Replication/seed456/V9/ROUNDS.csv": "fd08ea2a10b66adb7cb690addd09e3adcec4080ed7978f60fca4dfdab9f02a3f",
+    "DMSFA_Experiments/Experiment_12/Results/V10_Component_Ablation/No_dynamic/seed456/V9/CLIENT_ROUNDS.csv": "f49b89f654493f4f709d84fbdc333c62233ba1c82f359ae6e3cb0296004856d9",
+    "DMSFA_Experiments/Experiment_12/Results/V10_Component_Ablation/No_dynamic/seed456/V9/ROUNDS.csv": "b2a566c85d1d8541342c83a77fc280f9caa7bb7563003cb856e94fb1d49624d0",
+    "DMSFA_Experiments/Experiment_02/Results/V10_FiveSeed_Replication/seed789/V9/CLIENT_ROUNDS.csv": "78e4c875955032a9a4c3037f9a6cc4f07eb0840255ad963803bcb49033d3b658",
+    "DMSFA_Experiments/Experiment_02/Results/V10_FiveSeed_Replication/seed789/V9/ROUNDS.csv": "7677c72e8cfbdad6bed20dedcc1fa50ed7796020cbcb3cda2b2b213093ed1cfe",
+    "DMSFA_Experiments/Experiment_12/Results/V10_Component_Ablation/No_dynamic/seed789/V9/CLIENT_ROUNDS.csv": "064789d0fa4ed66f1f4d5312625f36860168f361fd784d3eccb7415359ee6cc7",
+    "DMSFA_Experiments/Experiment_12/Results/V10_Component_Ablation/No_dynamic/seed789/V9/ROUNDS.csv": "355fa4d55d5d5aefb9347be26fa6f869b3e8a168b92eaf701d8107a3aefb0d60",
+    "DMSFA_Experiments/Experiment_02/Results/V10_FiveSeed_Replication/seed2026/V9/CLIENT_ROUNDS.csv": "1bc2413012a7bc77ac1244a593f466393e6678b83b102f72bc8d698c239ee2b7",
+    "DMSFA_Experiments/Experiment_02/Results/V10_FiveSeed_Replication/seed2026/V9/ROUNDS.csv": "3e486dc9fc5c243a8fe35041a879e16c5ff0fc63e93f1e39178d7a800b337610",
+    "DMSFA_Experiments/Experiment_12/Results/V10_Component_Ablation/No_dynamic/seed2026/V9/CLIENT_ROUNDS.csv": "16c2861c12881b74db6065b12f55b2786d2963af1ba3b5ae590820422f8d1ec2",
+    "DMSFA_Experiments/Experiment_12/Results/V10_Component_Ablation/No_dynamic/seed2026/V9/ROUNDS.csv": "27af518aeae076ce81187379ccca50a069b99e0251e20359dc2489670575565a"
+  },
+  "script_sha256": "d8f421c5ec745a146e25301f7bfe2ef92e409d4c0f9ffdd19f0393756bc9f5f2",
+  "rounds": 60,
+  "clients": 10
+}

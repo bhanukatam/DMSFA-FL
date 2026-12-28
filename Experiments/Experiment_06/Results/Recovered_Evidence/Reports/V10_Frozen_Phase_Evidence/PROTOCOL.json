@@ -1,0 +1,50 @@
+{
+  "scope": "Frozen V10 exploratory E3-E6 evaluation. No training; no independent TEST.\nE3: bounded candidate sufficiency, not proof of global optimality.\nE4: feature-count caps (unit proxy, not physical CPU/RAM/bandwidth).\nE5: controlled q sweep, fixed original final cap and model; not training-level ablation.\nE6: actual V9 training logs (V10 is a post-training repair) and frozen V10 deployment\nphase replay against a static minimum-cap mask. Not a no-shock retraining experiment.\nAll new candidates locked using FIT rankings and DEV scores before AUDIT evaluation.\n",
+  "seeds": [
+    42,
+    123,
+    456,
+    789,
+    2026
+  ],
+  "sample_sha256": "794527b70aaec75f6b8e5ab83298fbdaeec9706e881eb16de325ff7be80ce63c",
+  "grid": [
+    6,
+    10,
+    15,
+    20,
+    25,
+    30,
+    39
+  ],
+  "risk_targets": [
+    0.54,
+    0.57,
+    0.6,
+    0.63,
+    0.66
+  ],
+  "files": {
+    "DMSFA_Experiments/00_IEEE_Targets/Reports/OriginalCSVVolumeGate_v2/seed42/SAMPLED_RECORDS.npz": "794527b70aaec75f6b8e5ab83298fbdaeec9706e881eb16de325ff7be80ce63c",
+    "DMSFA_Experiments/Experiment_12/Results/NewData_MultiBudgetRobust_v3/seed42_60r/PARTITIONS.npz": "ad8c611167fc885a591aff3040124548128d9e8fc7f85b2ec49570177261ef1c",
+    "DMSFA_Experiments/Experiment_12/Results/NewData_MultiBudgetRobust_v3/seed42_60r/PREPROCESSING.npz": "46064ea5e8d09aca3599e0352a15e7824c81e729ad73882dbc23e5671c51bcf8",
+    "/Users/bhanukatam/Downloads/DMSFA_V10_E3_E6_Frozen_Evaluation.py": "98682b1d24dcfb9158cb0d3ee84db1aa008dad587779ceb361f3ea00e0002b39",
+    "/Users/bhanukatam/Downloads/DMSFA_NewData_MultiBudgetRobust_v3.py": "571b9c6f9950728d8a6e9fab5d50423b3a91608c4d162712055c6cc9cc0c06ac",
+    "/Users/bhanukatam/Downloads/DMSFA_NewData_TightBudget_v9.py": "57eb82a8254698a8161ed7fb2112f872b93b14497dcbc4f0f145403b854ea11c",
+    "DMSFA_Experiments/Experiment_02/Results/NewData_FixedCountRepair_v10/seed42_60r/ALL_COMPARISONS.csv": "9863d76242c839688a77d62489d2a6e6821d64ae7fa9c7a121a5b2fcd73de1a0",
+    "DMSFA_Experiments/Experiment_02/Results/NewData_FixedCountRepair_v10/seed42_60r/FINAL.pt": "c6dada6922068e6a159c5a2f672b2f1b9cac29675b85cd9e6c58b04ca2790647",
+    "DMSFA_Experiments/Experiment_12/Results/NewData_TightBudget_v9/seed42_60r/DMSFA_V9_TightBudget/CLIENT_ROUNDS.csv": "951f34f5a41f387a859b8a4247a4afbaa86faa9795a6bdd7c34e83a14e4e475d",
+    "DMSFA_Experiments/Experiment_02/Results/V10_FiveSeed_Replication/seed123/V10/ALL_COMPARISONS.csv": "42245ce839b75d640ce7a9d3d703a201f0e802efd4b16ec47ec6e1ea05a46cca",
+    "DMSFA_Experiments/Experiment_02/Results/V10_FiveSeed_Replication/seed123/V10/FINAL.pt": "9755a56ab34b3915845b0fdc4eaaa383c8d493cd2c1a10a4feaeb71ef7af53ca",
+    "DMSFA_Experiments/Experiment_02/Results/V10_FiveSeed_Replication/seed123/V9/CLIENT_ROUNDS.csv": "011667e12af988db7c14b5fae0802d4b7632045b7c9ef599ae2b06b4eebe72ae",
+    "DMSFA_Experiments/Experiment_02/Results/V10_FiveSeed_Replication/seed456/V10/ALL_COMPARISONS.csv": "0f1b9d162106297faee87559804e1c2026fe2adbacbd478aa096c961397db1e7",
+    "DMSFA_Experiments/Experiment_02/Results/V10_FiveSeed_Replication/seed456/V10/FINAL.pt": "eadc8d42e48e5d360caa1e4b8d9459e0ae8262541ced38d3e4a32d5dd12bed0d",
+    "DMSFA_Experiments/Experiment_02/Results/V10_FiveSeed_Replication/seed456/V9/CLIENT_ROUNDS.csv": "d1800af2740c0f181306fd385ac8c7f42d31bf34c3dc09ec3b1fec442d133b71",
+    "DMSFA_Experiments/Experiment_02/Results/V10_FiveSeed_Replication/seed789/V10/ALL_COMPARISONS.csv": "ed7595408952ab1f760b158bb34e1ef6f849f397a7bf81c3a77295e7093dbbe3",
+    "DMSFA_Experiments/Experiment_02/Results/V10_FiveSeed_Replication/seed789/V10/FINAL.pt": "1ca608e2800c9a75acaf367ff9490a8308032c4544528daba1dee790c6d88977",
+    "DMSFA_Experiments/Experiment_02/Results/V10_FiveSeed_Replication/seed789/V9/CLIENT_ROUNDS.csv": "78e4c875955032a9a4c3037f9a6cc4f07eb0840255ad963803bcb49033d3b658",
+    "DMSFA_Experiments/Experiment_02/Results/V10_FiveSeed_Replication/seed2026/V10/ALL_COMPARISONS.csv": "f9c1fe5afd525298620172bceb581c174339e7ac234ea274677312fe75f19049",
+    "DMSFA_Experiments/Experiment_02/Results/V10_FiveSeed_Replication/seed2026/V10/FINAL.pt": "acc1beeeb5fd3a2b1dfd6ed5ab758623cf9f85a020aada060208fbb1677d9c06",
+    "DMSFA_Experiments/Experiment_02/Results/V10_FiveSeed_Replication/seed2026/V9/CLIENT_ROUNDS.csv": "1bc2413012a7bc77ac1244a593f466393e6678b83b102f72bc8d698c239ee2b7"
+  }
+}

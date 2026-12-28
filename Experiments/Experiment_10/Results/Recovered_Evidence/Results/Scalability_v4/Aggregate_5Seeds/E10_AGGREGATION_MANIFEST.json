@@ -1,0 +1,36 @@
+{
+  "requested_seeds": [
+    42,
+    123,
+    456,
+    789,
+    2026
+  ],
+  "client_counts": [
+    5,
+    10,
+    20
+  ],
+  "rounds": 2,
+  "epochs": 2,
+  "candidate_trainings": 6,
+  "alpha": 0.3,
+  "complete_seed_groups": [
+    42,
+    123,
+    456,
+    789,
+    2026
+  ],
+  "missing_arms": [],
+  "reused_e8_10client_arms": [
+    {
+      "seed": 42,
+      "clients": 10,
+      "path": "DMSFA_Experiments/Experiment_08/Results/IID_nonIID_v4/seed42_2r_2e_cand6_alpha0.3_clients10/noniid"
+    }
+  ],
+  "validation_only": true,
+  "test_access": false,
+  "protocol": "original v4 E12 selector via unchanged E8 nonIID FL engine"
+}

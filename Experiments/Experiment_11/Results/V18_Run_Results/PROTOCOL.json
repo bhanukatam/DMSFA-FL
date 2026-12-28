@@ -1,0 +1,16 @@
+{
+  "scope": "Targeted DEV pilot: replay saved V16 trace and masks; only when cap == 6,\nsearch wider equal-cardinality swaps using a deterministic local FIT screen.\nConfirm a bounded shortlist on DEV alongside the original mask. No extra\noptimizer steps, no changes to model, risk policy, aggregation or admission.\nExtra selection overhead measured. Frozen mask replay outside tight cases is a\ncontrolled diagnostic, not fully adaptive retraining or independent test.\n",
+  "seeds": [
+    42,
+    123,
+    456,
+    789,
+    2026
+  ],
+  "beam": 2,
+  "depth": 2,
+  "fit_screen": 1024,
+  "dev_shortlist_max": 9,
+  "trace_sha": "742e95ce5062cec88192cb34d737c685f1415478bcb92fc77edb924ae2f11ac4",
+  "script_sha": "1095e80ed9fe7aadd35603f6b3d0eac388372225e92f186bcdb72fc342869aa0"
+}

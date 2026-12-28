@@ -1,0 +1,70 @@
+{
+  "experiment_name": "E1 TRIAL \u2014 PDF 2 Eq. (6) quality target and resource-feasible fallback (NOT PREVIOUS E1 RESULT)",
+  "dataset": "CICIoT2023",
+  "label_column": "Label",
+  "seeds": [
+    42,
+    123,
+    456,
+    789,
+    2026
+  ],
+  "num_clients": 10,
+  "federated_rounds": 5,
+  "local_epochs": 3,
+  "batch_size": 512,
+  "learning_rate": 0.001,
+  "hidden_units": 128,
+  "input_features": 39,
+  "baseline_feature_budget": 20,
+  "minimum_dmsfa_features": 6,
+  "maximum_dmsfa_features": 39,
+  "local_validation_fraction": 0.2,
+  "quality_policy": {
+    "minimum": 0.5,
+    "maximum": 0.7,
+    "description": "PDF 2 Eq. (6) absolute quality target F_min + risk*(F_max-F_min); official experiment E5 uses 0.50 + 0.20*risk"
+  },
+  "resource_weights": {
+    "cpu": 0.35,
+    "memory": 0.25,
+    "energy": 0.2,
+    "bandwidth": 0.2
+  },
+  "torch_device": "mps",
+  "torch_num_threads": 2,
+  "methods": [
+    "Full-Feature",
+    "Mutual Information",
+    "Random Forest Importance",
+    "DMSFA-FL"
+  ],
+  "measurement": {
+    "measure_cpu": true,
+    "measure_peak_ram": true,
+    "measure_training_time": true,
+    "measure_inference_latency": true,
+    "measure_feature_selection_time": true,
+    "measure_aggregation_time": true,
+    "measure_serialized_payload_bytes": true
+  },
+  "notes": [
+    "E1 only: exactly four methods: Full-Feature, Mutual Information, Random Forest Importance, DMSFA-FL.",
+    "Common MLP selected using five-seed validation-only tuning: 128 hidden units, 3 local epochs, standard Cross-Entropy.",
+    "The first three methods use sample-weighted FedAvg; DMSFA-FL uses mask-aware sample-weighted aggregation.",
+    "DMSFA scans bounded MI-ranked nested prefixes; this is an approximate search and does not prove a globally minimum feature subset.",
+    "Resource and risk profiles are deterministic simulated controller inputs; feature cost is a heuristic proxy, not physical telemetry.",
+    "The selector diagnostic mode loads train, validation and client files only; it does not open test.csv.",
+    "The held-out test set is reserved for final evaluation after the selector diagnostic and configuration are frozen.",
+    "Serialized payload size is an estimate, not actual network traffic.",
+    "The accepted candidate training update is reused as the client FL update; failed candidate confirmations are charged to feature-selection overhead.",
+    "Selector v2 is a bounded two-stage approximation; it does not guarantee a globally minimum sufficient subset.",
+    "Separate experimental trial. The previous E1 results are untouched.",
+    "No over-budget full-feature fallback. Quality-deficient budget-feasible masks are explicitly logged; if fewer than Kmin resource-feasible features exist, the client skips its update.",
+    "This selector is a bounded MI-prefix heuristic, not a guarantee of a global minimum.",
+    "Use selector diagnostic before performing a full trial; all test results require fresh execution and must not be mixed with previous E1 branch."
+  ],
+  "candidate_evaluation_budget": 24,
+  "output_subdir": "e1_eq18_trial",
+  "candidate_confirmation_budget": 3
+}

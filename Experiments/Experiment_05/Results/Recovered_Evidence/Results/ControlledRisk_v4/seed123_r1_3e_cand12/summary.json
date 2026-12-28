@@ -1,0 +1,42 @@
+{
+  "seed": 123,
+  "complete": true,
+  "clients": 10,
+  "risks": [
+    {
+      "risk": 0.2,
+      "required_quality": 0.54,
+      "clients": 10,
+      "mean_selected_features": 30.3,
+      "mean_cert_macro_f1": 0.42343474897074856,
+      "worst_cert_macro_f1": 0.3370097831886938,
+      "quality_successes": 0,
+      "resource_violations": 0
+    },
+    {
+      "risk": 0.5,
+      "required_quality": 0.6,
+      "clients": 10,
+      "mean_selected_features": 30.3,
+      "mean_cert_macro_f1": 0.42343474897074856,
+      "worst_cert_macro_f1": 0.3370097831886938,
+      "quality_successes": 0,
+      "resource_violations": 0
+    },
+    {
+      "risk": 0.8,
+      "required_quality": 0.6599999999999999,
+      "clients": 10,
+      "mean_selected_features": 30.3,
+      "mean_cert_macro_f1": 0.42343474897074856,
+      "worst_cert_macro_f1": 0.3370097831886938,
+      "quality_successes": 0,
+      "resource_violations": 0
+    }
+  ],
+  "mask_changes": 0,
+  "mask_transitions": 20,
+  "shared_candidate_trainings_total": 117,
+  "wall_seconds": 136.86861737503204,
+  "scope": "validation only, single fixed initial global model, independent client certification; no FL aggregation"
+}

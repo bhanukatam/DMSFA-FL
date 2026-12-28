@@ -1,0 +1,3 @@
+arm,post_dev_f1,quality_pass_pct,min_round_admitted_f1,mean_features,admission_pct,optimizer_steps,violations
+V16_replay,0.6001432402622973,46.6,0.4902242554074882,26.91914893617021,94.0,16014.0,0.0
+V18_search,0.6016095058238007,46.8,0.5069673656591901,26.91914893617021,94.0,16014.0,0.0

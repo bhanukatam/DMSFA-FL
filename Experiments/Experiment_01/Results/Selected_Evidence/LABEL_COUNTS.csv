@@ -1,0 +1,52 @@
+file,group,label,population,sampled,retained
+iotsim-combined-cycle-tls-1.csv,iotsim-combined-cycle-tls,Benign,1944,29,29
+iotsim-combined-cycle-tls-2.csv,iotsim-combined-cycle-tls,Benign,1944,34,34
+iotsim-combined-cycle-tls-3.csv,iotsim-combined-cycle-tls,Benign,1944,38,38
+iotsim-combined-cycle-tls-4.csv,iotsim-combined-cycle-tls,Benign,1944,45,45
+iotsim-combined-cycle-tls-5.csv,iotsim-combined-cycle-tls,Benign,1944,36,36
+iotsim-ip-camera-museum-1.csv,iotsim-ip-camera-museum,Benign,4523684,90043,90043
+iotsim-ip-camera-museum-1.csv,iotsim-ip-camera-museum,Telnet Brute Force,23938,490,490
+iotsim-ip-camera-museum-1.csv,iotsim-ip-camera-museum,TCP Scan,21135,433,433
+iotsim-ip-camera-museum-1.csv,iotsim-ip-camera-museum,Ingress Tool Transfer,108,3,3
+iotsim-ip-camera-museum-1.csv,iotsim-ip-camera-museum,Mirai C&C Communication,358,10,10
+iotsim-ip-camera-museum-1.csv,iotsim-ip-camera-museum,Mirai UDP Flooding,2483127,49883,49883
+iotsim-ip-camera-museum-1.csv,iotsim-ip-camera-museum,Mirai TCP Flooding,1717202,34293,34293
+iotsim-ip-camera-museum-1.csv,iotsim-ip-camera-museum,Mirai GRE Flooding,1632012,32694,32694
+iotsim-ip-camera-museum-1.csv,iotsim-ip-camera-museum,Merlin C&C Communication,9766,183,183
+iotsim-ip-camera-museum-1.csv,iotsim-ip-camera-museum,Merlin ICMP Flooding,10011,216,216
+iotsim-ip-camera-museum-1.csv,iotsim-ip-camera-museum,Merlin UDP Flooding,5000,100,100
+iotsim-ip-camera-museum-1.csv,iotsim-ip-camera-museum,Merlin TCP Flooding,20000,423,423
+iotsim-ip-camera-museum-1.csv,iotsim-ip-camera-museum,Unknown,856,13,0
+iotsim-ip-camera-museum-2.csv,iotsim-ip-camera-museum,Benign,1232612,25041,25041
+iotsim-ip-camera-street-1.csv,iotsim-ip-camera-street,Benign,3838991,76560,76560
+iotsim-ip-camera-street-1.csv,iotsim-ip-camera-street,Telnet Brute Force,25246,494,494
+iotsim-ip-camera-street-1.csv,iotsim-ip-camera-street,TCP Scan,111856,2183,2183
+iotsim-ip-camera-street-1.csv,iotsim-ip-camera-street,Ingress Tool Transfer,3702,78,78
+iotsim-ip-camera-street-1.csv,iotsim-ip-camera-street,File Download,1231,24,24
+iotsim-ip-camera-street-1.csv,iotsim-ip-camera-street,C&C Communication,90,0,0
+iotsim-ip-camera-street-1.csv,iotsim-ip-camera-street,Reporting,74,5,5
+iotsim-ip-camera-street-1.csv,iotsim-ip-camera-street,Mirai UDP Flooding,513996,10463,10463
+iotsim-ip-camera-street-1.csv,iotsim-ip-camera-street,Mirai TCP Flooding,572700,11554,11554
+iotsim-ip-camera-street-1.csv,iotsim-ip-camera-street,Mirai GRE Flooding,365587,7390,7390
+iotsim-ip-camera-street-1.csv,iotsim-ip-camera-street,Merlin ICMP Flooding,10011,213,213
+iotsim-ip-camera-street-1.csv,iotsim-ip-camera-street,Merlin UDP Flooding,4996,103,103
+iotsim-ip-camera-street-1.csv,iotsim-ip-camera-street,Merlin TCP Flooding,20000,413,413
+iotsim-ip-camera-street-1.csv,iotsim-ip-camera-street,Unknown,857,18,0
+iotsim-ip-camera-street-2.csv,iotsim-ip-camera-street,Benign,783243,15710,15710
+iotsim-predictive-maintenance-1.csv,iotsim-predictive-maintenance,Benign,137502,2849,2849
+iotsim-predictive-maintenance-10.csv,iotsim-predictive-maintenance,Benign,13720,271,271
+iotsim-predictive-maintenance-11.csv,iotsim-predictive-maintenance,Benign,22001,446,446
+iotsim-predictive-maintenance-12.csv,iotsim-predictive-maintenance,Benign,22016,466,466
+iotsim-predictive-maintenance-13.csv,iotsim-predictive-maintenance,Benign,22011,439,439
+iotsim-predictive-maintenance-14.csv,iotsim-predictive-maintenance,Benign,21997,444,444
+iotsim-predictive-maintenance-15.csv,iotsim-predictive-maintenance,Benign,22021,398,398
+iotsim-predictive-maintenance-2.csv,iotsim-predictive-maintenance,Benign,13722,263,263
+iotsim-predictive-maintenance-3.csv,iotsim-predictive-maintenance,Benign,13726,267,267
+iotsim-predictive-maintenance-4.csv,iotsim-predictive-maintenance,Benign,13726,283,283
+iotsim-predictive-maintenance-5.csv,iotsim-predictive-maintenance,Benign,13710,300,300
+iotsim-predictive-maintenance-6.csv,iotsim-predictive-maintenance,Benign,13726,246,246
+iotsim-predictive-maintenance-7.csv,iotsim-predictive-maintenance,Benign,13724,255,255
+iotsim-predictive-maintenance-8.csv,iotsim-predictive-maintenance,Benign,13721,256,256
+iotsim-predictive-maintenance-9.csv,iotsim-predictive-maintenance,Benign,13711,243,243
+iotsim-stream-consumer-1.csv,iotsim-stream-consumer,Benign,465094,9284,9284
+iotsim-stream-consumer-2.csv,iotsim-stream-consumer,Benign,465335,9178,9178

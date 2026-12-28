@@ -1,0 +1,16 @@
+,mean_across_seeds
+tight_cases,3.0
+changed_masks,3.0
+search_total_seconds,0.8626520332880319
+search_mean_seconds,0.28755067776267723
+fit_candidates_mean,672.4666666666666
+dev_candidates_mean,9.0
+v16_replay_round_seconds,20.982682466413827
+v18_round_seconds,21.213434866210445
+observed_round_time_delta_seconds,0.23075239979662002
+observed_round_time_delta_pct,1.5155408439395832
+search_share_of_v18_round_time_pct,4.066423304695004
+v16_tight_post_f1,0.24245223226091955
+v18_tight_post_f1,0.2883760577779368
+v16_tight_quality_pass,0.0
+v18_tight_quality_pass,0.0

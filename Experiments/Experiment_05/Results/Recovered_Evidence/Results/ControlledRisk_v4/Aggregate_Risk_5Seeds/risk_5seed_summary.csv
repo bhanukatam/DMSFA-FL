@@ -1,0 +1,4 @@
+risk,seeds,client_cases,mean_features,mean_cert_macro_f1,quality_successes,resource_violations,mean_target
+0.2,5,50,29.9,0.4174665792627734,0,0,0.54
+0.5,5,50,29.9,0.4174665792627734,0,0,0.6
+0.8,5,50,29.9,0.4174665792627734,0,0,0.6599999999999998

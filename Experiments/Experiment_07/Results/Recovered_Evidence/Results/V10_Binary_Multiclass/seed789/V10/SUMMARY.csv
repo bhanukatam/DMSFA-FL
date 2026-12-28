@@ -1,0 +1,3 @@
+method,final_mean_f1,final_worst_f1,final_passes,final_mean_features,all_phase_mean_f1,worst_phase_mean_f1,all_phase_passes,every_phase_clients,budget_violations
+DMSFA_V9_saved,0.6701620381776595,0.6270240205791359,10,9.5,0.6715800842560549,0.6666899673792693,47,8,0
+DMSFA_V10_repair,0.6930537959115528,0.58413833969245,10,9.5,0.6919553711719678,0.6852431944376169,47,8,0

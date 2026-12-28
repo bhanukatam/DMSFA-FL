@@ -1,0 +1,222 @@
+[
+  {
+    "client": 0,
+    "unique_candidate_trainings": 12,
+    "full_reference_training_seconds": 1.4070188329787925,
+    "total_shared_training_seconds": 12.194621163071133,
+    "mask_changes": [
+      {
+        "risk_from": 0.2,
+        "risk_to": 0.5,
+        "features_added": 0,
+        "features_removed": 0,
+        "mask_changed": false
+      },
+      {
+        "risk_from": 0.5,
+        "risk_to": 0.8,
+        "features_added": 0,
+        "features_removed": 0,
+        "mask_changed": false
+      }
+    ]
+  },
+  {
+    "client": 1,
+    "unique_candidate_trainings": 12,
+    "full_reference_training_seconds": 1.0580158330267295,
+    "total_shared_training_seconds": 13.225174955907278,
+    "mask_changes": [
+      {
+        "risk_from": 0.2,
+        "risk_to": 0.5,
+        "features_added": 0,
+        "features_removed": 0,
+        "mask_changed": false
+      },
+      {
+        "risk_from": 0.5,
+        "risk_to": 0.8,
+        "features_added": 0,
+        "features_removed": 0,
+        "mask_changed": false
+      }
+    ]
+  },
+  {
+    "client": 2,
+    "unique_candidate_trainings": 12,
+    "full_reference_training_seconds": 1.1729495419422165,
+    "total_shared_training_seconds": 13.56755537679419,
+    "mask_changes": [
+      {
+        "risk_from": 0.2,
+        "risk_to": 0.5,
+        "features_added": 0,
+        "features_removed": 0,
+        "mask_changed": false
+      },
+      {
+        "risk_from": 0.5,
+        "risk_to": 0.8,
+        "features_added": 0,
+        "features_removed": 0,
+        "mask_changed": false
+      }
+    ]
+  },
+  {
+    "client": 3,
+    "unique_candidate_trainings": 12,
+    "full_reference_training_seconds": 1.1521119159879163,
+    "total_shared_training_seconds": 13.25073320895899,
+    "mask_changes": [
+      {
+        "risk_from": 0.2,
+        "risk_to": 0.5,
+        "features_added": 0,
+        "features_removed": 0,
+        "mask_changed": false
+      },
+      {
+        "risk_from": 0.5,
+        "risk_to": 0.8,
+        "features_added": 0,
+        "features_removed": 0,
+        "mask_changed": false
+      }
+    ]
+  },
+  {
+    "client": 4,
+    "unique_candidate_trainings": 12,
+    "full_reference_training_seconds": 1.1167354999342933,
+    "total_shared_training_seconds": 12.953376956051216,
+    "mask_changes": [
+      {
+        "risk_from": 0.2,
+        "risk_to": 0.5,
+        "features_added": 0,
+        "features_removed": 0,
+        "mask_changed": false
+      },
+      {
+        "risk_from": 0.5,
+        "risk_to": 0.8,
+        "features_added": 0,
+        "features_removed": 0,
+        "mask_changed": false
+      }
+    ]
+  },
+  {
+    "client": 5,
+    "unique_candidate_trainings": 12,
+    "full_reference_training_seconds": 1.1237071249634027,
+    "total_shared_training_seconds": 12.287064998992719,
+    "mask_changes": [
+      {
+        "risk_from": 0.2,
+        "risk_to": 0.5,
+        "features_added": 0,
+        "features_removed": 0,
+        "mask_changed": false
+      },
+      {
+        "risk_from": 0.5,
+        "risk_to": 0.8,
+        "features_added": 0,
+        "features_removed": 0,
+        "mask_changed": false
+      }
+    ]
+  },
+  {
+    "client": 6,
+    "unique_candidate_trainings": 12,
+    "full_reference_training_seconds": 1.1902036670362577,
+    "total_shared_training_seconds": 13.892292751930654,
+    "mask_changes": [
+      {
+        "risk_from": 0.2,
+        "risk_to": 0.5,
+        "features_added": 0,
+        "features_removed": 0,
+        "mask_changed": false
+      },
+      {
+        "risk_from": 0.5,
+        "risk_to": 0.8,
+        "features_added": 0,
+        "features_removed": 0,
+        "mask_changed": false
+      }
+    ]
+  },
+  {
+    "client": 7,
+    "unique_candidate_trainings": 12,
+    "full_reference_training_seconds": 0.6617967078927904,
+    "total_shared_training_seconds": 7.305946832173504,
+    "mask_changes": [
+      {
+        "risk_from": 0.2,
+        "risk_to": 0.5,
+        "features_added": 0,
+        "features_removed": 0,
+        "mask_changed": false
+      },
+      {
+        "risk_from": 0.5,
+        "risk_to": 0.8,
+        "features_added": 0,
+        "features_removed": 0,
+        "mask_changed": false
+      }
+    ]
+  },
+  {
+    "client": 8,
+    "unique_candidate_trainings": 10,
+    "full_reference_training_seconds": 0.8040814580162987,
+    "total_shared_training_seconds": 7.963724124012515,
+    "mask_changes": [
+      {
+        "risk_from": 0.2,
+        "risk_to": 0.5,
+        "features_added": 0,
+        "features_removed": 0,
+        "mask_changed": false
+      },
+      {
+        "risk_from": 0.5,
+        "risk_to": 0.8,
+        "features_added": 0,
+        "features_removed": 0,
+        "mask_changed": false
+      }
+    ]
+  },
+  {
+    "client": 9,
+    "unique_candidate_trainings": 12,
+    "full_reference_training_seconds": 1.1554920410271734,
+    "total_shared_training_seconds": 13.691899624885991,
+    "mask_changes": [
+      {
+        "risk_from": 0.2,
+        "risk_to": 0.5,
+        "features_added": 0,
+        "features_removed": 0,
+        "mask_changed": false
+      },
+      {
+        "risk_from": 0.5,
+        "risk_to": 0.8,
+        "features_added": 0,
+        "features_removed": 0,
+        "mask_changed": false
+      }
+    ]
+  }
+]

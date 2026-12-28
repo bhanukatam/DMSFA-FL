@@ -1,0 +1,1621 @@
+seed,arm,profile,group,label,n,correct,correct_rate
+42,DMSFA_Gotham_V10style,0,iotsim-combined-cycle-tls,Benign,182,174,0.9560439560439561
+42,DMSFA_Gotham_V10style,0,iotsim-ip-camera-museum,Benign,115084,2170,0.018855792290848425
+42,DMSFA_Gotham_V10style,0,iotsim-ip-camera-museum,Ingress Tool Transfer,3,3,1.0
+42,DMSFA_Gotham_V10style,0,iotsim-ip-camera-museum,Merlin C&C Communication,183,181,0.9890710382513661
+42,DMSFA_Gotham_V10style,0,iotsim-ip-camera-museum,Merlin ICMP Flooding,216,216,1.0
+42,DMSFA_Gotham_V10style,0,iotsim-ip-camera-museum,Merlin TCP Flooding,423,423,1.0
+42,DMSFA_Gotham_V10style,0,iotsim-ip-camera-museum,Merlin UDP Flooding,100,100,1.0
+42,DMSFA_Gotham_V10style,0,iotsim-ip-camera-museum,Mirai C&C Communication,10,10,1.0
+42,DMSFA_Gotham_V10style,0,iotsim-ip-camera-museum,Mirai GRE Flooding,32694,32694,1.0
+42,DMSFA_Gotham_V10style,0,iotsim-ip-camera-museum,Mirai TCP Flooding,34293,34293,1.0
+42,DMSFA_Gotham_V10style,0,iotsim-ip-camera-museum,Mirai UDP Flooding,49883,33267,0.6669005472806366
+42,DMSFA_Gotham_V10style,0,iotsim-ip-camera-museum,TCP Scan,433,433,1.0
+42,DMSFA_Gotham_V10style,0,iotsim-ip-camera-museum,Telnet Brute Force,490,490,1.0
+42,DMSFA_Gotham_V10style,0,iotsim-ip-camera-street,Benign,92270,2574,0.027896391026335753
+42,DMSFA_Gotham_V10style,0,iotsim-ip-camera-street,File Download,24,24,1.0
+42,DMSFA_Gotham_V10style,0,iotsim-ip-camera-street,Ingress Tool Transfer,78,78,1.0
+42,DMSFA_Gotham_V10style,0,iotsim-ip-camera-street,Merlin ICMP Flooding,213,213,1.0
+42,DMSFA_Gotham_V10style,0,iotsim-ip-camera-street,Merlin TCP Flooding,413,413,1.0
+42,DMSFA_Gotham_V10style,0,iotsim-ip-camera-street,Merlin UDP Flooding,103,103,1.0
+42,DMSFA_Gotham_V10style,0,iotsim-ip-camera-street,Mirai GRE Flooding,7390,7390,1.0
+42,DMSFA_Gotham_V10style,0,iotsim-ip-camera-street,Mirai TCP Flooding,11554,11554,1.0
+42,DMSFA_Gotham_V10style,0,iotsim-ip-camera-street,Mirai UDP Flooding,10463,6755,0.6456083341297907
+42,DMSFA_Gotham_V10style,0,iotsim-ip-camera-street,Reporting,5,5,1.0
+42,DMSFA_Gotham_V10style,0,iotsim-ip-camera-street,TCP Scan,2183,2183,1.0
+42,DMSFA_Gotham_V10style,0,iotsim-ip-camera-street,Telnet Brute Force,494,493,0.9979757085020243
+42,DMSFA_Gotham_V10style,0,iotsim-predictive-maintenance,Benign,7426,4396,0.5919741448963103
+42,DMSFA_Gotham_V10style,0,iotsim-stream-consumer,Benign,18462,978,0.052973675658108545
+42,DMSFA_Gotham_V10style,1,iotsim-combined-cycle-tls,Benign,182,174,0.9560439560439561
+42,DMSFA_Gotham_V10style,1,iotsim-ip-camera-museum,Benign,115084,84264,0.7321956136387334
+42,DMSFA_Gotham_V10style,1,iotsim-ip-camera-museum,Ingress Tool Transfer,3,3,1.0
+42,DMSFA_Gotham_V10style,1,iotsim-ip-camera-museum,Merlin C&C Communication,183,183,1.0
+42,DMSFA_Gotham_V10style,1,iotsim-ip-camera-museum,Merlin ICMP Flooding,216,216,1.0
+42,DMSFA_Gotham_V10style,1,iotsim-ip-camera-museum,Merlin TCP Flooding,423,423,1.0
+42,DMSFA_Gotham_V10style,1,iotsim-ip-camera-museum,Merlin UDP Flooding,100,100,1.0
+42,DMSFA_Gotham_V10style,1,iotsim-ip-camera-museum,Mirai C&C Communication,10,10,1.0
+42,DMSFA_Gotham_V10style,1,iotsim-ip-camera-museum,Mirai GRE Flooding,32694,32024,0.9795069431700006
+42,DMSFA_Gotham_V10style,1,iotsim-ip-camera-museum,Mirai TCP Flooding,34293,34293,1.0
+42,DMSFA_Gotham_V10style,1,iotsim-ip-camera-museum,Mirai UDP Flooding,49883,33267,0.6669005472806366
+42,DMSFA_Gotham_V10style,1,iotsim-ip-camera-museum,TCP Scan,433,433,1.0
+42,DMSFA_Gotham_V10style,1,iotsim-ip-camera-museum,Telnet Brute Force,490,490,1.0
+42,DMSFA_Gotham_V10style,1,iotsim-ip-camera-street,Benign,92270,88501,0.9591524872656335
+42,DMSFA_Gotham_V10style,1,iotsim-ip-camera-street,File Download,24,24,1.0
+42,DMSFA_Gotham_V10style,1,iotsim-ip-camera-street,Ingress Tool Transfer,78,78,1.0
+42,DMSFA_Gotham_V10style,1,iotsim-ip-camera-street,Merlin ICMP Flooding,213,213,1.0
+42,DMSFA_Gotham_V10style,1,iotsim-ip-camera-street,Merlin TCP Flooding,413,413,1.0
+42,DMSFA_Gotham_V10style,1,iotsim-ip-camera-street,Merlin UDP Flooding,103,103,1.0
+42,DMSFA_Gotham_V10style,1,iotsim-ip-camera-street,Mirai GRE Flooding,7390,7390,1.0
+42,DMSFA_Gotham_V10style,1,iotsim-ip-camera-street,Mirai TCP Flooding,11554,11554,1.0
+42,DMSFA_Gotham_V10style,1,iotsim-ip-camera-street,Mirai UDP Flooding,10463,6755,0.6456083341297907
+42,DMSFA_Gotham_V10style,1,iotsim-ip-camera-street,Reporting,5,5,1.0
+42,DMSFA_Gotham_V10style,1,iotsim-ip-camera-street,TCP Scan,2183,2183,1.0
+42,DMSFA_Gotham_V10style,1,iotsim-ip-camera-street,Telnet Brute Force,494,494,1.0
+42,DMSFA_Gotham_V10style,1,iotsim-predictive-maintenance,Benign,7426,1835,0.2471047670347428
+42,DMSFA_Gotham_V10style,1,iotsim-stream-consumer,Benign,18462,18417,0.9975625609359766
+42,DMSFA_Gotham_V10style,2,iotsim-combined-cycle-tls,Benign,182,162,0.8901098901098901
+42,DMSFA_Gotham_V10style,2,iotsim-ip-camera-museum,Benign,115084,788,0.006847172500086893
+42,DMSFA_Gotham_V10style,2,iotsim-ip-camera-museum,Ingress Tool Transfer,3,3,1.0
+42,DMSFA_Gotham_V10style,2,iotsim-ip-camera-museum,Merlin C&C Communication,183,183,1.0
+42,DMSFA_Gotham_V10style,2,iotsim-ip-camera-museum,Merlin ICMP Flooding,216,216,1.0
+42,DMSFA_Gotham_V10style,2,iotsim-ip-camera-museum,Merlin TCP Flooding,423,423,1.0
+42,DMSFA_Gotham_V10style,2,iotsim-ip-camera-museum,Merlin UDP Flooding,100,100,1.0
+42,DMSFA_Gotham_V10style,2,iotsim-ip-camera-museum,Mirai C&C Communication,10,10,1.0
+42,DMSFA_Gotham_V10style,2,iotsim-ip-camera-museum,Mirai GRE Flooding,32694,32694,1.0
+42,DMSFA_Gotham_V10style,2,iotsim-ip-camera-museum,Mirai TCP Flooding,34293,34293,1.0
+42,DMSFA_Gotham_V10style,2,iotsim-ip-camera-museum,Mirai UDP Flooding,49883,33267,0.6669005472806366
+42,DMSFA_Gotham_V10style,2,iotsim-ip-camera-museum,TCP Scan,433,433,1.0
+42,DMSFA_Gotham_V10style,2,iotsim-ip-camera-museum,Telnet Brute Force,490,490,1.0
+42,DMSFA_Gotham_V10style,2,iotsim-ip-camera-street,Benign,92270,726,0.00786821285358188
+42,DMSFA_Gotham_V10style,2,iotsim-ip-camera-street,File Download,24,24,1.0
+42,DMSFA_Gotham_V10style,2,iotsim-ip-camera-street,Ingress Tool Transfer,78,78,1.0
+42,DMSFA_Gotham_V10style,2,iotsim-ip-camera-street,Merlin ICMP Flooding,213,213,1.0
+42,DMSFA_Gotham_V10style,2,iotsim-ip-camera-street,Merlin TCP Flooding,413,413,1.0
+42,DMSFA_Gotham_V10style,2,iotsim-ip-camera-street,Merlin UDP Flooding,103,103,1.0
+42,DMSFA_Gotham_V10style,2,iotsim-ip-camera-street,Mirai GRE Flooding,7390,7390,1.0
+42,DMSFA_Gotham_V10style,2,iotsim-ip-camera-street,Mirai TCP Flooding,11554,11554,1.0
+42,DMSFA_Gotham_V10style,2,iotsim-ip-camera-street,Mirai UDP Flooding,10463,6755,0.6456083341297907
+42,DMSFA_Gotham_V10style,2,iotsim-ip-camera-street,Reporting,5,5,1.0
+42,DMSFA_Gotham_V10style,2,iotsim-ip-camera-street,TCP Scan,2183,2183,1.0
+42,DMSFA_Gotham_V10style,2,iotsim-ip-camera-street,Telnet Brute Force,494,494,1.0
+42,DMSFA_Gotham_V10style,2,iotsim-predictive-maintenance,Benign,7426,1791,0.24117963910584433
+42,DMSFA_Gotham_V10style,2,iotsim-stream-consumer,Benign,18462,523,0.028328458455205287
+42,Dense_FedAvg,0,iotsim-combined-cycle-tls,Benign,182,175,0.9615384615384616
+42,Dense_FedAvg,0,iotsim-ip-camera-museum,Benign,115084,1510,0.013120850856765493
+42,Dense_FedAvg,0,iotsim-ip-camera-museum,Ingress Tool Transfer,3,3,1.0
+42,Dense_FedAvg,0,iotsim-ip-camera-museum,Merlin C&C Communication,183,183,1.0
+42,Dense_FedAvg,0,iotsim-ip-camera-museum,Merlin ICMP Flooding,216,216,1.0
+42,Dense_FedAvg,0,iotsim-ip-camera-museum,Merlin TCP Flooding,423,423,1.0
+42,Dense_FedAvg,0,iotsim-ip-camera-museum,Merlin UDP Flooding,100,100,1.0
+42,Dense_FedAvg,0,iotsim-ip-camera-museum,Mirai C&C Communication,10,10,1.0
+42,Dense_FedAvg,0,iotsim-ip-camera-museum,Mirai GRE Flooding,32694,32694,1.0
+42,Dense_FedAvg,0,iotsim-ip-camera-museum,Mirai TCP Flooding,34293,34293,1.0
+42,Dense_FedAvg,0,iotsim-ip-camera-museum,Mirai UDP Flooding,49883,33267,0.6669005472806366
+42,Dense_FedAvg,0,iotsim-ip-camera-museum,TCP Scan,433,433,1.0
+42,Dense_FedAvg,0,iotsim-ip-camera-museum,Telnet Brute Force,490,490,1.0
+42,Dense_FedAvg,0,iotsim-ip-camera-street,Benign,92270,1466,0.01588815432968462
+42,Dense_FedAvg,0,iotsim-ip-camera-street,File Download,24,24,1.0
+42,Dense_FedAvg,0,iotsim-ip-camera-street,Ingress Tool Transfer,78,78,1.0
+42,Dense_FedAvg,0,iotsim-ip-camera-street,Merlin ICMP Flooding,213,213,1.0
+42,Dense_FedAvg,0,iotsim-ip-camera-street,Merlin TCP Flooding,413,413,1.0
+42,Dense_FedAvg,0,iotsim-ip-camera-street,Merlin UDP Flooding,103,103,1.0
+42,Dense_FedAvg,0,iotsim-ip-camera-street,Mirai GRE Flooding,7390,7390,1.0
+42,Dense_FedAvg,0,iotsim-ip-camera-street,Mirai TCP Flooding,11554,11554,1.0
+42,Dense_FedAvg,0,iotsim-ip-camera-street,Mirai UDP Flooding,10463,6755,0.6456083341297907
+42,Dense_FedAvg,0,iotsim-ip-camera-street,Reporting,5,5,1.0
+42,Dense_FedAvg,0,iotsim-ip-camera-street,TCP Scan,2183,2183,1.0
+42,Dense_FedAvg,0,iotsim-ip-camera-street,Telnet Brute Force,494,494,1.0
+42,Dense_FedAvg,0,iotsim-predictive-maintenance,Benign,7426,2518,0.33907891193105305
+42,Dense_FedAvg,0,iotsim-stream-consumer,Benign,18462,641,0.03471996533419998
+42,Dense_FedAvg,1,iotsim-combined-cycle-tls,Benign,182,175,0.9615384615384616
+42,Dense_FedAvg,1,iotsim-ip-camera-museum,Benign,115084,1510,0.013120850856765493
+42,Dense_FedAvg,1,iotsim-ip-camera-museum,Ingress Tool Transfer,3,3,1.0
+42,Dense_FedAvg,1,iotsim-ip-camera-museum,Merlin C&C Communication,183,183,1.0
+42,Dense_FedAvg,1,iotsim-ip-camera-museum,Merlin ICMP Flooding,216,216,1.0
+42,Dense_FedAvg,1,iotsim-ip-camera-museum,Merlin TCP Flooding,423,423,1.0
+42,Dense_FedAvg,1,iotsim-ip-camera-museum,Merlin UDP Flooding,100,100,1.0
+42,Dense_FedAvg,1,iotsim-ip-camera-museum,Mirai C&C Communication,10,10,1.0
+42,Dense_FedAvg,1,iotsim-ip-camera-museum,Mirai GRE Flooding,32694,32694,1.0
+42,Dense_FedAvg,1,iotsim-ip-camera-museum,Mirai TCP Flooding,34293,34293,1.0
+42,Dense_FedAvg,1,iotsim-ip-camera-museum,Mirai UDP Flooding,49883,33267,0.6669005472806366
+42,Dense_FedAvg,1,iotsim-ip-camera-museum,TCP Scan,433,433,1.0
+42,Dense_FedAvg,1,iotsim-ip-camera-museum,Telnet Brute Force,490,490,1.0
+42,Dense_FedAvg,1,iotsim-ip-camera-street,Benign,92270,1466,0.01588815432968462
+42,Dense_FedAvg,1,iotsim-ip-camera-street,File Download,24,24,1.0
+42,Dense_FedAvg,1,iotsim-ip-camera-street,Ingress Tool Transfer,78,78,1.0
+42,Dense_FedAvg,1,iotsim-ip-camera-street,Merlin ICMP Flooding,213,213,1.0
+42,Dense_FedAvg,1,iotsim-ip-camera-street,Merlin TCP Flooding,413,413,1.0
+42,Dense_FedAvg,1,iotsim-ip-camera-street,Merlin UDP Flooding,103,103,1.0
+42,Dense_FedAvg,1,iotsim-ip-camera-street,Mirai GRE Flooding,7390,7390,1.0
+42,Dense_FedAvg,1,iotsim-ip-camera-street,Mirai TCP Flooding,11554,11554,1.0
+42,Dense_FedAvg,1,iotsim-ip-camera-street,Mirai UDP Flooding,10463,6755,0.6456083341297907
+42,Dense_FedAvg,1,iotsim-ip-camera-street,Reporting,5,5,1.0
+42,Dense_FedAvg,1,iotsim-ip-camera-street,TCP Scan,2183,2183,1.0
+42,Dense_FedAvg,1,iotsim-ip-camera-street,Telnet Brute Force,494,494,1.0
+42,Dense_FedAvg,1,iotsim-predictive-maintenance,Benign,7426,2518,0.33907891193105305
+42,Dense_FedAvg,1,iotsim-stream-consumer,Benign,18462,641,0.03471996533419998
+42,Dense_FedAvg,2,iotsim-combined-cycle-tls,Benign,182,175,0.9615384615384616
+42,Dense_FedAvg,2,iotsim-ip-camera-museum,Benign,115084,1510,0.013120850856765493
+42,Dense_FedAvg,2,iotsim-ip-camera-museum,Ingress Tool Transfer,3,3,1.0
+42,Dense_FedAvg,2,iotsim-ip-camera-museum,Merlin C&C Communication,183,183,1.0
+42,Dense_FedAvg,2,iotsim-ip-camera-museum,Merlin ICMP Flooding,216,216,1.0
+42,Dense_FedAvg,2,iotsim-ip-camera-museum,Merlin TCP Flooding,423,423,1.0
+42,Dense_FedAvg,2,iotsim-ip-camera-museum,Merlin UDP Flooding,100,100,1.0
+42,Dense_FedAvg,2,iotsim-ip-camera-museum,Mirai C&C Communication,10,10,1.0
+42,Dense_FedAvg,2,iotsim-ip-camera-museum,Mirai GRE Flooding,32694,32694,1.0
+42,Dense_FedAvg,2,iotsim-ip-camera-museum,Mirai TCP Flooding,34293,34293,1.0
+42,Dense_FedAvg,2,iotsim-ip-camera-museum,Mirai UDP Flooding,49883,33267,0.6669005472806366
+42,Dense_FedAvg,2,iotsim-ip-camera-museum,TCP Scan,433,433,1.0
+42,Dense_FedAvg,2,iotsim-ip-camera-museum,Telnet Brute Force,490,490,1.0
+42,Dense_FedAvg,2,iotsim-ip-camera-street,Benign,92270,1466,0.01588815432968462
+42,Dense_FedAvg,2,iotsim-ip-camera-street,File Download,24,24,1.0
+42,Dense_FedAvg,2,iotsim-ip-camera-street,Ingress Tool Transfer,78,78,1.0
+42,Dense_FedAvg,2,iotsim-ip-camera-street,Merlin ICMP Flooding,213,213,1.0
+42,Dense_FedAvg,2,iotsim-ip-camera-street,Merlin TCP Flooding,413,413,1.0
+42,Dense_FedAvg,2,iotsim-ip-camera-street,Merlin UDP Flooding,103,103,1.0
+42,Dense_FedAvg,2,iotsim-ip-camera-street,Mirai GRE Flooding,7390,7390,1.0
+42,Dense_FedAvg,2,iotsim-ip-camera-street,Mirai TCP Flooding,11554,11554,1.0
+42,Dense_FedAvg,2,iotsim-ip-camera-street,Mirai UDP Flooding,10463,6755,0.6456083341297907
+42,Dense_FedAvg,2,iotsim-ip-camera-street,Reporting,5,5,1.0
+42,Dense_FedAvg,2,iotsim-ip-camera-street,TCP Scan,2183,2183,1.0
+42,Dense_FedAvg,2,iotsim-ip-camera-street,Telnet Brute Force,494,494,1.0
+42,Dense_FedAvg,2,iotsim-predictive-maintenance,Benign,7426,2518,0.33907891193105305
+42,Dense_FedAvg,2,iotsim-stream-consumer,Benign,18462,641,0.03471996533419998
+42,FedFeRe_adapted,0,iotsim-combined-cycle-tls,Benign,182,176,0.967032967032967
+42,FedFeRe_adapted,0,iotsim-ip-camera-museum,Benign,115084,1227,0.010661777484272357
+42,FedFeRe_adapted,0,iotsim-ip-camera-museum,Ingress Tool Transfer,3,3,1.0
+42,FedFeRe_adapted,0,iotsim-ip-camera-museum,Merlin C&C Communication,183,183,1.0
+42,FedFeRe_adapted,0,iotsim-ip-camera-museum,Merlin ICMP Flooding,216,216,1.0
+42,FedFeRe_adapted,0,iotsim-ip-camera-museum,Merlin TCP Flooding,423,423,1.0
+42,FedFeRe_adapted,0,iotsim-ip-camera-museum,Merlin UDP Flooding,100,100,1.0
+42,FedFeRe_adapted,0,iotsim-ip-camera-museum,Mirai C&C Communication,10,10,1.0
+42,FedFeRe_adapted,0,iotsim-ip-camera-museum,Mirai GRE Flooding,32694,32694,1.0
+42,FedFeRe_adapted,0,iotsim-ip-camera-museum,Mirai TCP Flooding,34293,34293,1.0
+42,FedFeRe_adapted,0,iotsim-ip-camera-museum,Mirai UDP Flooding,49883,33267,0.6669005472806366
+42,FedFeRe_adapted,0,iotsim-ip-camera-museum,TCP Scan,433,433,1.0
+42,FedFeRe_adapted,0,iotsim-ip-camera-museum,Telnet Brute Force,490,490,1.0
+42,FedFeRe_adapted,0,iotsim-ip-camera-street,Benign,92270,1188,0.012875257396770349
+42,FedFeRe_adapted,0,iotsim-ip-camera-street,File Download,24,24,1.0
+42,FedFeRe_adapted,0,iotsim-ip-camera-street,Ingress Tool Transfer,78,78,1.0
+42,FedFeRe_adapted,0,iotsim-ip-camera-street,Merlin ICMP Flooding,213,213,1.0
+42,FedFeRe_adapted,0,iotsim-ip-camera-street,Merlin TCP Flooding,413,413,1.0
+42,FedFeRe_adapted,0,iotsim-ip-camera-street,Merlin UDP Flooding,103,103,1.0
+42,FedFeRe_adapted,0,iotsim-ip-camera-street,Mirai GRE Flooding,7390,7390,1.0
+42,FedFeRe_adapted,0,iotsim-ip-camera-street,Mirai TCP Flooding,11554,11554,1.0
+42,FedFeRe_adapted,0,iotsim-ip-camera-street,Mirai UDP Flooding,10463,6755,0.6456083341297907
+42,FedFeRe_adapted,0,iotsim-ip-camera-street,Reporting,5,5,1.0
+42,FedFeRe_adapted,0,iotsim-ip-camera-street,TCP Scan,2183,2183,1.0
+42,FedFeRe_adapted,0,iotsim-ip-camera-street,Telnet Brute Force,494,494,1.0
+42,FedFeRe_adapted,0,iotsim-predictive-maintenance,Benign,7426,2518,0.33907891193105305
+42,FedFeRe_adapted,0,iotsim-stream-consumer,Benign,18462,3847,0.20837395731773373
+42,FedFeRe_adapted,1,iotsim-combined-cycle-tls,Benign,182,176,0.967032967032967
+42,FedFeRe_adapted,1,iotsim-ip-camera-museum,Benign,115084,1227,0.010661777484272357
+42,FedFeRe_adapted,1,iotsim-ip-camera-museum,Ingress Tool Transfer,3,3,1.0
+42,FedFeRe_adapted,1,iotsim-ip-camera-museum,Merlin C&C Communication,183,183,1.0
+42,FedFeRe_adapted,1,iotsim-ip-camera-museum,Merlin ICMP Flooding,216,216,1.0
+42,FedFeRe_adapted,1,iotsim-ip-camera-museum,Merlin TCP Flooding,423,423,1.0
+42,FedFeRe_adapted,1,iotsim-ip-camera-museum,Merlin UDP Flooding,100,100,1.0
+42,FedFeRe_adapted,1,iotsim-ip-camera-museum,Mirai C&C Communication,10,10,1.0
+42,FedFeRe_adapted,1,iotsim-ip-camera-museum,Mirai GRE Flooding,32694,32694,1.0
+42,FedFeRe_adapted,1,iotsim-ip-camera-museum,Mirai TCP Flooding,34293,34293,1.0
+42,FedFeRe_adapted,1,iotsim-ip-camera-museum,Mirai UDP Flooding,49883,33267,0.6669005472806366
+42,FedFeRe_adapted,1,iotsim-ip-camera-museum,TCP Scan,433,433,1.0
+42,FedFeRe_adapted,1,iotsim-ip-camera-museum,Telnet Brute Force,490,490,1.0
+42,FedFeRe_adapted,1,iotsim-ip-camera-street,Benign,92270,1188,0.012875257396770349
+42,FedFeRe_adapted,1,iotsim-ip-camera-street,File Download,24,24,1.0
+42,FedFeRe_adapted,1,iotsim-ip-camera-street,Ingress Tool Transfer,78,78,1.0
+42,FedFeRe_adapted,1,iotsim-ip-camera-street,Merlin ICMP Flooding,213,213,1.0
+42,FedFeRe_adapted,1,iotsim-ip-camera-street,Merlin TCP Flooding,413,413,1.0
+42,FedFeRe_adapted,1,iotsim-ip-camera-street,Merlin UDP Flooding,103,103,1.0
+42,FedFeRe_adapted,1,iotsim-ip-camera-street,Mirai GRE Flooding,7390,7390,1.0
+42,FedFeRe_adapted,1,iotsim-ip-camera-street,Mirai TCP Flooding,11554,11554,1.0
+42,FedFeRe_adapted,1,iotsim-ip-camera-street,Mirai UDP Flooding,10463,6755,0.6456083341297907
+42,FedFeRe_adapted,1,iotsim-ip-camera-street,Reporting,5,5,1.0
+42,FedFeRe_adapted,1,iotsim-ip-camera-street,TCP Scan,2183,2183,1.0
+42,FedFeRe_adapted,1,iotsim-ip-camera-street,Telnet Brute Force,494,494,1.0
+42,FedFeRe_adapted,1,iotsim-predictive-maintenance,Benign,7426,2518,0.33907891193105305
+42,FedFeRe_adapted,1,iotsim-stream-consumer,Benign,18462,3847,0.20837395731773373
+42,FedFeRe_adapted,2,iotsim-combined-cycle-tls,Benign,182,176,0.967032967032967
+42,FedFeRe_adapted,2,iotsim-ip-camera-museum,Benign,115084,1227,0.010661777484272357
+42,FedFeRe_adapted,2,iotsim-ip-camera-museum,Ingress Tool Transfer,3,3,1.0
+42,FedFeRe_adapted,2,iotsim-ip-camera-museum,Merlin C&C Communication,183,183,1.0
+42,FedFeRe_adapted,2,iotsim-ip-camera-museum,Merlin ICMP Flooding,216,216,1.0
+42,FedFeRe_adapted,2,iotsim-ip-camera-museum,Merlin TCP Flooding,423,423,1.0
+42,FedFeRe_adapted,2,iotsim-ip-camera-museum,Merlin UDP Flooding,100,100,1.0
+42,FedFeRe_adapted,2,iotsim-ip-camera-museum,Mirai C&C Communication,10,10,1.0
+42,FedFeRe_adapted,2,iotsim-ip-camera-museum,Mirai GRE Flooding,32694,32694,1.0
+42,FedFeRe_adapted,2,iotsim-ip-camera-museum,Mirai TCP Flooding,34293,34293,1.0
+42,FedFeRe_adapted,2,iotsim-ip-camera-museum,Mirai UDP Flooding,49883,33267,0.6669005472806366
+42,FedFeRe_adapted,2,iotsim-ip-camera-museum,TCP Scan,433,433,1.0
+42,FedFeRe_adapted,2,iotsim-ip-camera-museum,Telnet Brute Force,490,490,1.0
+42,FedFeRe_adapted,2,iotsim-ip-camera-street,Benign,92270,1188,0.012875257396770349
+42,FedFeRe_adapted,2,iotsim-ip-camera-street,File Download,24,24,1.0
+42,FedFeRe_adapted,2,iotsim-ip-camera-street,Ingress Tool Transfer,78,78,1.0
+42,FedFeRe_adapted,2,iotsim-ip-camera-street,Merlin ICMP Flooding,213,213,1.0
+42,FedFeRe_adapted,2,iotsim-ip-camera-street,Merlin TCP Flooding,413,413,1.0
+42,FedFeRe_adapted,2,iotsim-ip-camera-street,Merlin UDP Flooding,103,103,1.0
+42,FedFeRe_adapted,2,iotsim-ip-camera-street,Mirai GRE Flooding,7390,7390,1.0
+42,FedFeRe_adapted,2,iotsim-ip-camera-street,Mirai TCP Flooding,11554,11554,1.0
+42,FedFeRe_adapted,2,iotsim-ip-camera-street,Mirai UDP Flooding,10463,6755,0.6456083341297907
+42,FedFeRe_adapted,2,iotsim-ip-camera-street,Reporting,5,5,1.0
+42,FedFeRe_adapted,2,iotsim-ip-camera-street,TCP Scan,2183,2183,1.0
+42,FedFeRe_adapted,2,iotsim-ip-camera-street,Telnet Brute Force,494,494,1.0
+42,FedFeRe_adapted,2,iotsim-predictive-maintenance,Benign,7426,2518,0.33907891193105305
+42,FedFeRe_adapted,2,iotsim-stream-consumer,Benign,18462,3847,0.20837395731773373
+42,FedFeRe_capped,0,iotsim-combined-cycle-tls,Benign,182,174,0.9560439560439561
+42,FedFeRe_capped,0,iotsim-ip-camera-museum,Benign,115084,1949,0.016935455840950957
+42,FedFeRe_capped,0,iotsim-ip-camera-museum,Ingress Tool Transfer,3,3,1.0
+42,FedFeRe_capped,0,iotsim-ip-camera-museum,Merlin C&C Communication,183,183,1.0
+42,FedFeRe_capped,0,iotsim-ip-camera-museum,Merlin ICMP Flooding,216,216,1.0
+42,FedFeRe_capped,0,iotsim-ip-camera-museum,Merlin TCP Flooding,423,423,1.0
+42,FedFeRe_capped,0,iotsim-ip-camera-museum,Merlin UDP Flooding,100,100,1.0
+42,FedFeRe_capped,0,iotsim-ip-camera-museum,Mirai C&C Communication,10,10,1.0
+42,FedFeRe_capped,0,iotsim-ip-camera-museum,Mirai GRE Flooding,32694,32694,1.0
+42,FedFeRe_capped,0,iotsim-ip-camera-museum,Mirai TCP Flooding,34293,34293,1.0
+42,FedFeRe_capped,0,iotsim-ip-camera-museum,Mirai UDP Flooding,49883,49883,1.0
+42,FedFeRe_capped,0,iotsim-ip-camera-museum,TCP Scan,433,433,1.0
+42,FedFeRe_capped,0,iotsim-ip-camera-museum,Telnet Brute Force,490,490,1.0
+42,FedFeRe_capped,0,iotsim-ip-camera-street,Benign,92270,1808,0.019594667822694267
+42,FedFeRe_capped,0,iotsim-ip-camera-street,File Download,24,24,1.0
+42,FedFeRe_capped,0,iotsim-ip-camera-street,Ingress Tool Transfer,78,78,1.0
+42,FedFeRe_capped,0,iotsim-ip-camera-street,Merlin ICMP Flooding,213,213,1.0
+42,FedFeRe_capped,0,iotsim-ip-camera-street,Merlin TCP Flooding,413,413,1.0
+42,FedFeRe_capped,0,iotsim-ip-camera-street,Merlin UDP Flooding,103,103,1.0
+42,FedFeRe_capped,0,iotsim-ip-camera-street,Mirai GRE Flooding,7390,7390,1.0
+42,FedFeRe_capped,0,iotsim-ip-camera-street,Mirai TCP Flooding,11554,11554,1.0
+42,FedFeRe_capped,0,iotsim-ip-camera-street,Mirai UDP Flooding,10463,10463,1.0
+42,FedFeRe_capped,0,iotsim-ip-camera-street,Reporting,5,5,1.0
+42,FedFeRe_capped,0,iotsim-ip-camera-street,TCP Scan,2183,2183,1.0
+42,FedFeRe_capped,0,iotsim-ip-camera-street,Telnet Brute Force,494,494,1.0
+42,FedFeRe_capped,0,iotsim-predictive-maintenance,Benign,7426,6205,0.8355776999730676
+42,FedFeRe_capped,0,iotsim-stream-consumer,Benign,18462,381,0.020636984075398115
+42,FedFeRe_capped,1,iotsim-combined-cycle-tls,Benign,182,174,0.9560439560439561
+42,FedFeRe_capped,1,iotsim-ip-camera-museum,Benign,115084,1601,0.013911577630252685
+42,FedFeRe_capped,1,iotsim-ip-camera-museum,Ingress Tool Transfer,3,3,1.0
+42,FedFeRe_capped,1,iotsim-ip-camera-museum,Merlin C&C Communication,183,183,1.0
+42,FedFeRe_capped,1,iotsim-ip-camera-museum,Merlin ICMP Flooding,216,216,1.0
+42,FedFeRe_capped,1,iotsim-ip-camera-museum,Merlin TCP Flooding,423,423,1.0
+42,FedFeRe_capped,1,iotsim-ip-camera-museum,Merlin UDP Flooding,100,100,1.0
+42,FedFeRe_capped,1,iotsim-ip-camera-museum,Mirai C&C Communication,10,10,1.0
+42,FedFeRe_capped,1,iotsim-ip-camera-museum,Mirai GRE Flooding,32694,32694,1.0
+42,FedFeRe_capped,1,iotsim-ip-camera-museum,Mirai TCP Flooding,34293,34293,1.0
+42,FedFeRe_capped,1,iotsim-ip-camera-museum,Mirai UDP Flooding,49883,49883,1.0
+42,FedFeRe_capped,1,iotsim-ip-camera-museum,TCP Scan,433,433,1.0
+42,FedFeRe_capped,1,iotsim-ip-camera-museum,Telnet Brute Force,490,490,1.0
+42,FedFeRe_capped,1,iotsim-ip-camera-street,Benign,92270,1413,0.01531375311585564
+42,FedFeRe_capped,1,iotsim-ip-camera-street,File Download,24,24,1.0
+42,FedFeRe_capped,1,iotsim-ip-camera-street,Ingress Tool Transfer,78,78,1.0
+42,FedFeRe_capped,1,iotsim-ip-camera-street,Merlin ICMP Flooding,213,213,1.0
+42,FedFeRe_capped,1,iotsim-ip-camera-street,Merlin TCP Flooding,413,413,1.0
+42,FedFeRe_capped,1,iotsim-ip-camera-street,Merlin UDP Flooding,103,103,1.0
+42,FedFeRe_capped,1,iotsim-ip-camera-street,Mirai GRE Flooding,7390,7390,1.0
+42,FedFeRe_capped,1,iotsim-ip-camera-street,Mirai TCP Flooding,11554,11554,1.0
+42,FedFeRe_capped,1,iotsim-ip-camera-street,Mirai UDP Flooding,10463,10463,1.0
+42,FedFeRe_capped,1,iotsim-ip-camera-street,Reporting,5,5,1.0
+42,FedFeRe_capped,1,iotsim-ip-camera-street,TCP Scan,2183,2183,1.0
+42,FedFeRe_capped,1,iotsim-ip-camera-street,Telnet Brute Force,494,494,1.0
+42,FedFeRe_capped,1,iotsim-predictive-maintenance,Benign,7426,1835,0.2471047670347428
+42,FedFeRe_capped,1,iotsim-stream-consumer,Benign,18462,239,0.012945509695590943
+42,FedFeRe_capped,2,iotsim-combined-cycle-tls,Benign,182,174,0.9560439560439561
+42,FedFeRe_capped,2,iotsim-ip-camera-museum,Benign,115084,1917,0.016657398074449967
+42,FedFeRe_capped,2,iotsim-ip-camera-museum,Ingress Tool Transfer,3,3,1.0
+42,FedFeRe_capped,2,iotsim-ip-camera-museum,Merlin C&C Communication,183,183,1.0
+42,FedFeRe_capped,2,iotsim-ip-camera-museum,Merlin ICMP Flooding,216,216,1.0
+42,FedFeRe_capped,2,iotsim-ip-camera-museum,Merlin TCP Flooding,423,423,1.0
+42,FedFeRe_capped,2,iotsim-ip-camera-museum,Merlin UDP Flooding,100,100,1.0
+42,FedFeRe_capped,2,iotsim-ip-camera-museum,Mirai C&C Communication,10,10,1.0
+42,FedFeRe_capped,2,iotsim-ip-camera-museum,Mirai GRE Flooding,32694,32694,1.0
+42,FedFeRe_capped,2,iotsim-ip-camera-museum,Mirai TCP Flooding,34293,34293,1.0
+42,FedFeRe_capped,2,iotsim-ip-camera-museum,Mirai UDP Flooding,49883,49883,1.0
+42,FedFeRe_capped,2,iotsim-ip-camera-museum,TCP Scan,433,433,1.0
+42,FedFeRe_capped,2,iotsim-ip-camera-museum,Telnet Brute Force,490,490,1.0
+42,FedFeRe_capped,2,iotsim-ip-camera-street,Benign,92270,1632,0.017687222282431993
+42,FedFeRe_capped,2,iotsim-ip-camera-street,File Download,24,24,1.0
+42,FedFeRe_capped,2,iotsim-ip-camera-street,Ingress Tool Transfer,78,78,1.0
+42,FedFeRe_capped,2,iotsim-ip-camera-street,Merlin ICMP Flooding,213,213,1.0
+42,FedFeRe_capped,2,iotsim-ip-camera-street,Merlin TCP Flooding,413,413,1.0
+42,FedFeRe_capped,2,iotsim-ip-camera-street,Merlin UDP Flooding,103,103,1.0
+42,FedFeRe_capped,2,iotsim-ip-camera-street,Mirai GRE Flooding,7390,7390,1.0
+42,FedFeRe_capped,2,iotsim-ip-camera-street,Mirai TCP Flooding,11554,11554,1.0
+42,FedFeRe_capped,2,iotsim-ip-camera-street,Mirai UDP Flooding,10463,10463,1.0
+42,FedFeRe_capped,2,iotsim-ip-camera-street,Reporting,5,5,1.0
+42,FedFeRe_capped,2,iotsim-ip-camera-street,TCP Scan,2183,2183,1.0
+42,FedFeRe_capped,2,iotsim-ip-camera-street,Telnet Brute Force,494,494,1.0
+42,FedFeRe_capped,2,iotsim-predictive-maintenance,Benign,7426,1835,0.2471047670347428
+42,FedFeRe_capped,2,iotsim-stream-consumer,Benign,18462,360,0.019499512512187196
+123,DMSFA_Gotham_V10style,0,iotsim-combined-cycle-tls,Benign,182,174,0.9560439560439561
+123,DMSFA_Gotham_V10style,0,iotsim-ip-camera-museum,Benign,115084,1393,0.012104202147996247
+123,DMSFA_Gotham_V10style,0,iotsim-ip-camera-museum,Ingress Tool Transfer,3,3,1.0
+123,DMSFA_Gotham_V10style,0,iotsim-ip-camera-museum,Merlin C&C Communication,183,181,0.9890710382513661
+123,DMSFA_Gotham_V10style,0,iotsim-ip-camera-museum,Merlin ICMP Flooding,216,216,1.0
+123,DMSFA_Gotham_V10style,0,iotsim-ip-camera-museum,Merlin TCP Flooding,423,423,1.0
+123,DMSFA_Gotham_V10style,0,iotsim-ip-camera-museum,Merlin UDP Flooding,100,100,1.0
+123,DMSFA_Gotham_V10style,0,iotsim-ip-camera-museum,Mirai C&C Communication,10,10,1.0
+123,DMSFA_Gotham_V10style,0,iotsim-ip-camera-museum,Mirai GRE Flooding,32694,32694,1.0
+123,DMSFA_Gotham_V10style,0,iotsim-ip-camera-museum,Mirai TCP Flooding,34293,34293,1.0
+123,DMSFA_Gotham_V10style,0,iotsim-ip-camera-museum,Mirai UDP Flooding,49883,33267,0.6669005472806366
+123,DMSFA_Gotham_V10style,0,iotsim-ip-camera-museum,TCP Scan,433,425,0.9815242494226328
+123,DMSFA_Gotham_V10style,0,iotsim-ip-camera-museum,Telnet Brute Force,490,478,0.9755102040816327
+123,DMSFA_Gotham_V10style,0,iotsim-ip-camera-street,Benign,92270,1295,0.014034897583179799
+123,DMSFA_Gotham_V10style,0,iotsim-ip-camera-street,File Download,24,24,1.0
+123,DMSFA_Gotham_V10style,0,iotsim-ip-camera-street,Ingress Tool Transfer,78,78,1.0
+123,DMSFA_Gotham_V10style,0,iotsim-ip-camera-street,Merlin ICMP Flooding,213,213,1.0
+123,DMSFA_Gotham_V10style,0,iotsim-ip-camera-street,Merlin TCP Flooding,413,413,1.0
+123,DMSFA_Gotham_V10style,0,iotsim-ip-camera-street,Merlin UDP Flooding,103,103,1.0
+123,DMSFA_Gotham_V10style,0,iotsim-ip-camera-street,Mirai GRE Flooding,7390,7390,1.0
+123,DMSFA_Gotham_V10style,0,iotsim-ip-camera-street,Mirai TCP Flooding,11554,11554,1.0
+123,DMSFA_Gotham_V10style,0,iotsim-ip-camera-street,Mirai UDP Flooding,10463,6755,0.6456083341297907
+123,DMSFA_Gotham_V10style,0,iotsim-ip-camera-street,Reporting,5,4,0.8
+123,DMSFA_Gotham_V10style,0,iotsim-ip-camera-street,TCP Scan,2183,2157,0.9880897846999542
+123,DMSFA_Gotham_V10style,0,iotsim-ip-camera-street,Telnet Brute Force,494,487,0.9858299595141701
+123,DMSFA_Gotham_V10style,0,iotsim-predictive-maintenance,Benign,7426,4385,0.5904928629140856
+123,DMSFA_Gotham_V10style,0,iotsim-stream-consumer,Benign,18462,352,0.019066190011916367
+123,DMSFA_Gotham_V10style,1,iotsim-combined-cycle-tls,Benign,182,174,0.9560439560439561
+123,DMSFA_Gotham_V10style,1,iotsim-ip-camera-museum,Benign,115084,34522,0.2999721942233499
+123,DMSFA_Gotham_V10style,1,iotsim-ip-camera-museum,Ingress Tool Transfer,3,3,1.0
+123,DMSFA_Gotham_V10style,1,iotsim-ip-camera-museum,Merlin C&C Communication,183,183,1.0
+123,DMSFA_Gotham_V10style,1,iotsim-ip-camera-museum,Merlin ICMP Flooding,216,216,1.0
+123,DMSFA_Gotham_V10style,1,iotsim-ip-camera-museum,Merlin TCP Flooding,423,423,1.0
+123,DMSFA_Gotham_V10style,1,iotsim-ip-camera-museum,Merlin UDP Flooding,100,0,0.0
+123,DMSFA_Gotham_V10style,1,iotsim-ip-camera-museum,Mirai C&C Communication,10,10,1.0
+123,DMSFA_Gotham_V10style,1,iotsim-ip-camera-museum,Mirai GRE Flooding,32694,32373,0.9901816847127913
+123,DMSFA_Gotham_V10style,1,iotsim-ip-camera-museum,Mirai TCP Flooding,34293,34293,1.0
+123,DMSFA_Gotham_V10style,1,iotsim-ip-camera-museum,Mirai UDP Flooding,49883,31584,0.6331615981396468
+123,DMSFA_Gotham_V10style,1,iotsim-ip-camera-museum,TCP Scan,433,433,1.0
+123,DMSFA_Gotham_V10style,1,iotsim-ip-camera-museum,Telnet Brute Force,490,490,1.0
+123,DMSFA_Gotham_V10style,1,iotsim-ip-camera-street,Benign,92270,56907,0.6167443372710524
+123,DMSFA_Gotham_V10style,1,iotsim-ip-camera-street,File Download,24,24,1.0
+123,DMSFA_Gotham_V10style,1,iotsim-ip-camera-street,Ingress Tool Transfer,78,78,1.0
+123,DMSFA_Gotham_V10style,1,iotsim-ip-camera-street,Merlin ICMP Flooding,213,213,1.0
+123,DMSFA_Gotham_V10style,1,iotsim-ip-camera-street,Merlin TCP Flooding,413,413,1.0
+123,DMSFA_Gotham_V10style,1,iotsim-ip-camera-street,Merlin UDP Flooding,103,103,1.0
+123,DMSFA_Gotham_V10style,1,iotsim-ip-camera-street,Mirai GRE Flooding,7390,7390,1.0
+123,DMSFA_Gotham_V10style,1,iotsim-ip-camera-street,Mirai TCP Flooding,11554,11554,1.0
+123,DMSFA_Gotham_V10style,1,iotsim-ip-camera-street,Mirai UDP Flooding,10463,6754,0.6455127592468699
+123,DMSFA_Gotham_V10style,1,iotsim-ip-camera-street,Reporting,5,5,1.0
+123,DMSFA_Gotham_V10style,1,iotsim-ip-camera-street,TCP Scan,2183,2183,1.0
+123,DMSFA_Gotham_V10style,1,iotsim-ip-camera-street,Telnet Brute Force,494,494,1.0
+123,DMSFA_Gotham_V10style,1,iotsim-predictive-maintenance,Benign,7426,1835,0.2471047670347428
+123,DMSFA_Gotham_V10style,1,iotsim-stream-consumer,Benign,18462,18417,0.9975625609359766
+123,DMSFA_Gotham_V10style,2,iotsim-combined-cycle-tls,Benign,182,174,0.9560439560439561
+123,DMSFA_Gotham_V10style,2,iotsim-ip-camera-museum,Benign,115084,1745,0.015162837579507142
+123,DMSFA_Gotham_V10style,2,iotsim-ip-camera-museum,Ingress Tool Transfer,3,3,1.0
+123,DMSFA_Gotham_V10style,2,iotsim-ip-camera-museum,Merlin C&C Communication,183,183,1.0
+123,DMSFA_Gotham_V10style,2,iotsim-ip-camera-museum,Merlin ICMP Flooding,216,216,1.0
+123,DMSFA_Gotham_V10style,2,iotsim-ip-camera-museum,Merlin TCP Flooding,423,423,1.0
+123,DMSFA_Gotham_V10style,2,iotsim-ip-camera-museum,Merlin UDP Flooding,100,100,1.0
+123,DMSFA_Gotham_V10style,2,iotsim-ip-camera-museum,Mirai C&C Communication,10,10,1.0
+123,DMSFA_Gotham_V10style,2,iotsim-ip-camera-museum,Mirai GRE Flooding,32694,32691,0.9999082400440448
+123,DMSFA_Gotham_V10style,2,iotsim-ip-camera-museum,Mirai TCP Flooding,34293,34293,1.0
+123,DMSFA_Gotham_V10style,2,iotsim-ip-camera-museum,Mirai UDP Flooding,49883,33267,0.6669005472806366
+123,DMSFA_Gotham_V10style,2,iotsim-ip-camera-museum,TCP Scan,433,433,1.0
+123,DMSFA_Gotham_V10style,2,iotsim-ip-camera-museum,Telnet Brute Force,490,490,1.0
+123,DMSFA_Gotham_V10style,2,iotsim-ip-camera-street,Benign,92270,1403,0.01520537552834074
+123,DMSFA_Gotham_V10style,2,iotsim-ip-camera-street,File Download,24,24,1.0
+123,DMSFA_Gotham_V10style,2,iotsim-ip-camera-street,Ingress Tool Transfer,78,78,1.0
+123,DMSFA_Gotham_V10style,2,iotsim-ip-camera-street,Merlin ICMP Flooding,213,213,1.0
+123,DMSFA_Gotham_V10style,2,iotsim-ip-camera-street,Merlin TCP Flooding,413,413,1.0
+123,DMSFA_Gotham_V10style,2,iotsim-ip-camera-street,Merlin UDP Flooding,103,103,1.0
+123,DMSFA_Gotham_V10style,2,iotsim-ip-camera-street,Mirai GRE Flooding,7390,7390,1.0
+123,DMSFA_Gotham_V10style,2,iotsim-ip-camera-street,Mirai TCP Flooding,11554,11554,1.0
+123,DMSFA_Gotham_V10style,2,iotsim-ip-camera-street,Mirai UDP Flooding,10463,6755,0.6456083341297907
+123,DMSFA_Gotham_V10style,2,iotsim-ip-camera-street,Reporting,5,5,1.0
+123,DMSFA_Gotham_V10style,2,iotsim-ip-camera-street,TCP Scan,2183,2183,1.0
+123,DMSFA_Gotham_V10style,2,iotsim-ip-camera-street,Telnet Brute Force,494,494,1.0
+123,DMSFA_Gotham_V10style,2,iotsim-predictive-maintenance,Benign,7426,1835,0.2471047670347428
+123,DMSFA_Gotham_V10style,2,iotsim-stream-consumer,Benign,18462,342,0.018524536886577837
+123,Dense_FedAvg,0,iotsim-combined-cycle-tls,Benign,182,176,0.967032967032967
+123,Dense_FedAvg,0,iotsim-ip-camera-museum,Benign,115084,1501,0.01304264710993709
+123,Dense_FedAvg,0,iotsim-ip-camera-museum,Ingress Tool Transfer,3,3,1.0
+123,Dense_FedAvg,0,iotsim-ip-camera-museum,Merlin C&C Communication,183,183,1.0
+123,Dense_FedAvg,0,iotsim-ip-camera-museum,Merlin ICMP Flooding,216,216,1.0
+123,Dense_FedAvg,0,iotsim-ip-camera-museum,Merlin TCP Flooding,423,423,1.0
+123,Dense_FedAvg,0,iotsim-ip-camera-museum,Merlin UDP Flooding,100,100,1.0
+123,Dense_FedAvg,0,iotsim-ip-camera-museum,Mirai C&C Communication,10,10,1.0
+123,Dense_FedAvg,0,iotsim-ip-camera-museum,Mirai GRE Flooding,32694,32694,1.0
+123,Dense_FedAvg,0,iotsim-ip-camera-museum,Mirai TCP Flooding,34293,34293,1.0
+123,Dense_FedAvg,0,iotsim-ip-camera-museum,Mirai UDP Flooding,49883,33267,0.6669005472806366
+123,Dense_FedAvg,0,iotsim-ip-camera-museum,TCP Scan,433,433,1.0
+123,Dense_FedAvg,0,iotsim-ip-camera-museum,Telnet Brute Force,490,490,1.0
+123,Dense_FedAvg,0,iotsim-ip-camera-street,Benign,92270,1419,0.015378779668364583
+123,Dense_FedAvg,0,iotsim-ip-camera-street,File Download,24,24,1.0
+123,Dense_FedAvg,0,iotsim-ip-camera-street,Ingress Tool Transfer,78,78,1.0
+123,Dense_FedAvg,0,iotsim-ip-camera-street,Merlin ICMP Flooding,213,213,1.0
+123,Dense_FedAvg,0,iotsim-ip-camera-street,Merlin TCP Flooding,413,413,1.0
+123,Dense_FedAvg,0,iotsim-ip-camera-street,Merlin UDP Flooding,103,103,1.0
+123,Dense_FedAvg,0,iotsim-ip-camera-street,Mirai GRE Flooding,7390,7390,1.0
+123,Dense_FedAvg,0,iotsim-ip-camera-street,Mirai TCP Flooding,11554,11554,1.0
+123,Dense_FedAvg,0,iotsim-ip-camera-street,Mirai UDP Flooding,10463,6755,0.6456083341297907
+123,Dense_FedAvg,0,iotsim-ip-camera-street,Reporting,5,5,1.0
+123,Dense_FedAvg,0,iotsim-ip-camera-street,TCP Scan,2183,2183,1.0
+123,Dense_FedAvg,0,iotsim-ip-camera-street,Telnet Brute Force,494,494,1.0
+123,Dense_FedAvg,0,iotsim-predictive-maintenance,Benign,7426,2518,0.33907891193105305
+123,Dense_FedAvg,0,iotsim-stream-consumer,Benign,18462,4889,0.2648142129780089
+123,Dense_FedAvg,1,iotsim-combined-cycle-tls,Benign,182,176,0.967032967032967
+123,Dense_FedAvg,1,iotsim-ip-camera-museum,Benign,115084,1501,0.01304264710993709
+123,Dense_FedAvg,1,iotsim-ip-camera-museum,Ingress Tool Transfer,3,3,1.0
+123,Dense_FedAvg,1,iotsim-ip-camera-museum,Merlin C&C Communication,183,183,1.0
+123,Dense_FedAvg,1,iotsim-ip-camera-museum,Merlin ICMP Flooding,216,216,1.0
+123,Dense_FedAvg,1,iotsim-ip-camera-museum,Merlin TCP Flooding,423,423,1.0
+123,Dense_FedAvg,1,iotsim-ip-camera-museum,Merlin UDP Flooding,100,100,1.0
+123,Dense_FedAvg,1,iotsim-ip-camera-museum,Mirai C&C Communication,10,10,1.0
+123,Dense_FedAvg,1,iotsim-ip-camera-museum,Mirai GRE Flooding,32694,32694,1.0
+123,Dense_FedAvg,1,iotsim-ip-camera-museum,Mirai TCP Flooding,34293,34293,1.0
+123,Dense_FedAvg,1,iotsim-ip-camera-museum,Mirai UDP Flooding,49883,33267,0.6669005472806366
+123,Dense_FedAvg,1,iotsim-ip-camera-museum,TCP Scan,433,433,1.0
+123,Dense_FedAvg,1,iotsim-ip-camera-museum,Telnet Brute Force,490,490,1.0
+123,Dense_FedAvg,1,iotsim-ip-camera-street,Benign,92270,1419,0.015378779668364583
+123,Dense_FedAvg,1,iotsim-ip-camera-street,File Download,24,24,1.0
+123,Dense_FedAvg,1,iotsim-ip-camera-street,Ingress Tool Transfer,78,78,1.0
+123,Dense_FedAvg,1,iotsim-ip-camera-street,Merlin ICMP Flooding,213,213,1.0
+123,Dense_FedAvg,1,iotsim-ip-camera-street,Merlin TCP Flooding,413,413,1.0
+123,Dense_FedAvg,1,iotsim-ip-camera-street,Merlin UDP Flooding,103,103,1.0
+123,Dense_FedAvg,1,iotsim-ip-camera-street,Mirai GRE Flooding,7390,7390,1.0
+123,Dense_FedAvg,1,iotsim-ip-camera-street,Mirai TCP Flooding,11554,11554,1.0
+123,Dense_FedAvg,1,iotsim-ip-camera-street,Mirai UDP Flooding,10463,6755,0.6456083341297907
+123,Dense_FedAvg,1,iotsim-ip-camera-street,Reporting,5,5,1.0
+123,Dense_FedAvg,1,iotsim-ip-camera-street,TCP Scan,2183,2183,1.0
+123,Dense_FedAvg,1,iotsim-ip-camera-street,Telnet Brute Force,494,494,1.0
+123,Dense_FedAvg,1,iotsim-predictive-maintenance,Benign,7426,2518,0.33907891193105305
+123,Dense_FedAvg,1,iotsim-stream-consumer,Benign,18462,4889,0.2648142129780089
+123,Dense_FedAvg,2,iotsim-combined-cycle-tls,Benign,182,176,0.967032967032967
+123,Dense_FedAvg,2,iotsim-ip-camera-museum,Benign,115084,1501,0.01304264710993709
+123,Dense_FedAvg,2,iotsim-ip-camera-museum,Ingress Tool Transfer,3,3,1.0
+123,Dense_FedAvg,2,iotsim-ip-camera-museum,Merlin C&C Communication,183,183,1.0
+123,Dense_FedAvg,2,iotsim-ip-camera-museum,Merlin ICMP Flooding,216,216,1.0
+123,Dense_FedAvg,2,iotsim-ip-camera-museum,Merlin TCP Flooding,423,423,1.0
+123,Dense_FedAvg,2,iotsim-ip-camera-museum,Merlin UDP Flooding,100,100,1.0
+123,Dense_FedAvg,2,iotsim-ip-camera-museum,Mirai C&C Communication,10,10,1.0
+123,Dense_FedAvg,2,iotsim-ip-camera-museum,Mirai GRE Flooding,32694,32694,1.0
+123,Dense_FedAvg,2,iotsim-ip-camera-museum,Mirai TCP Flooding,34293,34293,1.0
+123,Dense_FedAvg,2,iotsim-ip-camera-museum,Mirai UDP Flooding,49883,33267,0.6669005472806366
+123,Dense_FedAvg,2,iotsim-ip-camera-museum,TCP Scan,433,433,1.0
+123,Dense_FedAvg,2,iotsim-ip-camera-museum,Telnet Brute Force,490,490,1.0
+123,Dense_FedAvg,2,iotsim-ip-camera-street,Benign,92270,1419,0.015378779668364583
+123,Dense_FedAvg,2,iotsim-ip-camera-street,File Download,24,24,1.0
+123,Dense_FedAvg,2,iotsim-ip-camera-street,Ingress Tool Transfer,78,78,1.0
+123,Dense_FedAvg,2,iotsim-ip-camera-street,Merlin ICMP Flooding,213,213,1.0
+123,Dense_FedAvg,2,iotsim-ip-camera-street,Merlin TCP Flooding,413,413,1.0
+123,Dense_FedAvg,2,iotsim-ip-camera-street,Merlin UDP Flooding,103,103,1.0
+123,Dense_FedAvg,2,iotsim-ip-camera-street,Mirai GRE Flooding,7390,7390,1.0
+123,Dense_FedAvg,2,iotsim-ip-camera-street,Mirai TCP Flooding,11554,11554,1.0
+123,Dense_FedAvg,2,iotsim-ip-camera-street,Mirai UDP Flooding,10463,6755,0.6456083341297907
+123,Dense_FedAvg,2,iotsim-ip-camera-street,Reporting,5,5,1.0
+123,Dense_FedAvg,2,iotsim-ip-camera-street,TCP Scan,2183,2183,1.0
+123,Dense_FedAvg,2,iotsim-ip-camera-street,Telnet Brute Force,494,494,1.0
+123,Dense_FedAvg,2,iotsim-predictive-maintenance,Benign,7426,2518,0.33907891193105305
+123,Dense_FedAvg,2,iotsim-stream-consumer,Benign,18462,4889,0.2648142129780089
+123,FedFeRe_adapted,0,iotsim-combined-cycle-tls,Benign,182,179,0.9835164835164835
+123,FedFeRe_adapted,0,iotsim-ip-camera-museum,Benign,115084,2309,0.0200636057140871
+123,FedFeRe_adapted,0,iotsim-ip-camera-museum,Ingress Tool Transfer,3,3,1.0
+123,FedFeRe_adapted,0,iotsim-ip-camera-museum,Merlin C&C Communication,183,183,1.0
+123,FedFeRe_adapted,0,iotsim-ip-camera-museum,Merlin ICMP Flooding,216,216,1.0
+123,FedFeRe_adapted,0,iotsim-ip-camera-museum,Merlin TCP Flooding,423,423,1.0
+123,FedFeRe_adapted,0,iotsim-ip-camera-museum,Merlin UDP Flooding,100,100,1.0
+123,FedFeRe_adapted,0,iotsim-ip-camera-museum,Mirai C&C Communication,10,10,1.0
+123,FedFeRe_adapted,0,iotsim-ip-camera-museum,Mirai GRE Flooding,32694,32694,1.0
+123,FedFeRe_adapted,0,iotsim-ip-camera-museum,Mirai TCP Flooding,34293,34293,1.0
+123,FedFeRe_adapted,0,iotsim-ip-camera-museum,Mirai UDP Flooding,49883,33267,0.6669005472806366
+123,FedFeRe_adapted,0,iotsim-ip-camera-museum,TCP Scan,433,433,1.0
+123,FedFeRe_adapted,0,iotsim-ip-camera-museum,Telnet Brute Force,490,490,1.0
+123,FedFeRe_adapted,0,iotsim-ip-camera-street,Benign,92270,1703,0.018456703153787796
+123,FedFeRe_adapted,0,iotsim-ip-camera-street,File Download,24,24,1.0
+123,FedFeRe_adapted,0,iotsim-ip-camera-street,Ingress Tool Transfer,78,78,1.0
+123,FedFeRe_adapted,0,iotsim-ip-camera-street,Merlin ICMP Flooding,213,213,1.0
+123,FedFeRe_adapted,0,iotsim-ip-camera-street,Merlin TCP Flooding,413,413,1.0
+123,FedFeRe_adapted,0,iotsim-ip-camera-street,Merlin UDP Flooding,103,103,1.0
+123,FedFeRe_adapted,0,iotsim-ip-camera-street,Mirai GRE Flooding,7390,7390,1.0
+123,FedFeRe_adapted,0,iotsim-ip-camera-street,Mirai TCP Flooding,11554,11554,1.0
+123,FedFeRe_adapted,0,iotsim-ip-camera-street,Mirai UDP Flooding,10463,6755,0.6456083341297907
+123,FedFeRe_adapted,0,iotsim-ip-camera-street,Reporting,5,5,1.0
+123,FedFeRe_adapted,0,iotsim-ip-camera-street,TCP Scan,2183,2183,1.0
+123,FedFeRe_adapted,0,iotsim-ip-camera-street,Telnet Brute Force,494,494,1.0
+123,FedFeRe_adapted,0,iotsim-predictive-maintenance,Benign,7426,2665,0.3588742256935093
+123,FedFeRe_adapted,0,iotsim-stream-consumer,Benign,18462,4552,0.24656050265410032
+123,FedFeRe_adapted,1,iotsim-combined-cycle-tls,Benign,182,179,0.9835164835164835
+123,FedFeRe_adapted,1,iotsim-ip-camera-museum,Benign,115084,2309,0.0200636057140871
+123,FedFeRe_adapted,1,iotsim-ip-camera-museum,Ingress Tool Transfer,3,3,1.0
+123,FedFeRe_adapted,1,iotsim-ip-camera-museum,Merlin C&C Communication,183,183,1.0
+123,FedFeRe_adapted,1,iotsim-ip-camera-museum,Merlin ICMP Flooding,216,216,1.0
+123,FedFeRe_adapted,1,iotsim-ip-camera-museum,Merlin TCP Flooding,423,423,1.0
+123,FedFeRe_adapted,1,iotsim-ip-camera-museum,Merlin UDP Flooding,100,100,1.0
+123,FedFeRe_adapted,1,iotsim-ip-camera-museum,Mirai C&C Communication,10,10,1.0
+123,FedFeRe_adapted,1,iotsim-ip-camera-museum,Mirai GRE Flooding,32694,32694,1.0
+123,FedFeRe_adapted,1,iotsim-ip-camera-museum,Mirai TCP Flooding,34293,34293,1.0
+123,FedFeRe_adapted,1,iotsim-ip-camera-museum,Mirai UDP Flooding,49883,33267,0.6669005472806366
+123,FedFeRe_adapted,1,iotsim-ip-camera-museum,TCP Scan,433,433,1.0
+123,FedFeRe_adapted,1,iotsim-ip-camera-museum,Telnet Brute Force,490,490,1.0
+123,FedFeRe_adapted,1,iotsim-ip-camera-street,Benign,92270,1703,0.018456703153787796
+123,FedFeRe_adapted,1,iotsim-ip-camera-street,File Download,24,24,1.0
+123,FedFeRe_adapted,1,iotsim-ip-camera-street,Ingress Tool Transfer,78,78,1.0
+123,FedFeRe_adapted,1,iotsim-ip-camera-street,Merlin ICMP Flooding,213,213,1.0
+123,FedFeRe_adapted,1,iotsim-ip-camera-street,Merlin TCP Flooding,413,413,1.0
+123,FedFeRe_adapted,1,iotsim-ip-camera-street,Merlin UDP Flooding,103,103,1.0
+123,FedFeRe_adapted,1,iotsim-ip-camera-street,Mirai GRE Flooding,7390,7390,1.0
+123,FedFeRe_adapted,1,iotsim-ip-camera-street,Mirai TCP Flooding,11554,11554,1.0
+123,FedFeRe_adapted,1,iotsim-ip-camera-street,Mirai UDP Flooding,10463,6755,0.6456083341297907
+123,FedFeRe_adapted,1,iotsim-ip-camera-street,Reporting,5,5,1.0
+123,FedFeRe_adapted,1,iotsim-ip-camera-street,TCP Scan,2183,2183,1.0
+123,FedFeRe_adapted,1,iotsim-ip-camera-street,Telnet Brute Force,494,494,1.0
+123,FedFeRe_adapted,1,iotsim-predictive-maintenance,Benign,7426,2665,0.3588742256935093
+123,FedFeRe_adapted,1,iotsim-stream-consumer,Benign,18462,4552,0.24656050265410032
+123,FedFeRe_adapted,2,iotsim-combined-cycle-tls,Benign,182,179,0.9835164835164835
+123,FedFeRe_adapted,2,iotsim-ip-camera-museum,Benign,115084,2309,0.0200636057140871
+123,FedFeRe_adapted,2,iotsim-ip-camera-museum,Ingress Tool Transfer,3,3,1.0
+123,FedFeRe_adapted,2,iotsim-ip-camera-museum,Merlin C&C Communication,183,183,1.0
+123,FedFeRe_adapted,2,iotsim-ip-camera-museum,Merlin ICMP Flooding,216,216,1.0
+123,FedFeRe_adapted,2,iotsim-ip-camera-museum,Merlin TCP Flooding,423,423,1.0
+123,FedFeRe_adapted,2,iotsim-ip-camera-museum,Merlin UDP Flooding,100,100,1.0
+123,FedFeRe_adapted,2,iotsim-ip-camera-museum,Mirai C&C Communication,10,10,1.0
+123,FedFeRe_adapted,2,iotsim-ip-camera-museum,Mirai GRE Flooding,32694,32694,1.0
+123,FedFeRe_adapted,2,iotsim-ip-camera-museum,Mirai TCP Flooding,34293,34293,1.0
+123,FedFeRe_adapted,2,iotsim-ip-camera-museum,Mirai UDP Flooding,49883,33267,0.6669005472806366
+123,FedFeRe_adapted,2,iotsim-ip-camera-museum,TCP Scan,433,433,1.0
+123,FedFeRe_adapted,2,iotsim-ip-camera-museum,Telnet Brute Force,490,490,1.0
+123,FedFeRe_adapted,2,iotsim-ip-camera-street,Benign,92270,1703,0.018456703153787796
+123,FedFeRe_adapted,2,iotsim-ip-camera-street,File Download,24,24,1.0
+123,FedFeRe_adapted,2,iotsim-ip-camera-street,Ingress Tool Transfer,78,78,1.0
+123,FedFeRe_adapted,2,iotsim-ip-camera-street,Merlin ICMP Flooding,213,213,1.0
+123,FedFeRe_adapted,2,iotsim-ip-camera-street,Merlin TCP Flooding,413,413,1.0
+123,FedFeRe_adapted,2,iotsim-ip-camera-street,Merlin UDP Flooding,103,103,1.0
+123,FedFeRe_adapted,2,iotsim-ip-camera-street,Mirai GRE Flooding,7390,7390,1.0
+123,FedFeRe_adapted,2,iotsim-ip-camera-street,Mirai TCP Flooding,11554,11554,1.0
+123,FedFeRe_adapted,2,iotsim-ip-camera-street,Mirai UDP Flooding,10463,6755,0.6456083341297907
+123,FedFeRe_adapted,2,iotsim-ip-camera-street,Reporting,5,5,1.0
+123,FedFeRe_adapted,2,iotsim-ip-camera-street,TCP Scan,2183,2183,1.0
+123,FedFeRe_adapted,2,iotsim-ip-camera-street,Telnet Brute Force,494,494,1.0
+123,FedFeRe_adapted,2,iotsim-predictive-maintenance,Benign,7426,2665,0.3588742256935093
+123,FedFeRe_adapted,2,iotsim-stream-consumer,Benign,18462,4552,0.24656050265410032
+123,FedFeRe_capped,0,iotsim-combined-cycle-tls,Benign,182,174,0.9560439560439561
+123,FedFeRe_capped,0,iotsim-ip-camera-museum,Benign,115084,240,0.0020854332487574294
+123,FedFeRe_capped,0,iotsim-ip-camera-museum,Ingress Tool Transfer,3,3,1.0
+123,FedFeRe_capped,0,iotsim-ip-camera-museum,Merlin C&C Communication,183,183,1.0
+123,FedFeRe_capped,0,iotsim-ip-camera-museum,Merlin ICMP Flooding,216,216,1.0
+123,FedFeRe_capped,0,iotsim-ip-camera-museum,Merlin TCP Flooding,423,423,1.0
+123,FedFeRe_capped,0,iotsim-ip-camera-museum,Merlin UDP Flooding,100,100,1.0
+123,FedFeRe_capped,0,iotsim-ip-camera-museum,Mirai C&C Communication,10,10,1.0
+123,FedFeRe_capped,0,iotsim-ip-camera-museum,Mirai GRE Flooding,32694,32694,1.0
+123,FedFeRe_capped,0,iotsim-ip-camera-museum,Mirai TCP Flooding,34293,34293,1.0
+123,FedFeRe_capped,0,iotsim-ip-camera-museum,Mirai UDP Flooding,49883,49883,1.0
+123,FedFeRe_capped,0,iotsim-ip-camera-museum,TCP Scan,433,433,1.0
+123,FedFeRe_capped,0,iotsim-ip-camera-museum,Telnet Brute Force,490,490,1.0
+123,FedFeRe_capped,0,iotsim-ip-camera-street,Benign,92270,141,0.001528123983960117
+123,FedFeRe_capped,0,iotsim-ip-camera-street,File Download,24,24,1.0
+123,FedFeRe_capped,0,iotsim-ip-camera-street,Ingress Tool Transfer,78,78,1.0
+123,FedFeRe_capped,0,iotsim-ip-camera-street,Merlin ICMP Flooding,213,213,1.0
+123,FedFeRe_capped,0,iotsim-ip-camera-street,Merlin TCP Flooding,413,413,1.0
+123,FedFeRe_capped,0,iotsim-ip-camera-street,Merlin UDP Flooding,103,103,1.0
+123,FedFeRe_capped,0,iotsim-ip-camera-street,Mirai GRE Flooding,7390,7390,1.0
+123,FedFeRe_capped,0,iotsim-ip-camera-street,Mirai TCP Flooding,11554,11554,1.0
+123,FedFeRe_capped,0,iotsim-ip-camera-street,Mirai UDP Flooding,10463,10463,1.0
+123,FedFeRe_capped,0,iotsim-ip-camera-street,Reporting,5,5,1.0
+123,FedFeRe_capped,0,iotsim-ip-camera-street,TCP Scan,2183,2183,1.0
+123,FedFeRe_capped,0,iotsim-ip-camera-street,Telnet Brute Force,494,494,1.0
+123,FedFeRe_capped,0,iotsim-predictive-maintenance,Benign,7426,6489,0.8738217075141395
+123,FedFeRe_capped,0,iotsim-stream-consumer,Benign,18462,73,0.003954067814971292
+123,FedFeRe_capped,1,iotsim-combined-cycle-tls,Benign,182,174,0.9560439560439561
+123,FedFeRe_capped,1,iotsim-ip-camera-museum,Benign,115084,28,0.00024330054568836676
+123,FedFeRe_capped,1,iotsim-ip-camera-museum,Ingress Tool Transfer,3,3,1.0
+123,FedFeRe_capped,1,iotsim-ip-camera-museum,Merlin C&C Communication,183,183,1.0
+123,FedFeRe_capped,1,iotsim-ip-camera-museum,Merlin ICMP Flooding,216,216,1.0
+123,FedFeRe_capped,1,iotsim-ip-camera-museum,Merlin TCP Flooding,423,423,1.0
+123,FedFeRe_capped,1,iotsim-ip-camera-museum,Merlin UDP Flooding,100,100,1.0
+123,FedFeRe_capped,1,iotsim-ip-camera-museum,Mirai C&C Communication,10,10,1.0
+123,FedFeRe_capped,1,iotsim-ip-camera-museum,Mirai GRE Flooding,32694,32694,1.0
+123,FedFeRe_capped,1,iotsim-ip-camera-museum,Mirai TCP Flooding,34293,34293,1.0
+123,FedFeRe_capped,1,iotsim-ip-camera-museum,Mirai UDP Flooding,49883,49883,1.0
+123,FedFeRe_capped,1,iotsim-ip-camera-museum,TCP Scan,433,433,1.0
+123,FedFeRe_capped,1,iotsim-ip-camera-museum,Telnet Brute Force,490,490,1.0
+123,FedFeRe_capped,1,iotsim-ip-camera-street,Benign,92270,3,3.251327625447058e-05
+123,FedFeRe_capped,1,iotsim-ip-camera-street,File Download,24,24,1.0
+123,FedFeRe_capped,1,iotsim-ip-camera-street,Ingress Tool Transfer,78,78,1.0
+123,FedFeRe_capped,1,iotsim-ip-camera-street,Merlin ICMP Flooding,213,213,1.0
+123,FedFeRe_capped,1,iotsim-ip-camera-street,Merlin TCP Flooding,413,413,1.0
+123,FedFeRe_capped,1,iotsim-ip-camera-street,Merlin UDP Flooding,103,103,1.0
+123,FedFeRe_capped,1,iotsim-ip-camera-street,Mirai GRE Flooding,7390,7390,1.0
+123,FedFeRe_capped,1,iotsim-ip-camera-street,Mirai TCP Flooding,11554,11554,1.0
+123,FedFeRe_capped,1,iotsim-ip-camera-street,Mirai UDP Flooding,10463,10463,1.0
+123,FedFeRe_capped,1,iotsim-ip-camera-street,Reporting,5,5,1.0
+123,FedFeRe_capped,1,iotsim-ip-camera-street,TCP Scan,2183,2183,1.0
+123,FedFeRe_capped,1,iotsim-ip-camera-street,Telnet Brute Force,494,494,1.0
+123,FedFeRe_capped,1,iotsim-predictive-maintenance,Benign,7426,1835,0.2471047670347428
+123,FedFeRe_capped,1,iotsim-stream-consumer,Benign,18462,13,0.0007041490629400932
+123,FedFeRe_capped,2,iotsim-combined-cycle-tls,Benign,182,173,0.9505494505494505
+123,FedFeRe_capped,2,iotsim-ip-camera-museum,Benign,115084,28,0.00024330054568836676
+123,FedFeRe_capped,2,iotsim-ip-camera-museum,Ingress Tool Transfer,3,3,1.0
+123,FedFeRe_capped,2,iotsim-ip-camera-museum,Merlin C&C Communication,183,183,1.0
+123,FedFeRe_capped,2,iotsim-ip-camera-museum,Merlin ICMP Flooding,216,216,1.0
+123,FedFeRe_capped,2,iotsim-ip-camera-museum,Merlin TCP Flooding,423,423,1.0
+123,FedFeRe_capped,2,iotsim-ip-camera-museum,Merlin UDP Flooding,100,100,1.0
+123,FedFeRe_capped,2,iotsim-ip-camera-museum,Mirai C&C Communication,10,10,1.0
+123,FedFeRe_capped,2,iotsim-ip-camera-museum,Mirai GRE Flooding,32694,32694,1.0
+123,FedFeRe_capped,2,iotsim-ip-camera-museum,Mirai TCP Flooding,34293,34293,1.0
+123,FedFeRe_capped,2,iotsim-ip-camera-museum,Mirai UDP Flooding,49883,49883,1.0
+123,FedFeRe_capped,2,iotsim-ip-camera-museum,TCP Scan,433,433,1.0
+123,FedFeRe_capped,2,iotsim-ip-camera-museum,Telnet Brute Force,490,490,1.0
+123,FedFeRe_capped,2,iotsim-ip-camera-street,Benign,92270,12,0.0001300531050178823
+123,FedFeRe_capped,2,iotsim-ip-camera-street,File Download,24,24,1.0
+123,FedFeRe_capped,2,iotsim-ip-camera-street,Ingress Tool Transfer,78,78,1.0
+123,FedFeRe_capped,2,iotsim-ip-camera-street,Merlin ICMP Flooding,213,213,1.0
+123,FedFeRe_capped,2,iotsim-ip-camera-street,Merlin TCP Flooding,413,413,1.0
+123,FedFeRe_capped,2,iotsim-ip-camera-street,Merlin UDP Flooding,103,103,1.0
+123,FedFeRe_capped,2,iotsim-ip-camera-street,Mirai GRE Flooding,7390,7390,1.0
+123,FedFeRe_capped,2,iotsim-ip-camera-street,Mirai TCP Flooding,11554,11554,1.0
+123,FedFeRe_capped,2,iotsim-ip-camera-street,Mirai UDP Flooding,10463,10463,1.0
+123,FedFeRe_capped,2,iotsim-ip-camera-street,Reporting,5,5,1.0
+123,FedFeRe_capped,2,iotsim-ip-camera-street,TCP Scan,2183,2183,1.0
+123,FedFeRe_capped,2,iotsim-ip-camera-street,Telnet Brute Force,494,494,1.0
+123,FedFeRe_capped,2,iotsim-predictive-maintenance,Benign,7426,1835,0.2471047670347428
+123,FedFeRe_capped,2,iotsim-stream-consumer,Benign,18462,30,0.0016249593760155996
+456,DMSFA_Gotham_V10style,0,iotsim-combined-cycle-tls,Benign,182,130,0.7142857142857143
+456,DMSFA_Gotham_V10style,0,iotsim-ip-camera-museum,Benign,115084,114998,0.9992527197525286
+456,DMSFA_Gotham_V10style,0,iotsim-ip-camera-museum,Ingress Tool Transfer,3,3,1.0
+456,DMSFA_Gotham_V10style,0,iotsim-ip-camera-museum,Merlin C&C Communication,183,183,1.0
+456,DMSFA_Gotham_V10style,0,iotsim-ip-camera-museum,Merlin ICMP Flooding,216,216,1.0
+456,DMSFA_Gotham_V10style,0,iotsim-ip-camera-museum,Merlin TCP Flooding,423,423,1.0
+456,DMSFA_Gotham_V10style,0,iotsim-ip-camera-museum,Merlin UDP Flooding,100,100,1.0
+456,DMSFA_Gotham_V10style,0,iotsim-ip-camera-museum,Mirai C&C Communication,10,10,1.0
+456,DMSFA_Gotham_V10style,0,iotsim-ip-camera-museum,Mirai GRE Flooding,32694,32694,1.0
+456,DMSFA_Gotham_V10style,0,iotsim-ip-camera-museum,Mirai TCP Flooding,34293,34293,1.0
+456,DMSFA_Gotham_V10style,0,iotsim-ip-camera-museum,Mirai UDP Flooding,49883,33267,0.6669005472806366
+456,DMSFA_Gotham_V10style,0,iotsim-ip-camera-museum,TCP Scan,433,421,0.9722863741339491
+456,DMSFA_Gotham_V10style,0,iotsim-ip-camera-museum,Telnet Brute Force,490,470,0.9591836734693877
+456,DMSFA_Gotham_V10style,0,iotsim-ip-camera-street,Benign,92270,92150,0.9986994689498212
+456,DMSFA_Gotham_V10style,0,iotsim-ip-camera-street,File Download,24,24,1.0
+456,DMSFA_Gotham_V10style,0,iotsim-ip-camera-street,Ingress Tool Transfer,78,78,1.0
+456,DMSFA_Gotham_V10style,0,iotsim-ip-camera-street,Merlin ICMP Flooding,213,213,1.0
+456,DMSFA_Gotham_V10style,0,iotsim-ip-camera-street,Merlin TCP Flooding,413,413,1.0
+456,DMSFA_Gotham_V10style,0,iotsim-ip-camera-street,Merlin UDP Flooding,103,103,1.0
+456,DMSFA_Gotham_V10style,0,iotsim-ip-camera-street,Mirai GRE Flooding,7390,7390,1.0
+456,DMSFA_Gotham_V10style,0,iotsim-ip-camera-street,Mirai TCP Flooding,11554,11554,1.0
+456,DMSFA_Gotham_V10style,0,iotsim-ip-camera-street,Mirai UDP Flooding,10463,10463,1.0
+456,DMSFA_Gotham_V10style,0,iotsim-ip-camera-street,Reporting,5,4,0.8
+456,DMSFA_Gotham_V10style,0,iotsim-ip-camera-street,TCP Scan,2183,2156,0.9876316994961063
+456,DMSFA_Gotham_V10style,0,iotsim-ip-camera-street,Telnet Brute Force,494,481,0.9736842105263158
+456,DMSFA_Gotham_V10style,0,iotsim-predictive-maintenance,Benign,7426,2783,0.3747643415028279
+456,DMSFA_Gotham_V10style,0,iotsim-stream-consumer,Benign,18462,18427,0.9981042140613151
+456,DMSFA_Gotham_V10style,1,iotsim-combined-cycle-tls,Benign,182,174,0.9560439560439561
+456,DMSFA_Gotham_V10style,1,iotsim-ip-camera-museum,Benign,115084,3014,0.02618956588231205
+456,DMSFA_Gotham_V10style,1,iotsim-ip-camera-museum,Ingress Tool Transfer,3,3,1.0
+456,DMSFA_Gotham_V10style,1,iotsim-ip-camera-museum,Merlin C&C Communication,183,183,1.0
+456,DMSFA_Gotham_V10style,1,iotsim-ip-camera-museum,Merlin ICMP Flooding,216,216,1.0
+456,DMSFA_Gotham_V10style,1,iotsim-ip-camera-museum,Merlin TCP Flooding,423,423,1.0
+456,DMSFA_Gotham_V10style,1,iotsim-ip-camera-museum,Merlin UDP Flooding,100,100,1.0
+456,DMSFA_Gotham_V10style,1,iotsim-ip-camera-museum,Mirai C&C Communication,10,10,1.0
+456,DMSFA_Gotham_V10style,1,iotsim-ip-camera-museum,Mirai GRE Flooding,32694,32694,1.0
+456,DMSFA_Gotham_V10style,1,iotsim-ip-camera-museum,Mirai TCP Flooding,34293,34293,1.0
+456,DMSFA_Gotham_V10style,1,iotsim-ip-camera-museum,Mirai UDP Flooding,49883,33267,0.6669005472806366
+456,DMSFA_Gotham_V10style,1,iotsim-ip-camera-museum,TCP Scan,433,433,1.0
+456,DMSFA_Gotham_V10style,1,iotsim-ip-camera-museum,Telnet Brute Force,490,490,1.0
+456,DMSFA_Gotham_V10style,1,iotsim-ip-camera-street,Benign,92270,2394,0.02594559445106752
+456,DMSFA_Gotham_V10style,1,iotsim-ip-camera-street,File Download,24,24,1.0
+456,DMSFA_Gotham_V10style,1,iotsim-ip-camera-street,Ingress Tool Transfer,78,78,1.0
+456,DMSFA_Gotham_V10style,1,iotsim-ip-camera-street,Merlin ICMP Flooding,213,213,1.0
+456,DMSFA_Gotham_V10style,1,iotsim-ip-camera-street,Merlin TCP Flooding,413,413,1.0
+456,DMSFA_Gotham_V10style,1,iotsim-ip-camera-street,Merlin UDP Flooding,103,103,1.0
+456,DMSFA_Gotham_V10style,1,iotsim-ip-camera-street,Mirai GRE Flooding,7390,7390,1.0
+456,DMSFA_Gotham_V10style,1,iotsim-ip-camera-street,Mirai TCP Flooding,11554,11554,1.0
+456,DMSFA_Gotham_V10style,1,iotsim-ip-camera-street,Mirai UDP Flooding,10463,6755,0.6456083341297907
+456,DMSFA_Gotham_V10style,1,iotsim-ip-camera-street,Reporting,5,5,1.0
+456,DMSFA_Gotham_V10style,1,iotsim-ip-camera-street,TCP Scan,2183,2183,1.0
+456,DMSFA_Gotham_V10style,1,iotsim-ip-camera-street,Telnet Brute Force,494,494,1.0
+456,DMSFA_Gotham_V10style,1,iotsim-predictive-maintenance,Benign,7426,1835,0.2471047670347428
+456,DMSFA_Gotham_V10style,1,iotsim-stream-consumer,Benign,18462,1548,0.08384790380240494
+456,DMSFA_Gotham_V10style,2,iotsim-combined-cycle-tls,Benign,182,174,0.9560439560439561
+456,DMSFA_Gotham_V10style,2,iotsim-ip-camera-museum,Benign,115084,1712,0.014876090507802996
+456,DMSFA_Gotham_V10style,2,iotsim-ip-camera-museum,Ingress Tool Transfer,3,3,1.0
+456,DMSFA_Gotham_V10style,2,iotsim-ip-camera-museum,Merlin C&C Communication,183,183,1.0
+456,DMSFA_Gotham_V10style,2,iotsim-ip-camera-museum,Merlin ICMP Flooding,216,216,1.0
+456,DMSFA_Gotham_V10style,2,iotsim-ip-camera-museum,Merlin TCP Flooding,423,423,1.0
+456,DMSFA_Gotham_V10style,2,iotsim-ip-camera-museum,Merlin UDP Flooding,100,100,1.0
+456,DMSFA_Gotham_V10style,2,iotsim-ip-camera-museum,Mirai C&C Communication,10,10,1.0
+456,DMSFA_Gotham_V10style,2,iotsim-ip-camera-museum,Mirai GRE Flooding,32694,32694,1.0
+456,DMSFA_Gotham_V10style,2,iotsim-ip-camera-museum,Mirai TCP Flooding,34293,34293,1.0
+456,DMSFA_Gotham_V10style,2,iotsim-ip-camera-museum,Mirai UDP Flooding,49883,33267,0.6669005472806366
+456,DMSFA_Gotham_V10style,2,iotsim-ip-camera-museum,TCP Scan,433,433,1.0
+456,DMSFA_Gotham_V10style,2,iotsim-ip-camera-museum,Telnet Brute Force,490,490,1.0
+456,DMSFA_Gotham_V10style,2,iotsim-ip-camera-street,Benign,92270,1573,0.017047794516094072
+456,DMSFA_Gotham_V10style,2,iotsim-ip-camera-street,File Download,24,24,1.0
+456,DMSFA_Gotham_V10style,2,iotsim-ip-camera-street,Ingress Tool Transfer,78,78,1.0
+456,DMSFA_Gotham_V10style,2,iotsim-ip-camera-street,Merlin ICMP Flooding,213,213,1.0
+456,DMSFA_Gotham_V10style,2,iotsim-ip-camera-street,Merlin TCP Flooding,413,413,1.0
+456,DMSFA_Gotham_V10style,2,iotsim-ip-camera-street,Merlin UDP Flooding,103,103,1.0
+456,DMSFA_Gotham_V10style,2,iotsim-ip-camera-street,Mirai GRE Flooding,7390,7390,1.0
+456,DMSFA_Gotham_V10style,2,iotsim-ip-camera-street,Mirai TCP Flooding,11554,11554,1.0
+456,DMSFA_Gotham_V10style,2,iotsim-ip-camera-street,Mirai UDP Flooding,10463,6755,0.6456083341297907
+456,DMSFA_Gotham_V10style,2,iotsim-ip-camera-street,Reporting,5,5,1.0
+456,DMSFA_Gotham_V10style,2,iotsim-ip-camera-street,TCP Scan,2183,2183,1.0
+456,DMSFA_Gotham_V10style,2,iotsim-ip-camera-street,Telnet Brute Force,494,494,1.0
+456,DMSFA_Gotham_V10style,2,iotsim-predictive-maintenance,Benign,7426,1791,0.24117963910584433
+456,DMSFA_Gotham_V10style,2,iotsim-stream-consumer,Benign,18462,560,0.03033257501895786
+456,Dense_FedAvg,0,iotsim-combined-cycle-tls,Benign,182,174,0.9560439560439561
+456,Dense_FedAvg,0,iotsim-ip-camera-museum,Benign,115084,2501,0.021731952313093043
+456,Dense_FedAvg,0,iotsim-ip-camera-museum,Ingress Tool Transfer,3,3,1.0
+456,Dense_FedAvg,0,iotsim-ip-camera-museum,Merlin C&C Communication,183,183,1.0
+456,Dense_FedAvg,0,iotsim-ip-camera-museum,Merlin ICMP Flooding,216,216,1.0
+456,Dense_FedAvg,0,iotsim-ip-camera-museum,Merlin TCP Flooding,423,423,1.0
+456,Dense_FedAvg,0,iotsim-ip-camera-museum,Merlin UDP Flooding,100,100,1.0
+456,Dense_FedAvg,0,iotsim-ip-camera-museum,Mirai C&C Communication,10,10,1.0
+456,Dense_FedAvg,0,iotsim-ip-camera-museum,Mirai GRE Flooding,32694,32694,1.0
+456,Dense_FedAvg,0,iotsim-ip-camera-museum,Mirai TCP Flooding,34293,34293,1.0
+456,Dense_FedAvg,0,iotsim-ip-camera-museum,Mirai UDP Flooding,49883,33267,0.6669005472806366
+456,Dense_FedAvg,0,iotsim-ip-camera-museum,TCP Scan,433,433,1.0
+456,Dense_FedAvg,0,iotsim-ip-camera-museum,Telnet Brute Force,490,490,1.0
+456,Dense_FedAvg,0,iotsim-ip-camera-street,Benign,92270,1465,0.01587731657093313
+456,Dense_FedAvg,0,iotsim-ip-camera-street,File Download,24,24,1.0
+456,Dense_FedAvg,0,iotsim-ip-camera-street,Ingress Tool Transfer,78,78,1.0
+456,Dense_FedAvg,0,iotsim-ip-camera-street,Merlin ICMP Flooding,213,213,1.0
+456,Dense_FedAvg,0,iotsim-ip-camera-street,Merlin TCP Flooding,413,413,1.0
+456,Dense_FedAvg,0,iotsim-ip-camera-street,Merlin UDP Flooding,103,103,1.0
+456,Dense_FedAvg,0,iotsim-ip-camera-street,Mirai GRE Flooding,7390,7390,1.0
+456,Dense_FedAvg,0,iotsim-ip-camera-street,Mirai TCP Flooding,11554,11554,1.0
+456,Dense_FedAvg,0,iotsim-ip-camera-street,Mirai UDP Flooding,10463,6755,0.6456083341297907
+456,Dense_FedAvg,0,iotsim-ip-camera-street,Reporting,5,5,1.0
+456,Dense_FedAvg,0,iotsim-ip-camera-street,TCP Scan,2183,2183,1.0
+456,Dense_FedAvg,0,iotsim-ip-camera-street,Telnet Brute Force,494,494,1.0
+456,Dense_FedAvg,0,iotsim-predictive-maintenance,Benign,7426,3667,0.4938055480743334
+456,Dense_FedAvg,0,iotsim-stream-consumer,Benign,18462,6852,0.371140721481963
+456,Dense_FedAvg,1,iotsim-combined-cycle-tls,Benign,182,174,0.9560439560439561
+456,Dense_FedAvg,1,iotsim-ip-camera-museum,Benign,115084,2501,0.021731952313093043
+456,Dense_FedAvg,1,iotsim-ip-camera-museum,Ingress Tool Transfer,3,3,1.0
+456,Dense_FedAvg,1,iotsim-ip-camera-museum,Merlin C&C Communication,183,183,1.0
+456,Dense_FedAvg,1,iotsim-ip-camera-museum,Merlin ICMP Flooding,216,216,1.0
+456,Dense_FedAvg,1,iotsim-ip-camera-museum,Merlin TCP Flooding,423,423,1.0
+456,Dense_FedAvg,1,iotsim-ip-camera-museum,Merlin UDP Flooding,100,100,1.0
+456,Dense_FedAvg,1,iotsim-ip-camera-museum,Mirai C&C Communication,10,10,1.0
+456,Dense_FedAvg,1,iotsim-ip-camera-museum,Mirai GRE Flooding,32694,32694,1.0
+456,Dense_FedAvg,1,iotsim-ip-camera-museum,Mirai TCP Flooding,34293,34293,1.0
+456,Dense_FedAvg,1,iotsim-ip-camera-museum,Mirai UDP Flooding,49883,33267,0.6669005472806366
+456,Dense_FedAvg,1,iotsim-ip-camera-museum,TCP Scan,433,433,1.0
+456,Dense_FedAvg,1,iotsim-ip-camera-museum,Telnet Brute Force,490,490,1.0
+456,Dense_FedAvg,1,iotsim-ip-camera-street,Benign,92270,1465,0.01587731657093313
+456,Dense_FedAvg,1,iotsim-ip-camera-street,File Download,24,24,1.0
+456,Dense_FedAvg,1,iotsim-ip-camera-street,Ingress Tool Transfer,78,78,1.0
+456,Dense_FedAvg,1,iotsim-ip-camera-street,Merlin ICMP Flooding,213,213,1.0
+456,Dense_FedAvg,1,iotsim-ip-camera-street,Merlin TCP Flooding,413,413,1.0
+456,Dense_FedAvg,1,iotsim-ip-camera-street,Merlin UDP Flooding,103,103,1.0
+456,Dense_FedAvg,1,iotsim-ip-camera-street,Mirai GRE Flooding,7390,7390,1.0
+456,Dense_FedAvg,1,iotsim-ip-camera-street,Mirai TCP Flooding,11554,11554,1.0
+456,Dense_FedAvg,1,iotsim-ip-camera-street,Mirai UDP Flooding,10463,6755,0.6456083341297907
+456,Dense_FedAvg,1,iotsim-ip-camera-street,Reporting,5,5,1.0
+456,Dense_FedAvg,1,iotsim-ip-camera-street,TCP Scan,2183,2183,1.0
+456,Dense_FedAvg,1,iotsim-ip-camera-street,Telnet Brute Force,494,494,1.0
+456,Dense_FedAvg,1,iotsim-predictive-maintenance,Benign,7426,3667,0.4938055480743334
+456,Dense_FedAvg,1,iotsim-stream-consumer,Benign,18462,6852,0.371140721481963
+456,Dense_FedAvg,2,iotsim-combined-cycle-tls,Benign,182,174,0.9560439560439561
+456,Dense_FedAvg,2,iotsim-ip-camera-museum,Benign,115084,2501,0.021731952313093043
+456,Dense_FedAvg,2,iotsim-ip-camera-museum,Ingress Tool Transfer,3,3,1.0
+456,Dense_FedAvg,2,iotsim-ip-camera-museum,Merlin C&C Communication,183,183,1.0
+456,Dense_FedAvg,2,iotsim-ip-camera-museum,Merlin ICMP Flooding,216,216,1.0
+456,Dense_FedAvg,2,iotsim-ip-camera-museum,Merlin TCP Flooding,423,423,1.0
+456,Dense_FedAvg,2,iotsim-ip-camera-museum,Merlin UDP Flooding,100,100,1.0
+456,Dense_FedAvg,2,iotsim-ip-camera-museum,Mirai C&C Communication,10,10,1.0
+456,Dense_FedAvg,2,iotsim-ip-camera-museum,Mirai GRE Flooding,32694,32694,1.0
+456,Dense_FedAvg,2,iotsim-ip-camera-museum,Mirai TCP Flooding,34293,34293,1.0
+456,Dense_FedAvg,2,iotsim-ip-camera-museum,Mirai UDP Flooding,49883,33267,0.6669005472806366
+456,Dense_FedAvg,2,iotsim-ip-camera-museum,TCP Scan,433,433,1.0
+456,Dense_FedAvg,2,iotsim-ip-camera-museum,Telnet Brute Force,490,490,1.0
+456,Dense_FedAvg,2,iotsim-ip-camera-street,Benign,92270,1465,0.01587731657093313
+456,Dense_FedAvg,2,iotsim-ip-camera-street,File Download,24,24,1.0
+456,Dense_FedAvg,2,iotsim-ip-camera-street,Ingress Tool Transfer,78,78,1.0
+456,Dense_FedAvg,2,iotsim-ip-camera-street,Merlin ICMP Flooding,213,213,1.0
+456,Dense_FedAvg,2,iotsim-ip-camera-street,Merlin TCP Flooding,413,413,1.0
+456,Dense_FedAvg,2,iotsim-ip-camera-street,Merlin UDP Flooding,103,103,1.0
+456,Dense_FedAvg,2,iotsim-ip-camera-street,Mirai GRE Flooding,7390,7390,1.0
+456,Dense_FedAvg,2,iotsim-ip-camera-street,Mirai TCP Flooding,11554,11554,1.0
+456,Dense_FedAvg,2,iotsim-ip-camera-street,Mirai UDP Flooding,10463,6755,0.6456083341297907
+456,Dense_FedAvg,2,iotsim-ip-camera-street,Reporting,5,5,1.0
+456,Dense_FedAvg,2,iotsim-ip-camera-street,TCP Scan,2183,2183,1.0
+456,Dense_FedAvg,2,iotsim-ip-camera-street,Telnet Brute Force,494,494,1.0
+456,Dense_FedAvg,2,iotsim-predictive-maintenance,Benign,7426,3667,0.4938055480743334
+456,Dense_FedAvg,2,iotsim-stream-consumer,Benign,18462,6852,0.371140721481963
+456,FedFeRe_adapted,0,iotsim-combined-cycle-tls,Benign,182,178,0.978021978021978
+456,FedFeRe_adapted,0,iotsim-ip-camera-museum,Benign,115084,2749,0.023886900003475722
+456,FedFeRe_adapted,0,iotsim-ip-camera-museum,Ingress Tool Transfer,3,3,1.0
+456,FedFeRe_adapted,0,iotsim-ip-camera-museum,Merlin C&C Communication,183,183,1.0
+456,FedFeRe_adapted,0,iotsim-ip-camera-museum,Merlin ICMP Flooding,216,216,1.0
+456,FedFeRe_adapted,0,iotsim-ip-camera-museum,Merlin TCP Flooding,423,423,1.0
+456,FedFeRe_adapted,0,iotsim-ip-camera-museum,Merlin UDP Flooding,100,100,1.0
+456,FedFeRe_adapted,0,iotsim-ip-camera-museum,Mirai C&C Communication,10,10,1.0
+456,FedFeRe_adapted,0,iotsim-ip-camera-museum,Mirai GRE Flooding,32694,32694,1.0
+456,FedFeRe_adapted,0,iotsim-ip-camera-museum,Mirai TCP Flooding,34293,34293,1.0
+456,FedFeRe_adapted,0,iotsim-ip-camera-museum,Mirai UDP Flooding,49883,33267,0.6669005472806366
+456,FedFeRe_adapted,0,iotsim-ip-camera-museum,TCP Scan,433,433,1.0
+456,FedFeRe_adapted,0,iotsim-ip-camera-museum,Telnet Brute Force,490,490,1.0
+456,FedFeRe_adapted,0,iotsim-ip-camera-street,Benign,92270,1959,0.021231169394169285
+456,FedFeRe_adapted,0,iotsim-ip-camera-street,File Download,24,24,1.0
+456,FedFeRe_adapted,0,iotsim-ip-camera-street,Ingress Tool Transfer,78,78,1.0
+456,FedFeRe_adapted,0,iotsim-ip-camera-street,Merlin ICMP Flooding,213,213,1.0
+456,FedFeRe_adapted,0,iotsim-ip-camera-street,Merlin TCP Flooding,413,413,1.0
+456,FedFeRe_adapted,0,iotsim-ip-camera-street,Merlin UDP Flooding,103,103,1.0
+456,FedFeRe_adapted,0,iotsim-ip-camera-street,Mirai GRE Flooding,7390,7390,1.0
+456,FedFeRe_adapted,0,iotsim-ip-camera-street,Mirai TCP Flooding,11554,11554,1.0
+456,FedFeRe_adapted,0,iotsim-ip-camera-street,Mirai UDP Flooding,10463,6755,0.6456083341297907
+456,FedFeRe_adapted,0,iotsim-ip-camera-street,Reporting,5,5,1.0
+456,FedFeRe_adapted,0,iotsim-ip-camera-street,TCP Scan,2183,2183,1.0
+456,FedFeRe_adapted,0,iotsim-ip-camera-street,Telnet Brute Force,494,494,1.0
+456,FedFeRe_adapted,0,iotsim-predictive-maintenance,Benign,7426,3409,0.45906275249124695
+456,FedFeRe_adapted,0,iotsim-stream-consumer,Benign,18462,3065,0.16601668291626043
+456,FedFeRe_adapted,1,iotsim-combined-cycle-tls,Benign,182,178,0.978021978021978
+456,FedFeRe_adapted,1,iotsim-ip-camera-museum,Benign,115084,2749,0.023886900003475722
+456,FedFeRe_adapted,1,iotsim-ip-camera-museum,Ingress Tool Transfer,3,3,1.0
+456,FedFeRe_adapted,1,iotsim-ip-camera-museum,Merlin C&C Communication,183,183,1.0
+456,FedFeRe_adapted,1,iotsim-ip-camera-museum,Merlin ICMP Flooding,216,216,1.0
+456,FedFeRe_adapted,1,iotsim-ip-camera-museum,Merlin TCP Flooding,423,423,1.0
+456,FedFeRe_adapted,1,iotsim-ip-camera-museum,Merlin UDP Flooding,100,100,1.0
+456,FedFeRe_adapted,1,iotsim-ip-camera-museum,Mirai C&C Communication,10,10,1.0
+456,FedFeRe_adapted,1,iotsim-ip-camera-museum,Mirai GRE Flooding,32694,32694,1.0
+456,FedFeRe_adapted,1,iotsim-ip-camera-museum,Mirai TCP Flooding,34293,34293,1.0
+456,FedFeRe_adapted,1,iotsim-ip-camera-museum,Mirai UDP Flooding,49883,33267,0.6669005472806366
+456,FedFeRe_adapted,1,iotsim-ip-camera-museum,TCP Scan,433,433,1.0
+456,FedFeRe_adapted,1,iotsim-ip-camera-museum,Telnet Brute Force,490,490,1.0
+456,FedFeRe_adapted,1,iotsim-ip-camera-street,Benign,92270,1959,0.021231169394169285
+456,FedFeRe_adapted,1,iotsim-ip-camera-street,File Download,24,24,1.0
+456,FedFeRe_adapted,1,iotsim-ip-camera-street,Ingress Tool Transfer,78,78,1.0
+456,FedFeRe_adapted,1,iotsim-ip-camera-street,Merlin ICMP Flooding,213,213,1.0
+456,FedFeRe_adapted,1,iotsim-ip-camera-street,Merlin TCP Flooding,413,413,1.0
+456,FedFeRe_adapted,1,iotsim-ip-camera-street,Merlin UDP Flooding,103,103,1.0
+456,FedFeRe_adapted,1,iotsim-ip-camera-street,Mirai GRE Flooding,7390,7390,1.0
+456,FedFeRe_adapted,1,iotsim-ip-camera-street,Mirai TCP Flooding,11554,11554,1.0
+456,FedFeRe_adapted,1,iotsim-ip-camera-street,Mirai UDP Flooding,10463,6755,0.6456083341297907
+456,FedFeRe_adapted,1,iotsim-ip-camera-street,Reporting,5,5,1.0
+456,FedFeRe_adapted,1,iotsim-ip-camera-street,TCP Scan,2183,2183,1.0
+456,FedFeRe_adapted,1,iotsim-ip-camera-street,Telnet Brute Force,494,494,1.0
+456,FedFeRe_adapted,1,iotsim-predictive-maintenance,Benign,7426,3409,0.45906275249124695
+456,FedFeRe_adapted,1,iotsim-stream-consumer,Benign,18462,3065,0.16601668291626043
+456,FedFeRe_adapted,2,iotsim-combined-cycle-tls,Benign,182,178,0.978021978021978
+456,FedFeRe_adapted,2,iotsim-ip-camera-museum,Benign,115084,2749,0.023886900003475722
+456,FedFeRe_adapted,2,iotsim-ip-camera-museum,Ingress Tool Transfer,3,3,1.0
+456,FedFeRe_adapted,2,iotsim-ip-camera-museum,Merlin C&C Communication,183,183,1.0
+456,FedFeRe_adapted,2,iotsim-ip-camera-museum,Merlin ICMP Flooding,216,216,1.0
+456,FedFeRe_adapted,2,iotsim-ip-camera-museum,Merlin TCP Flooding,423,423,1.0
+456,FedFeRe_adapted,2,iotsim-ip-camera-museum,Merlin UDP Flooding,100,100,1.0
+456,FedFeRe_adapted,2,iotsim-ip-camera-museum,Mirai C&C Communication,10,10,1.0
+456,FedFeRe_adapted,2,iotsim-ip-camera-museum,Mirai GRE Flooding,32694,32694,1.0
+456,FedFeRe_adapted,2,iotsim-ip-camera-museum,Mirai TCP Flooding,34293,34293,1.0
+456,FedFeRe_adapted,2,iotsim-ip-camera-museum,Mirai UDP Flooding,49883,33267,0.6669005472806366
+456,FedFeRe_adapted,2,iotsim-ip-camera-museum,TCP Scan,433,433,1.0
+456,FedFeRe_adapted,2,iotsim-ip-camera-museum,Telnet Brute Force,490,490,1.0
+456,FedFeRe_adapted,2,iotsim-ip-camera-street,Benign,92270,1959,0.021231169394169285
+456,FedFeRe_adapted,2,iotsim-ip-camera-street,File Download,24,24,1.0
+456,FedFeRe_adapted,2,iotsim-ip-camera-street,Ingress Tool Transfer,78,78,1.0
+456,FedFeRe_adapted,2,iotsim-ip-camera-street,Merlin ICMP Flooding,213,213,1.0
+456,FedFeRe_adapted,2,iotsim-ip-camera-street,Merlin TCP Flooding,413,413,1.0
+456,FedFeRe_adapted,2,iotsim-ip-camera-street,Merlin UDP Flooding,103,103,1.0
+456,FedFeRe_adapted,2,iotsim-ip-camera-street,Mirai GRE Flooding,7390,7390,1.0
+456,FedFeRe_adapted,2,iotsim-ip-camera-street,Mirai TCP Flooding,11554,11554,1.0
+456,FedFeRe_adapted,2,iotsim-ip-camera-street,Mirai UDP Flooding,10463,6755,0.6456083341297907
+456,FedFeRe_adapted,2,iotsim-ip-camera-street,Reporting,5,5,1.0
+456,FedFeRe_adapted,2,iotsim-ip-camera-street,TCP Scan,2183,2183,1.0
+456,FedFeRe_adapted,2,iotsim-ip-camera-street,Telnet Brute Force,494,494,1.0
+456,FedFeRe_adapted,2,iotsim-predictive-maintenance,Benign,7426,3409,0.45906275249124695
+456,FedFeRe_adapted,2,iotsim-stream-consumer,Benign,18462,3065,0.16601668291626043
+456,FedFeRe_capped,0,iotsim-combined-cycle-tls,Benign,182,174,0.9560439560439561
+456,FedFeRe_capped,0,iotsim-ip-camera-museum,Benign,115084,505,0.004388099127593758
+456,FedFeRe_capped,0,iotsim-ip-camera-museum,Ingress Tool Transfer,3,3,1.0
+456,FedFeRe_capped,0,iotsim-ip-camera-museum,Merlin C&C Communication,183,183,1.0
+456,FedFeRe_capped,0,iotsim-ip-camera-museum,Merlin ICMP Flooding,216,216,1.0
+456,FedFeRe_capped,0,iotsim-ip-camera-museum,Merlin TCP Flooding,423,423,1.0
+456,FedFeRe_capped,0,iotsim-ip-camera-museum,Merlin UDP Flooding,100,100,1.0
+456,FedFeRe_capped,0,iotsim-ip-camera-museum,Mirai C&C Communication,10,10,1.0
+456,FedFeRe_capped,0,iotsim-ip-camera-museum,Mirai GRE Flooding,32694,32694,1.0
+456,FedFeRe_capped,0,iotsim-ip-camera-museum,Mirai TCP Flooding,34293,34293,1.0
+456,FedFeRe_capped,0,iotsim-ip-camera-museum,Mirai UDP Flooding,49883,49883,1.0
+456,FedFeRe_capped,0,iotsim-ip-camera-museum,TCP Scan,433,433,1.0
+456,FedFeRe_capped,0,iotsim-ip-camera-museum,Telnet Brute Force,490,490,1.0
+456,FedFeRe_capped,0,iotsim-ip-camera-street,Benign,92270,289,0.0031321122791806654
+456,FedFeRe_capped,0,iotsim-ip-camera-street,File Download,24,24,1.0
+456,FedFeRe_capped,0,iotsim-ip-camera-street,Ingress Tool Transfer,78,78,1.0
+456,FedFeRe_capped,0,iotsim-ip-camera-street,Merlin ICMP Flooding,213,213,1.0
+456,FedFeRe_capped,0,iotsim-ip-camera-street,Merlin TCP Flooding,413,413,1.0
+456,FedFeRe_capped,0,iotsim-ip-camera-street,Merlin UDP Flooding,103,103,1.0
+456,FedFeRe_capped,0,iotsim-ip-camera-street,Mirai GRE Flooding,7390,7390,1.0
+456,FedFeRe_capped,0,iotsim-ip-camera-street,Mirai TCP Flooding,11554,11554,1.0
+456,FedFeRe_capped,0,iotsim-ip-camera-street,Mirai UDP Flooding,10463,10463,1.0
+456,FedFeRe_capped,0,iotsim-ip-camera-street,Reporting,5,5,1.0
+456,FedFeRe_capped,0,iotsim-ip-camera-street,TCP Scan,2183,2183,1.0
+456,FedFeRe_capped,0,iotsim-ip-camera-street,Telnet Brute Force,494,494,1.0
+456,FedFeRe_capped,0,iotsim-predictive-maintenance,Benign,7426,6413,0.8635873956369513
+456,FedFeRe_capped,0,iotsim-stream-consumer,Benign,18462,173,0.009370599068356624
+456,FedFeRe_capped,1,iotsim-combined-cycle-tls,Benign,182,173,0.9505494505494505
+456,FedFeRe_capped,1,iotsim-ip-camera-museum,Benign,115084,120,0.0010427166243787147
+456,FedFeRe_capped,1,iotsim-ip-camera-museum,Ingress Tool Transfer,3,3,1.0
+456,FedFeRe_capped,1,iotsim-ip-camera-museum,Merlin C&C Communication,183,183,1.0
+456,FedFeRe_capped,1,iotsim-ip-camera-museum,Merlin ICMP Flooding,216,216,1.0
+456,FedFeRe_capped,1,iotsim-ip-camera-museum,Merlin TCP Flooding,423,423,1.0
+456,FedFeRe_capped,1,iotsim-ip-camera-museum,Merlin UDP Flooding,100,100,1.0
+456,FedFeRe_capped,1,iotsim-ip-camera-museum,Mirai C&C Communication,10,10,1.0
+456,FedFeRe_capped,1,iotsim-ip-camera-museum,Mirai GRE Flooding,32694,32694,1.0
+456,FedFeRe_capped,1,iotsim-ip-camera-museum,Mirai TCP Flooding,34293,34293,1.0
+456,FedFeRe_capped,1,iotsim-ip-camera-museum,Mirai UDP Flooding,49883,49883,1.0
+456,FedFeRe_capped,1,iotsim-ip-camera-museum,TCP Scan,433,433,1.0
+456,FedFeRe_capped,1,iotsim-ip-camera-museum,Telnet Brute Force,490,490,1.0
+456,FedFeRe_capped,1,iotsim-ip-camera-street,Benign,92270,29,0.00031429500379321555
+456,FedFeRe_capped,1,iotsim-ip-camera-street,File Download,24,24,1.0
+456,FedFeRe_capped,1,iotsim-ip-camera-street,Ingress Tool Transfer,78,78,1.0
+456,FedFeRe_capped,1,iotsim-ip-camera-street,Merlin ICMP Flooding,213,213,1.0
+456,FedFeRe_capped,1,iotsim-ip-camera-street,Merlin TCP Flooding,413,413,1.0
+456,FedFeRe_capped,1,iotsim-ip-camera-street,Merlin UDP Flooding,103,103,1.0
+456,FedFeRe_capped,1,iotsim-ip-camera-street,Mirai GRE Flooding,7390,7390,1.0
+456,FedFeRe_capped,1,iotsim-ip-camera-street,Mirai TCP Flooding,11554,11554,1.0
+456,FedFeRe_capped,1,iotsim-ip-camera-street,Mirai UDP Flooding,10463,10463,1.0
+456,FedFeRe_capped,1,iotsim-ip-camera-street,Reporting,5,5,1.0
+456,FedFeRe_capped,1,iotsim-ip-camera-street,TCP Scan,2183,2183,1.0
+456,FedFeRe_capped,1,iotsim-ip-camera-street,Telnet Brute Force,494,494,1.0
+456,FedFeRe_capped,1,iotsim-predictive-maintenance,Benign,7426,1835,0.2471047670347428
+456,FedFeRe_capped,1,iotsim-stream-consumer,Benign,18462,54,0.0029249268768280793
+456,FedFeRe_capped,2,iotsim-combined-cycle-tls,Benign,182,171,0.9395604395604396
+456,FedFeRe_capped,2,iotsim-ip-camera-museum,Benign,115084,289,0.002511209203712071
+456,FedFeRe_capped,2,iotsim-ip-camera-museum,Ingress Tool Transfer,3,3,1.0
+456,FedFeRe_capped,2,iotsim-ip-camera-museum,Merlin C&C Communication,183,183,1.0
+456,FedFeRe_capped,2,iotsim-ip-camera-museum,Merlin ICMP Flooding,216,216,1.0
+456,FedFeRe_capped,2,iotsim-ip-camera-museum,Merlin TCP Flooding,423,423,1.0
+456,FedFeRe_capped,2,iotsim-ip-camera-museum,Merlin UDP Flooding,100,100,1.0
+456,FedFeRe_capped,2,iotsim-ip-camera-museum,Mirai C&C Communication,10,10,1.0
+456,FedFeRe_capped,2,iotsim-ip-camera-museum,Mirai GRE Flooding,32694,32694,1.0
+456,FedFeRe_capped,2,iotsim-ip-camera-museum,Mirai TCP Flooding,34293,34293,1.0
+456,FedFeRe_capped,2,iotsim-ip-camera-museum,Mirai UDP Flooding,49883,49883,1.0
+456,FedFeRe_capped,2,iotsim-ip-camera-museum,TCP Scan,433,433,1.0
+456,FedFeRe_capped,2,iotsim-ip-camera-museum,Telnet Brute Force,490,490,1.0
+456,FedFeRe_capped,2,iotsim-ip-camera-street,Benign,92270,102,0.0011054513926519996
+456,FedFeRe_capped,2,iotsim-ip-camera-street,File Download,24,24,1.0
+456,FedFeRe_capped,2,iotsim-ip-camera-street,Ingress Tool Transfer,78,78,1.0
+456,FedFeRe_capped,2,iotsim-ip-camera-street,Merlin ICMP Flooding,213,213,1.0
+456,FedFeRe_capped,2,iotsim-ip-camera-street,Merlin TCP Flooding,413,413,1.0
+456,FedFeRe_capped,2,iotsim-ip-camera-street,Merlin UDP Flooding,103,103,1.0
+456,FedFeRe_capped,2,iotsim-ip-camera-street,Mirai GRE Flooding,7390,7390,1.0
+456,FedFeRe_capped,2,iotsim-ip-camera-street,Mirai TCP Flooding,11554,11554,1.0
+456,FedFeRe_capped,2,iotsim-ip-camera-street,Mirai UDP Flooding,10463,10463,1.0
+456,FedFeRe_capped,2,iotsim-ip-camera-street,Reporting,5,5,1.0
+456,FedFeRe_capped,2,iotsim-ip-camera-street,TCP Scan,2183,2183,1.0
+456,FedFeRe_capped,2,iotsim-ip-camera-street,Telnet Brute Force,494,494,1.0
+456,FedFeRe_capped,2,iotsim-predictive-maintenance,Benign,7426,1835,0.2471047670347428
+456,FedFeRe_capped,2,iotsim-stream-consumer,Benign,18462,106,0.005741523128588452
+789,DMSFA_Gotham_V10style,0,iotsim-combined-cycle-tls,Benign,182,85,0.46703296703296704
+789,DMSFA_Gotham_V10style,0,iotsim-ip-camera-museum,Benign,115084,310,0.002693684612978346
+789,DMSFA_Gotham_V10style,0,iotsim-ip-camera-museum,Ingress Tool Transfer,3,3,1.0
+789,DMSFA_Gotham_V10style,0,iotsim-ip-camera-museum,Merlin C&C Communication,183,183,1.0
+789,DMSFA_Gotham_V10style,0,iotsim-ip-camera-museum,Merlin ICMP Flooding,216,216,1.0
+789,DMSFA_Gotham_V10style,0,iotsim-ip-camera-museum,Merlin TCP Flooding,423,423,1.0
+789,DMSFA_Gotham_V10style,0,iotsim-ip-camera-museum,Merlin UDP Flooding,100,100,1.0
+789,DMSFA_Gotham_V10style,0,iotsim-ip-camera-museum,Mirai C&C Communication,10,10,1.0
+789,DMSFA_Gotham_V10style,0,iotsim-ip-camera-museum,Mirai GRE Flooding,32694,32694,1.0
+789,DMSFA_Gotham_V10style,0,iotsim-ip-camera-museum,Mirai TCP Flooding,34293,34293,1.0
+789,DMSFA_Gotham_V10style,0,iotsim-ip-camera-museum,Mirai UDP Flooding,49883,49883,1.0
+789,DMSFA_Gotham_V10style,0,iotsim-ip-camera-museum,TCP Scan,433,433,1.0
+789,DMSFA_Gotham_V10style,0,iotsim-ip-camera-museum,Telnet Brute Force,490,490,1.0
+789,DMSFA_Gotham_V10style,0,iotsim-ip-camera-street,Benign,92270,176,0.0019074455402622737
+789,DMSFA_Gotham_V10style,0,iotsim-ip-camera-street,File Download,24,24,1.0
+789,DMSFA_Gotham_V10style,0,iotsim-ip-camera-street,Ingress Tool Transfer,78,78,1.0
+789,DMSFA_Gotham_V10style,0,iotsim-ip-camera-street,Merlin ICMP Flooding,213,213,1.0
+789,DMSFA_Gotham_V10style,0,iotsim-ip-camera-street,Merlin TCP Flooding,413,413,1.0
+789,DMSFA_Gotham_V10style,0,iotsim-ip-camera-street,Merlin UDP Flooding,103,103,1.0
+789,DMSFA_Gotham_V10style,0,iotsim-ip-camera-street,Mirai GRE Flooding,7390,7390,1.0
+789,DMSFA_Gotham_V10style,0,iotsim-ip-camera-street,Mirai TCP Flooding,11554,11554,1.0
+789,DMSFA_Gotham_V10style,0,iotsim-ip-camera-street,Mirai UDP Flooding,10463,10463,1.0
+789,DMSFA_Gotham_V10style,0,iotsim-ip-camera-street,Reporting,5,5,1.0
+789,DMSFA_Gotham_V10style,0,iotsim-ip-camera-street,TCP Scan,2183,2183,1.0
+789,DMSFA_Gotham_V10style,0,iotsim-ip-camera-street,Telnet Brute Force,494,494,1.0
+789,DMSFA_Gotham_V10style,0,iotsim-predictive-maintenance,Benign,7426,6848,0.9221653649340156
+789,DMSFA_Gotham_V10style,0,iotsim-stream-consumer,Benign,18462,173,0.009370599068356624
+789,DMSFA_Gotham_V10style,1,iotsim-combined-cycle-tls,Benign,182,182,1.0
+789,DMSFA_Gotham_V10style,1,iotsim-ip-camera-museum,Benign,115084,43197,0.37535191686072783
+789,DMSFA_Gotham_V10style,1,iotsim-ip-camera-museum,Ingress Tool Transfer,3,3,1.0
+789,DMSFA_Gotham_V10style,1,iotsim-ip-camera-museum,Merlin C&C Communication,183,183,1.0
+789,DMSFA_Gotham_V10style,1,iotsim-ip-camera-museum,Merlin ICMP Flooding,216,216,1.0
+789,DMSFA_Gotham_V10style,1,iotsim-ip-camera-museum,Merlin TCP Flooding,423,423,1.0
+789,DMSFA_Gotham_V10style,1,iotsim-ip-camera-museum,Merlin UDP Flooding,100,100,1.0
+789,DMSFA_Gotham_V10style,1,iotsim-ip-camera-museum,Mirai C&C Communication,10,10,1.0
+789,DMSFA_Gotham_V10style,1,iotsim-ip-camera-museum,Mirai GRE Flooding,32694,32694,1.0
+789,DMSFA_Gotham_V10style,1,iotsim-ip-camera-museum,Mirai TCP Flooding,34293,34293,1.0
+789,DMSFA_Gotham_V10style,1,iotsim-ip-camera-museum,Mirai UDP Flooding,49883,49883,1.0
+789,DMSFA_Gotham_V10style,1,iotsim-ip-camera-museum,TCP Scan,433,433,1.0
+789,DMSFA_Gotham_V10style,1,iotsim-ip-camera-museum,Telnet Brute Force,490,490,1.0
+789,DMSFA_Gotham_V10style,1,iotsim-ip-camera-street,Benign,92270,36682,0.3975506665221632
+789,DMSFA_Gotham_V10style,1,iotsim-ip-camera-street,File Download,24,24,1.0
+789,DMSFA_Gotham_V10style,1,iotsim-ip-camera-street,Ingress Tool Transfer,78,78,1.0
+789,DMSFA_Gotham_V10style,1,iotsim-ip-camera-street,Merlin ICMP Flooding,213,213,1.0
+789,DMSFA_Gotham_V10style,1,iotsim-ip-camera-street,Merlin TCP Flooding,413,413,1.0
+789,DMSFA_Gotham_V10style,1,iotsim-ip-camera-street,Merlin UDP Flooding,103,103,1.0
+789,DMSFA_Gotham_V10style,1,iotsim-ip-camera-street,Mirai GRE Flooding,7390,7390,1.0
+789,DMSFA_Gotham_V10style,1,iotsim-ip-camera-street,Mirai TCP Flooding,11554,11554,1.0
+789,DMSFA_Gotham_V10style,1,iotsim-ip-camera-street,Mirai UDP Flooding,10463,10463,1.0
+789,DMSFA_Gotham_V10style,1,iotsim-ip-camera-street,Reporting,5,5,1.0
+789,DMSFA_Gotham_V10style,1,iotsim-ip-camera-street,TCP Scan,2183,2183,1.0
+789,DMSFA_Gotham_V10style,1,iotsim-ip-camera-street,Telnet Brute Force,494,494,1.0
+789,DMSFA_Gotham_V10style,1,iotsim-predictive-maintenance,Benign,7426,1835,0.2471047670347428
+789,DMSFA_Gotham_V10style,1,iotsim-stream-consumer,Benign,18462,2486,0.13465496695915935
+789,DMSFA_Gotham_V10style,2,iotsim-combined-cycle-tls,Benign,182,174,0.9560439560439561
+789,DMSFA_Gotham_V10style,2,iotsim-ip-camera-museum,Benign,115084,1712,0.014876090507802996
+789,DMSFA_Gotham_V10style,2,iotsim-ip-camera-museum,Ingress Tool Transfer,3,3,1.0
+789,DMSFA_Gotham_V10style,2,iotsim-ip-camera-museum,Merlin C&C Communication,183,183,1.0
+789,DMSFA_Gotham_V10style,2,iotsim-ip-camera-museum,Merlin ICMP Flooding,216,216,1.0
+789,DMSFA_Gotham_V10style,2,iotsim-ip-camera-museum,Merlin TCP Flooding,423,423,1.0
+789,DMSFA_Gotham_V10style,2,iotsim-ip-camera-museum,Merlin UDP Flooding,100,100,1.0
+789,DMSFA_Gotham_V10style,2,iotsim-ip-camera-museum,Mirai C&C Communication,10,10,1.0
+789,DMSFA_Gotham_V10style,2,iotsim-ip-camera-museum,Mirai GRE Flooding,32694,32694,1.0
+789,DMSFA_Gotham_V10style,2,iotsim-ip-camera-museum,Mirai TCP Flooding,34293,34293,1.0
+789,DMSFA_Gotham_V10style,2,iotsim-ip-camera-museum,Mirai UDP Flooding,49883,33267,0.6669005472806366
+789,DMSFA_Gotham_V10style,2,iotsim-ip-camera-museum,TCP Scan,433,433,1.0
+789,DMSFA_Gotham_V10style,2,iotsim-ip-camera-museum,Telnet Brute Force,490,490,1.0
+789,DMSFA_Gotham_V10style,2,iotsim-ip-camera-street,Benign,92270,1573,0.017047794516094072
+789,DMSFA_Gotham_V10style,2,iotsim-ip-camera-street,File Download,24,24,1.0
+789,DMSFA_Gotham_V10style,2,iotsim-ip-camera-street,Ingress Tool Transfer,78,78,1.0
+789,DMSFA_Gotham_V10style,2,iotsim-ip-camera-street,Merlin ICMP Flooding,213,213,1.0
+789,DMSFA_Gotham_V10style,2,iotsim-ip-camera-street,Merlin TCP Flooding,413,413,1.0
+789,DMSFA_Gotham_V10style,2,iotsim-ip-camera-street,Merlin UDP Flooding,103,103,1.0
+789,DMSFA_Gotham_V10style,2,iotsim-ip-camera-street,Mirai GRE Flooding,7390,7390,1.0
+789,DMSFA_Gotham_V10style,2,iotsim-ip-camera-street,Mirai TCP Flooding,11554,11554,1.0
+789,DMSFA_Gotham_V10style,2,iotsim-ip-camera-street,Mirai UDP Flooding,10463,6755,0.6456083341297907
+789,DMSFA_Gotham_V10style,2,iotsim-ip-camera-street,Reporting,5,5,1.0
+789,DMSFA_Gotham_V10style,2,iotsim-ip-camera-street,TCP Scan,2183,2183,1.0
+789,DMSFA_Gotham_V10style,2,iotsim-ip-camera-street,Telnet Brute Force,494,494,1.0
+789,DMSFA_Gotham_V10style,2,iotsim-predictive-maintenance,Benign,7426,1835,0.2471047670347428
+789,DMSFA_Gotham_V10style,2,iotsim-stream-consumer,Benign,18462,712,0.038565702524103566
+789,Dense_FedAvg,0,iotsim-combined-cycle-tls,Benign,182,174,0.9560439560439561
+789,Dense_FedAvg,0,iotsim-ip-camera-museum,Benign,115084,2421,0.021036807896840568
+789,Dense_FedAvg,0,iotsim-ip-camera-museum,Ingress Tool Transfer,3,3,1.0
+789,Dense_FedAvg,0,iotsim-ip-camera-museum,Merlin C&C Communication,183,183,1.0
+789,Dense_FedAvg,0,iotsim-ip-camera-museum,Merlin ICMP Flooding,216,216,1.0
+789,Dense_FedAvg,0,iotsim-ip-camera-museum,Merlin TCP Flooding,423,423,1.0
+789,Dense_FedAvg,0,iotsim-ip-camera-museum,Merlin UDP Flooding,100,100,1.0
+789,Dense_FedAvg,0,iotsim-ip-camera-museum,Mirai C&C Communication,10,10,1.0
+789,Dense_FedAvg,0,iotsim-ip-camera-museum,Mirai GRE Flooding,32694,32694,1.0
+789,Dense_FedAvg,0,iotsim-ip-camera-museum,Mirai TCP Flooding,34293,34293,1.0
+789,Dense_FedAvg,0,iotsim-ip-camera-museum,Mirai UDP Flooding,49883,33267,0.6669005472806366
+789,Dense_FedAvg,0,iotsim-ip-camera-museum,TCP Scan,433,433,1.0
+789,Dense_FedAvg,0,iotsim-ip-camera-museum,Telnet Brute Force,490,490,1.0
+789,Dense_FedAvg,0,iotsim-ip-camera-street,Benign,92270,1846,0.020006502655250894
+789,Dense_FedAvg,0,iotsim-ip-camera-street,File Download,24,24,1.0
+789,Dense_FedAvg,0,iotsim-ip-camera-street,Ingress Tool Transfer,78,78,1.0
+789,Dense_FedAvg,0,iotsim-ip-camera-street,Merlin ICMP Flooding,213,213,1.0
+789,Dense_FedAvg,0,iotsim-ip-camera-street,Merlin TCP Flooding,413,413,1.0
+789,Dense_FedAvg,0,iotsim-ip-camera-street,Merlin UDP Flooding,103,103,1.0
+789,Dense_FedAvg,0,iotsim-ip-camera-street,Mirai GRE Flooding,7390,7390,1.0
+789,Dense_FedAvg,0,iotsim-ip-camera-street,Mirai TCP Flooding,11554,11554,1.0
+789,Dense_FedAvg,0,iotsim-ip-camera-street,Mirai UDP Flooding,10463,6755,0.6456083341297907
+789,Dense_FedAvg,0,iotsim-ip-camera-street,Reporting,5,5,1.0
+789,Dense_FedAvg,0,iotsim-ip-camera-street,TCP Scan,2183,2183,1.0
+789,Dense_FedAvg,0,iotsim-ip-camera-street,Telnet Brute Force,494,494,1.0
+789,Dense_FedAvg,0,iotsim-predictive-maintenance,Benign,7426,3542,0.47697279827632644
+789,Dense_FedAvg,0,iotsim-stream-consumer,Benign,18462,817,0.04425306034015816
+789,Dense_FedAvg,1,iotsim-combined-cycle-tls,Benign,182,174,0.9560439560439561
+789,Dense_FedAvg,1,iotsim-ip-camera-museum,Benign,115084,2421,0.021036807896840568
+789,Dense_FedAvg,1,iotsim-ip-camera-museum,Ingress Tool Transfer,3,3,1.0
+789,Dense_FedAvg,1,iotsim-ip-camera-museum,Merlin C&C Communication,183,183,1.0
+789,Dense_FedAvg,1,iotsim-ip-camera-museum,Merlin ICMP Flooding,216,216,1.0
+789,Dense_FedAvg,1,iotsim-ip-camera-museum,Merlin TCP Flooding,423,423,1.0
+789,Dense_FedAvg,1,iotsim-ip-camera-museum,Merlin UDP Flooding,100,100,1.0
+789,Dense_FedAvg,1,iotsim-ip-camera-museum,Mirai C&C Communication,10,10,1.0
+789,Dense_FedAvg,1,iotsim-ip-camera-museum,Mirai GRE Flooding,32694,32694,1.0
+789,Dense_FedAvg,1,iotsim-ip-camera-museum,Mirai TCP Flooding,34293,34293,1.0
+789,Dense_FedAvg,1,iotsim-ip-camera-museum,Mirai UDP Flooding,49883,33267,0.6669005472806366
+789,Dense_FedAvg,1,iotsim-ip-camera-museum,TCP Scan,433,433,1.0
+789,Dense_FedAvg,1,iotsim-ip-camera-museum,Telnet Brute Force,490,490,1.0
+789,Dense_FedAvg,1,iotsim-ip-camera-street,Benign,92270,1846,0.020006502655250894
+789,Dense_FedAvg,1,iotsim-ip-camera-street,File Download,24,24,1.0
+789,Dense_FedAvg,1,iotsim-ip-camera-street,Ingress Tool Transfer,78,78,1.0
+789,Dense_FedAvg,1,iotsim-ip-camera-street,Merlin ICMP Flooding,213,213,1.0
+789,Dense_FedAvg,1,iotsim-ip-camera-street,Merlin TCP Flooding,413,413,1.0
+789,Dense_FedAvg,1,iotsim-ip-camera-street,Merlin UDP Flooding,103,103,1.0
+789,Dense_FedAvg,1,iotsim-ip-camera-street,Mirai GRE Flooding,7390,7390,1.0
+789,Dense_FedAvg,1,iotsim-ip-camera-street,Mirai TCP Flooding,11554,11554,1.0
+789,Dense_FedAvg,1,iotsim-ip-camera-street,Mirai UDP Flooding,10463,6755,0.6456083341297907
+789,Dense_FedAvg,1,iotsim-ip-camera-street,Reporting,5,5,1.0
+789,Dense_FedAvg,1,iotsim-ip-camera-street,TCP Scan,2183,2183,1.0
+789,Dense_FedAvg,1,iotsim-ip-camera-street,Telnet Brute Force,494,494,1.0
+789,Dense_FedAvg,1,iotsim-predictive-maintenance,Benign,7426,3542,0.47697279827632644
+789,Dense_FedAvg,1,iotsim-stream-consumer,Benign,18462,817,0.04425306034015816
+789,Dense_FedAvg,2,iotsim-combined-cycle-tls,Benign,182,174,0.9560439560439561
+789,Dense_FedAvg,2,iotsim-ip-camera-museum,Benign,115084,2421,0.021036807896840568
+789,Dense_FedAvg,2,iotsim-ip-camera-museum,Ingress Tool Transfer,3,3,1.0
+789,Dense_FedAvg,2,iotsim-ip-camera-museum,Merlin C&C Communication,183,183,1.0
+789,Dense_FedAvg,2,iotsim-ip-camera-museum,Merlin ICMP Flooding,216,216,1.0
+789,Dense_FedAvg,2,iotsim-ip-camera-museum,Merlin TCP Flooding,423,423,1.0
+789,Dense_FedAvg,2,iotsim-ip-camera-museum,Merlin UDP Flooding,100,100,1.0
+789,Dense_FedAvg,2,iotsim-ip-camera-museum,Mirai C&C Communication,10,10,1.0
+789,Dense_FedAvg,2,iotsim-ip-camera-museum,Mirai GRE Flooding,32694,32694,1.0
+789,Dense_FedAvg,2,iotsim-ip-camera-museum,Mirai TCP Flooding,34293,34293,1.0
+789,Dense_FedAvg,2,iotsim-ip-camera-museum,Mirai UDP Flooding,49883,33267,0.6669005472806366
+789,Dense_FedAvg,2,iotsim-ip-camera-museum,TCP Scan,433,433,1.0
+789,Dense_FedAvg,2,iotsim-ip-camera-museum,Telnet Brute Force,490,490,1.0
+789,Dense_FedAvg,2,iotsim-ip-camera-street,Benign,92270,1846,0.020006502655250894
+789,Dense_FedAvg,2,iotsim-ip-camera-street,File Download,24,24,1.0
+789,Dense_FedAvg,2,iotsim-ip-camera-street,Ingress Tool Transfer,78,78,1.0
+789,Dense_FedAvg,2,iotsim-ip-camera-street,Merlin ICMP Flooding,213,213,1.0
+789,Dense_FedAvg,2,iotsim-ip-camera-street,Merlin TCP Flooding,413,413,1.0
+789,Dense_FedAvg,2,iotsim-ip-camera-street,Merlin UDP Flooding,103,103,1.0
+789,Dense_FedAvg,2,iotsim-ip-camera-street,Mirai GRE Flooding,7390,7390,1.0
+789,Dense_FedAvg,2,iotsim-ip-camera-street,Mirai TCP Flooding,11554,11554,1.0
+789,Dense_FedAvg,2,iotsim-ip-camera-street,Mirai UDP Flooding,10463,6755,0.6456083341297907
+789,Dense_FedAvg,2,iotsim-ip-camera-street,Reporting,5,5,1.0
+789,Dense_FedAvg,2,iotsim-ip-camera-street,TCP Scan,2183,2183,1.0
+789,Dense_FedAvg,2,iotsim-ip-camera-street,Telnet Brute Force,494,494,1.0
+789,Dense_FedAvg,2,iotsim-predictive-maintenance,Benign,7426,3542,0.47697279827632644
+789,Dense_FedAvg,2,iotsim-stream-consumer,Benign,18462,817,0.04425306034015816
+789,FedFeRe_adapted,0,iotsim-combined-cycle-tls,Benign,182,179,0.9835164835164835
+789,FedFeRe_adapted,0,iotsim-ip-camera-museum,Benign,115084,1784,0.015501720482430224
+789,FedFeRe_adapted,0,iotsim-ip-camera-museum,Ingress Tool Transfer,3,3,1.0
+789,FedFeRe_adapted,0,iotsim-ip-camera-museum,Merlin C&C Communication,183,183,1.0
+789,FedFeRe_adapted,0,iotsim-ip-camera-museum,Merlin ICMP Flooding,216,216,1.0
+789,FedFeRe_adapted,0,iotsim-ip-camera-museum,Merlin TCP Flooding,423,423,1.0
+789,FedFeRe_adapted,0,iotsim-ip-camera-museum,Merlin UDP Flooding,100,100,1.0
+789,FedFeRe_adapted,0,iotsim-ip-camera-museum,Mirai C&C Communication,10,10,1.0
+789,FedFeRe_adapted,0,iotsim-ip-camera-museum,Mirai GRE Flooding,32694,32694,1.0
+789,FedFeRe_adapted,0,iotsim-ip-camera-museum,Mirai TCP Flooding,34293,34293,1.0
+789,FedFeRe_adapted,0,iotsim-ip-camera-museum,Mirai UDP Flooding,49883,33267,0.6669005472806366
+789,FedFeRe_adapted,0,iotsim-ip-camera-museum,TCP Scan,433,433,1.0
+789,FedFeRe_adapted,0,iotsim-ip-camera-museum,Telnet Brute Force,490,490,1.0
+789,FedFeRe_adapted,0,iotsim-ip-camera-street,Benign,92270,1462,0.01584480329467866
+789,FedFeRe_adapted,0,iotsim-ip-camera-street,File Download,24,24,1.0
+789,FedFeRe_adapted,0,iotsim-ip-camera-street,Ingress Tool Transfer,78,78,1.0
+789,FedFeRe_adapted,0,iotsim-ip-camera-street,Merlin ICMP Flooding,213,213,1.0
+789,FedFeRe_adapted,0,iotsim-ip-camera-street,Merlin TCP Flooding,413,413,1.0
+789,FedFeRe_adapted,0,iotsim-ip-camera-street,Merlin UDP Flooding,103,103,1.0
+789,FedFeRe_adapted,0,iotsim-ip-camera-street,Mirai GRE Flooding,7390,7390,1.0
+789,FedFeRe_adapted,0,iotsim-ip-camera-street,Mirai TCP Flooding,11554,11554,1.0
+789,FedFeRe_adapted,0,iotsim-ip-camera-street,Mirai UDP Flooding,10463,6755,0.6456083341297907
+789,FedFeRe_adapted,0,iotsim-ip-camera-street,Reporting,5,5,1.0
+789,FedFeRe_adapted,0,iotsim-ip-camera-street,TCP Scan,2183,2183,1.0
+789,FedFeRe_adapted,0,iotsim-ip-camera-street,Telnet Brute Force,494,494,1.0
+789,FedFeRe_adapted,0,iotsim-predictive-maintenance,Benign,7426,3290,0.4430379746835443
+789,FedFeRe_adapted,0,iotsim-stream-consumer,Benign,18462,6140,0.3325750189578594
+789,FedFeRe_adapted,1,iotsim-combined-cycle-tls,Benign,182,179,0.9835164835164835
+789,FedFeRe_adapted,1,iotsim-ip-camera-museum,Benign,115084,1784,0.015501720482430224
+789,FedFeRe_adapted,1,iotsim-ip-camera-museum,Ingress Tool Transfer,3,3,1.0
+789,FedFeRe_adapted,1,iotsim-ip-camera-museum,Merlin C&C Communication,183,183,1.0
+789,FedFeRe_adapted,1,iotsim-ip-camera-museum,Merlin ICMP Flooding,216,216,1.0
+789,FedFeRe_adapted,1,iotsim-ip-camera-museum,Merlin TCP Flooding,423,423,1.0
+789,FedFeRe_adapted,1,iotsim-ip-camera-museum,Merlin UDP Flooding,100,100,1.0
+789,FedFeRe_adapted,1,iotsim-ip-camera-museum,Mirai C&C Communication,10,10,1.0
+789,FedFeRe_adapted,1,iotsim-ip-camera-museum,Mirai GRE Flooding,32694,32694,1.0
+789,FedFeRe_adapted,1,iotsim-ip-camera-museum,Mirai TCP Flooding,34293,34293,1.0
+789,FedFeRe_adapted,1,iotsim-ip-camera-museum,Mirai UDP Flooding,49883,33267,0.6669005472806366
+789,FedFeRe_adapted,1,iotsim-ip-camera-museum,TCP Scan,433,433,1.0
+789,FedFeRe_adapted,1,iotsim-ip-camera-museum,Telnet Brute Force,490,490,1.0
+789,FedFeRe_adapted,1,iotsim-ip-camera-street,Benign,92270,1462,0.01584480329467866
+789,FedFeRe_adapted,1,iotsim-ip-camera-street,File Download,24,24,1.0
+789,FedFeRe_adapted,1,iotsim-ip-camera-street,Ingress Tool Transfer,78,78,1.0
+789,FedFeRe_adapted,1,iotsim-ip-camera-street,Merlin ICMP Flooding,213,213,1.0
+789,FedFeRe_adapted,1,iotsim-ip-camera-street,Merlin TCP Flooding,413,413,1.0
+789,FedFeRe_adapted,1,iotsim-ip-camera-street,Merlin UDP Flooding,103,103,1.0
+789,FedFeRe_adapted,1,iotsim-ip-camera-street,Mirai GRE Flooding,7390,7390,1.0
+789,FedFeRe_adapted,1,iotsim-ip-camera-street,Mirai TCP Flooding,11554,11554,1.0
+789,FedFeRe_adapted,1,iotsim-ip-camera-street,Mirai UDP Flooding,10463,6755,0.6456083341297907
+789,FedFeRe_adapted,1,iotsim-ip-camera-street,Reporting,5,5,1.0
+789,FedFeRe_adapted,1,iotsim-ip-camera-street,TCP Scan,2183,2183,1.0
+789,FedFeRe_adapted,1,iotsim-ip-camera-street,Telnet Brute Force,494,494,1.0
+789,FedFeRe_adapted,1,iotsim-predictive-maintenance,Benign,7426,3290,0.4430379746835443
+789,FedFeRe_adapted,1,iotsim-stream-consumer,Benign,18462,6140,0.3325750189578594
+789,FedFeRe_adapted,2,iotsim-combined-cycle-tls,Benign,182,179,0.9835164835164835
+789,FedFeRe_adapted,2,iotsim-ip-camera-museum,Benign,115084,1784,0.015501720482430224
+789,FedFeRe_adapted,2,iotsim-ip-camera-museum,Ingress Tool Transfer,3,3,1.0
+789,FedFeRe_adapted,2,iotsim-ip-camera-museum,Merlin C&C Communication,183,183,1.0
+789,FedFeRe_adapted,2,iotsim-ip-camera-museum,Merlin ICMP Flooding,216,216,1.0
+789,FedFeRe_adapted,2,iotsim-ip-camera-museum,Merlin TCP Flooding,423,423,1.0
+789,FedFeRe_adapted,2,iotsim-ip-camera-museum,Merlin UDP Flooding,100,100,1.0
+789,FedFeRe_adapted,2,iotsim-ip-camera-museum,Mirai C&C Communication,10,10,1.0
+789,FedFeRe_adapted,2,iotsim-ip-camera-museum,Mirai GRE Flooding,32694,32694,1.0
+789,FedFeRe_adapted,2,iotsim-ip-camera-museum,Mirai TCP Flooding,34293,34293,1.0
+789,FedFeRe_adapted,2,iotsim-ip-camera-museum,Mirai UDP Flooding,49883,33267,0.6669005472806366
+789,FedFeRe_adapted,2,iotsim-ip-camera-museum,TCP Scan,433,433,1.0
+789,FedFeRe_adapted,2,iotsim-ip-camera-museum,Telnet Brute Force,490,490,1.0
+789,FedFeRe_adapted,2,iotsim-ip-camera-street,Benign,92270,1462,0.01584480329467866
+789,FedFeRe_adapted,2,iotsim-ip-camera-street,File Download,24,24,1.0
+789,FedFeRe_adapted,2,iotsim-ip-camera-street,Ingress Tool Transfer,78,78,1.0
+789,FedFeRe_adapted,2,iotsim-ip-camera-street,Merlin ICMP Flooding,213,213,1.0
+789,FedFeRe_adapted,2,iotsim-ip-camera-street,Merlin TCP Flooding,413,413,1.0
+789,FedFeRe_adapted,2,iotsim-ip-camera-street,Merlin UDP Flooding,103,103,1.0
+789,FedFeRe_adapted,2,iotsim-ip-camera-street,Mirai GRE Flooding,7390,7390,1.0
+789,FedFeRe_adapted,2,iotsim-ip-camera-street,Mirai TCP Flooding,11554,11554,1.0
+789,FedFeRe_adapted,2,iotsim-ip-camera-street,Mirai UDP Flooding,10463,6755,0.6456083341297907
+789,FedFeRe_adapted,2,iotsim-ip-camera-street,Reporting,5,5,1.0
+789,FedFeRe_adapted,2,iotsim-ip-camera-street,TCP Scan,2183,2183,1.0
+789,FedFeRe_adapted,2,iotsim-ip-camera-street,Telnet Brute Force,494,494,1.0
+789,FedFeRe_adapted,2,iotsim-predictive-maintenance,Benign,7426,3290,0.4430379746835443
+789,FedFeRe_adapted,2,iotsim-stream-consumer,Benign,18462,6140,0.3325750189578594
+789,FedFeRe_capped,0,iotsim-combined-cycle-tls,Benign,182,174,0.9560439560439561
+789,FedFeRe_capped,0,iotsim-ip-camera-museum,Benign,115084,921,0.008002850092106635
+789,FedFeRe_capped,0,iotsim-ip-camera-museum,Ingress Tool Transfer,3,3,1.0
+789,FedFeRe_capped,0,iotsim-ip-camera-museum,Merlin C&C Communication,183,183,1.0
+789,FedFeRe_capped,0,iotsim-ip-camera-museum,Merlin ICMP Flooding,216,216,1.0
+789,FedFeRe_capped,0,iotsim-ip-camera-museum,Merlin TCP Flooding,423,423,1.0
+789,FedFeRe_capped,0,iotsim-ip-camera-museum,Merlin UDP Flooding,100,100,1.0
+789,FedFeRe_capped,0,iotsim-ip-camera-museum,Mirai C&C Communication,10,10,1.0
+789,FedFeRe_capped,0,iotsim-ip-camera-museum,Mirai GRE Flooding,32694,32694,1.0
+789,FedFeRe_capped,0,iotsim-ip-camera-museum,Mirai TCP Flooding,34293,34293,1.0
+789,FedFeRe_capped,0,iotsim-ip-camera-museum,Mirai UDP Flooding,49883,49883,1.0
+789,FedFeRe_capped,0,iotsim-ip-camera-museum,TCP Scan,433,433,1.0
+789,FedFeRe_capped,0,iotsim-ip-camera-museum,Telnet Brute Force,490,490,1.0
+789,FedFeRe_capped,0,iotsim-ip-camera-street,Benign,92270,368,0.0039882952205483905
+789,FedFeRe_capped,0,iotsim-ip-camera-street,File Download,24,24,1.0
+789,FedFeRe_capped,0,iotsim-ip-camera-street,Ingress Tool Transfer,78,78,1.0
+789,FedFeRe_capped,0,iotsim-ip-camera-street,Merlin ICMP Flooding,213,213,1.0
+789,FedFeRe_capped,0,iotsim-ip-camera-street,Merlin TCP Flooding,413,413,1.0
+789,FedFeRe_capped,0,iotsim-ip-camera-street,Merlin UDP Flooding,103,103,1.0
+789,FedFeRe_capped,0,iotsim-ip-camera-street,Mirai GRE Flooding,7390,7390,1.0
+789,FedFeRe_capped,0,iotsim-ip-camera-street,Mirai TCP Flooding,11554,11554,1.0
+789,FedFeRe_capped,0,iotsim-ip-camera-street,Mirai UDP Flooding,10463,10463,1.0
+789,FedFeRe_capped,0,iotsim-ip-camera-street,Reporting,5,5,1.0
+789,FedFeRe_capped,0,iotsim-ip-camera-street,TCP Scan,2183,2183,1.0
+789,FedFeRe_capped,0,iotsim-ip-camera-street,Telnet Brute Force,494,494,1.0
+789,FedFeRe_capped,0,iotsim-predictive-maintenance,Benign,7426,6395,0.8611634796660382
+789,FedFeRe_capped,0,iotsim-stream-consumer,Benign,18462,423,0.022911927201819955
+789,FedFeRe_capped,1,iotsim-combined-cycle-tls,Benign,182,174,0.9560439560439561
+789,FedFeRe_capped,1,iotsim-ip-camera-museum,Benign,115084,176,0.0015293177157554483
+789,FedFeRe_capped,1,iotsim-ip-camera-museum,Ingress Tool Transfer,3,3,1.0
+789,FedFeRe_capped,1,iotsim-ip-camera-museum,Merlin C&C Communication,183,183,1.0
+789,FedFeRe_capped,1,iotsim-ip-camera-museum,Merlin ICMP Flooding,216,216,1.0
+789,FedFeRe_capped,1,iotsim-ip-camera-museum,Merlin TCP Flooding,423,423,1.0
+789,FedFeRe_capped,1,iotsim-ip-camera-museum,Merlin UDP Flooding,100,100,1.0
+789,FedFeRe_capped,1,iotsim-ip-camera-museum,Mirai C&C Communication,10,10,1.0
+789,FedFeRe_capped,1,iotsim-ip-camera-museum,Mirai GRE Flooding,32694,32694,1.0
+789,FedFeRe_capped,1,iotsim-ip-camera-museum,Mirai TCP Flooding,34293,34293,1.0
+789,FedFeRe_capped,1,iotsim-ip-camera-museum,Mirai UDP Flooding,49883,49883,1.0
+789,FedFeRe_capped,1,iotsim-ip-camera-museum,TCP Scan,433,433,1.0
+789,FedFeRe_capped,1,iotsim-ip-camera-museum,Telnet Brute Force,490,490,1.0
+789,FedFeRe_capped,1,iotsim-ip-camera-street,Benign,92270,26,0.000281781727538745
+789,FedFeRe_capped,1,iotsim-ip-camera-street,File Download,24,24,1.0
+789,FedFeRe_capped,1,iotsim-ip-camera-street,Ingress Tool Transfer,78,78,1.0
+789,FedFeRe_capped,1,iotsim-ip-camera-street,Merlin ICMP Flooding,213,213,1.0
+789,FedFeRe_capped,1,iotsim-ip-camera-street,Merlin TCP Flooding,413,413,1.0
+789,FedFeRe_capped,1,iotsim-ip-camera-street,Merlin UDP Flooding,103,103,1.0
+789,FedFeRe_capped,1,iotsim-ip-camera-street,Mirai GRE Flooding,7390,7390,1.0
+789,FedFeRe_capped,1,iotsim-ip-camera-street,Mirai TCP Flooding,11554,11554,1.0
+789,FedFeRe_capped,1,iotsim-ip-camera-street,Mirai UDP Flooding,10463,10463,1.0
+789,FedFeRe_capped,1,iotsim-ip-camera-street,Reporting,5,5,1.0
+789,FedFeRe_capped,1,iotsim-ip-camera-street,TCP Scan,2183,2183,1.0
+789,FedFeRe_capped,1,iotsim-ip-camera-street,Telnet Brute Force,494,494,1.0
+789,FedFeRe_capped,1,iotsim-predictive-maintenance,Benign,7426,1835,0.2471047670347428
+789,FedFeRe_capped,1,iotsim-stream-consumer,Benign,18462,207,0.011212219694507638
+789,FedFeRe_capped,2,iotsim-combined-cycle-tls,Benign,182,174,0.9560439560439561
+789,FedFeRe_capped,2,iotsim-ip-camera-museum,Benign,115084,337,0.0029282958534635572
+789,FedFeRe_capped,2,iotsim-ip-camera-museum,Ingress Tool Transfer,3,3,1.0
+789,FedFeRe_capped,2,iotsim-ip-camera-museum,Merlin C&C Communication,183,183,1.0
+789,FedFeRe_capped,2,iotsim-ip-camera-museum,Merlin ICMP Flooding,216,216,1.0
+789,FedFeRe_capped,2,iotsim-ip-camera-museum,Merlin TCP Flooding,423,423,1.0
+789,FedFeRe_capped,2,iotsim-ip-camera-museum,Merlin UDP Flooding,100,100,1.0
+789,FedFeRe_capped,2,iotsim-ip-camera-museum,Mirai C&C Communication,10,10,1.0
+789,FedFeRe_capped,2,iotsim-ip-camera-museum,Mirai GRE Flooding,32694,32694,1.0
+789,FedFeRe_capped,2,iotsim-ip-camera-museum,Mirai TCP Flooding,34293,34293,1.0
+789,FedFeRe_capped,2,iotsim-ip-camera-museum,Mirai UDP Flooding,49883,49883,1.0
+789,FedFeRe_capped,2,iotsim-ip-camera-museum,TCP Scan,433,433,1.0
+789,FedFeRe_capped,2,iotsim-ip-camera-museum,Telnet Brute Force,490,490,1.0
+789,FedFeRe_capped,2,iotsim-ip-camera-street,Benign,92270,114,0.0012355044976698818
+789,FedFeRe_capped,2,iotsim-ip-camera-street,File Download,24,24,1.0
+789,FedFeRe_capped,2,iotsim-ip-camera-street,Ingress Tool Transfer,78,78,1.0
+789,FedFeRe_capped,2,iotsim-ip-camera-street,Merlin ICMP Flooding,213,213,1.0
+789,FedFeRe_capped,2,iotsim-ip-camera-street,Merlin TCP Flooding,413,413,1.0
+789,FedFeRe_capped,2,iotsim-ip-camera-street,Merlin UDP Flooding,103,103,1.0
+789,FedFeRe_capped,2,iotsim-ip-camera-street,Mirai GRE Flooding,7390,7390,1.0
+789,FedFeRe_capped,2,iotsim-ip-camera-street,Mirai TCP Flooding,11554,11554,1.0
+789,FedFeRe_capped,2,iotsim-ip-camera-street,Mirai UDP Flooding,10463,10463,1.0
+789,FedFeRe_capped,2,iotsim-ip-camera-street,Reporting,5,5,1.0
+789,FedFeRe_capped,2,iotsim-ip-camera-street,TCP Scan,2183,2183,1.0
+789,FedFeRe_capped,2,iotsim-ip-camera-street,Telnet Brute Force,494,494,1.0
+789,FedFeRe_capped,2,iotsim-predictive-maintenance,Benign,7426,1835,0.2471047670347428
+789,FedFeRe_capped,2,iotsim-stream-consumer,Benign,18462,526,0.028490954392806845
+2026,DMSFA_Gotham_V10style,0,iotsim-combined-cycle-tls,Benign,182,63,0.34615384615384615
+2026,DMSFA_Gotham_V10style,0,iotsim-ip-camera-museum,Benign,115084,212,0.0018421327030690626
+2026,DMSFA_Gotham_V10style,0,iotsim-ip-camera-museum,Ingress Tool Transfer,3,3,1.0
+2026,DMSFA_Gotham_V10style,0,iotsim-ip-camera-museum,Merlin C&C Communication,183,179,0.9781420765027322
+2026,DMSFA_Gotham_V10style,0,iotsim-ip-camera-museum,Merlin ICMP Flooding,216,216,1.0
+2026,DMSFA_Gotham_V10style,0,iotsim-ip-camera-museum,Merlin TCP Flooding,423,423,1.0
+2026,DMSFA_Gotham_V10style,0,iotsim-ip-camera-museum,Merlin UDP Flooding,100,100,1.0
+2026,DMSFA_Gotham_V10style,0,iotsim-ip-camera-museum,Mirai C&C Communication,10,10,1.0
+2026,DMSFA_Gotham_V10style,0,iotsim-ip-camera-museum,Mirai GRE Flooding,32694,32694,1.0
+2026,DMSFA_Gotham_V10style,0,iotsim-ip-camera-museum,Mirai TCP Flooding,34293,34293,1.0
+2026,DMSFA_Gotham_V10style,0,iotsim-ip-camera-museum,Mirai UDP Flooding,49883,49883,1.0
+2026,DMSFA_Gotham_V10style,0,iotsim-ip-camera-museum,TCP Scan,433,433,1.0
+2026,DMSFA_Gotham_V10style,0,iotsim-ip-camera-museum,Telnet Brute Force,490,490,1.0
+2026,DMSFA_Gotham_V10style,0,iotsim-ip-camera-street,Benign,92270,129,0.0013980708789422347
+2026,DMSFA_Gotham_V10style,0,iotsim-ip-camera-street,File Download,24,24,1.0
+2026,DMSFA_Gotham_V10style,0,iotsim-ip-camera-street,Ingress Tool Transfer,78,78,1.0
+2026,DMSFA_Gotham_V10style,0,iotsim-ip-camera-street,Merlin ICMP Flooding,213,213,1.0
+2026,DMSFA_Gotham_V10style,0,iotsim-ip-camera-street,Merlin TCP Flooding,413,413,1.0
+2026,DMSFA_Gotham_V10style,0,iotsim-ip-camera-street,Merlin UDP Flooding,103,103,1.0
+2026,DMSFA_Gotham_V10style,0,iotsim-ip-camera-street,Mirai GRE Flooding,7390,7390,1.0
+2026,DMSFA_Gotham_V10style,0,iotsim-ip-camera-street,Mirai TCP Flooding,11554,11554,1.0
+2026,DMSFA_Gotham_V10style,0,iotsim-ip-camera-street,Mirai UDP Flooding,10463,10463,1.0
+2026,DMSFA_Gotham_V10style,0,iotsim-ip-camera-street,Reporting,5,5,1.0
+2026,DMSFA_Gotham_V10style,0,iotsim-ip-camera-street,TCP Scan,2183,2183,1.0
+2026,DMSFA_Gotham_V10style,0,iotsim-ip-camera-street,Telnet Brute Force,494,494,1.0
+2026,DMSFA_Gotham_V10style,0,iotsim-predictive-maintenance,Benign,7426,6226,0.8384056019391328
+2026,DMSFA_Gotham_V10style,0,iotsim-stream-consumer,Benign,18462,41,0.0022207778138879863
+2026,DMSFA_Gotham_V10style,1,iotsim-combined-cycle-tls,Benign,182,174,0.9560439560439561
+2026,DMSFA_Gotham_V10style,1,iotsim-ip-camera-museum,Benign,115084,25079,0.2179190851899482
+2026,DMSFA_Gotham_V10style,1,iotsim-ip-camera-museum,Ingress Tool Transfer,3,3,1.0
+2026,DMSFA_Gotham_V10style,1,iotsim-ip-camera-museum,Merlin C&C Communication,183,183,1.0
+2026,DMSFA_Gotham_V10style,1,iotsim-ip-camera-museum,Merlin ICMP Flooding,216,216,1.0
+2026,DMSFA_Gotham_V10style,1,iotsim-ip-camera-museum,Merlin TCP Flooding,423,423,1.0
+2026,DMSFA_Gotham_V10style,1,iotsim-ip-camera-museum,Merlin UDP Flooding,100,100,1.0
+2026,DMSFA_Gotham_V10style,1,iotsim-ip-camera-museum,Mirai C&C Communication,10,10,1.0
+2026,DMSFA_Gotham_V10style,1,iotsim-ip-camera-museum,Mirai GRE Flooding,32694,32694,1.0
+2026,DMSFA_Gotham_V10style,1,iotsim-ip-camera-museum,Mirai TCP Flooding,34293,34293,1.0
+2026,DMSFA_Gotham_V10style,1,iotsim-ip-camera-museum,Mirai UDP Flooding,49883,33267,0.6669005472806366
+2026,DMSFA_Gotham_V10style,1,iotsim-ip-camera-museum,TCP Scan,433,433,1.0
+2026,DMSFA_Gotham_V10style,1,iotsim-ip-camera-museum,Telnet Brute Force,490,490,1.0
+2026,DMSFA_Gotham_V10style,1,iotsim-ip-camera-street,Benign,92270,2078,0.02252086268559662
+2026,DMSFA_Gotham_V10style,1,iotsim-ip-camera-street,File Download,24,24,1.0
+2026,DMSFA_Gotham_V10style,1,iotsim-ip-camera-street,Ingress Tool Transfer,78,78,1.0
+2026,DMSFA_Gotham_V10style,1,iotsim-ip-camera-street,Merlin ICMP Flooding,213,213,1.0
+2026,DMSFA_Gotham_V10style,1,iotsim-ip-camera-street,Merlin TCP Flooding,413,413,1.0
+2026,DMSFA_Gotham_V10style,1,iotsim-ip-camera-street,Merlin UDP Flooding,103,103,1.0
+2026,DMSFA_Gotham_V10style,1,iotsim-ip-camera-street,Mirai GRE Flooding,7390,7390,1.0
+2026,DMSFA_Gotham_V10style,1,iotsim-ip-camera-street,Mirai TCP Flooding,11554,11554,1.0
+2026,DMSFA_Gotham_V10style,1,iotsim-ip-camera-street,Mirai UDP Flooding,10463,6755,0.6456083341297907
+2026,DMSFA_Gotham_V10style,1,iotsim-ip-camera-street,Reporting,5,5,1.0
+2026,DMSFA_Gotham_V10style,1,iotsim-ip-camera-street,TCP Scan,2183,2183,1.0
+2026,DMSFA_Gotham_V10style,1,iotsim-ip-camera-street,Telnet Brute Force,494,494,1.0
+2026,DMSFA_Gotham_V10style,1,iotsim-predictive-maintenance,Benign,7426,1791,0.24117963910584433
+2026,DMSFA_Gotham_V10style,1,iotsim-stream-consumer,Benign,18462,11197,0.6064890044415556
+2026,DMSFA_Gotham_V10style,2,iotsim-combined-cycle-tls,Benign,182,174,0.9560439560439561
+2026,DMSFA_Gotham_V10style,2,iotsim-ip-camera-museum,Benign,115084,71,0.0006169406694240729
+2026,DMSFA_Gotham_V10style,2,iotsim-ip-camera-museum,Ingress Tool Transfer,3,3,1.0
+2026,DMSFA_Gotham_V10style,2,iotsim-ip-camera-museum,Merlin C&C Communication,183,183,1.0
+2026,DMSFA_Gotham_V10style,2,iotsim-ip-camera-museum,Merlin ICMP Flooding,216,216,1.0
+2026,DMSFA_Gotham_V10style,2,iotsim-ip-camera-museum,Merlin TCP Flooding,423,423,1.0
+2026,DMSFA_Gotham_V10style,2,iotsim-ip-camera-museum,Merlin UDP Flooding,100,100,1.0
+2026,DMSFA_Gotham_V10style,2,iotsim-ip-camera-museum,Mirai C&C Communication,10,10,1.0
+2026,DMSFA_Gotham_V10style,2,iotsim-ip-camera-museum,Mirai GRE Flooding,32694,32694,1.0
+2026,DMSFA_Gotham_V10style,2,iotsim-ip-camera-museum,Mirai TCP Flooding,34293,34293,1.0
+2026,DMSFA_Gotham_V10style,2,iotsim-ip-camera-museum,Mirai UDP Flooding,49883,33267,0.6669005472806366
+2026,DMSFA_Gotham_V10style,2,iotsim-ip-camera-museum,TCP Scan,433,433,1.0
+2026,DMSFA_Gotham_V10style,2,iotsim-ip-camera-museum,Telnet Brute Force,490,490,1.0
+2026,DMSFA_Gotham_V10style,2,iotsim-ip-camera-street,Benign,92270,30,0.00032513276254470577
+2026,DMSFA_Gotham_V10style,2,iotsim-ip-camera-street,File Download,24,24,1.0
+2026,DMSFA_Gotham_V10style,2,iotsim-ip-camera-street,Ingress Tool Transfer,78,78,1.0
+2026,DMSFA_Gotham_V10style,2,iotsim-ip-camera-street,Merlin ICMP Flooding,213,213,1.0
+2026,DMSFA_Gotham_V10style,2,iotsim-ip-camera-street,Merlin TCP Flooding,413,413,1.0
+2026,DMSFA_Gotham_V10style,2,iotsim-ip-camera-street,Merlin UDP Flooding,103,103,1.0
+2026,DMSFA_Gotham_V10style,2,iotsim-ip-camera-street,Mirai GRE Flooding,7390,7390,1.0
+2026,DMSFA_Gotham_V10style,2,iotsim-ip-camera-street,Mirai TCP Flooding,11554,11554,1.0
+2026,DMSFA_Gotham_V10style,2,iotsim-ip-camera-street,Mirai UDP Flooding,10463,6755,0.6456083341297907
+2026,DMSFA_Gotham_V10style,2,iotsim-ip-camera-street,Reporting,5,5,1.0
+2026,DMSFA_Gotham_V10style,2,iotsim-ip-camera-street,TCP Scan,2183,2183,1.0
+2026,DMSFA_Gotham_V10style,2,iotsim-ip-camera-street,Telnet Brute Force,494,494,1.0
+2026,DMSFA_Gotham_V10style,2,iotsim-predictive-maintenance,Benign,7426,1791,0.24117963910584433
+2026,DMSFA_Gotham_V10style,2,iotsim-stream-consumer,Benign,18462,7993,0.43294334308308957
+2026,Dense_FedAvg,0,iotsim-combined-cycle-tls,Benign,182,175,0.9615384615384616
+2026,Dense_FedAvg,0,iotsim-ip-camera-museum,Benign,115084,3438,0.029873831288450177
+2026,Dense_FedAvg,0,iotsim-ip-camera-museum,Ingress Tool Transfer,3,3,1.0
+2026,Dense_FedAvg,0,iotsim-ip-camera-museum,Merlin C&C Communication,183,183,1.0
+2026,Dense_FedAvg,0,iotsim-ip-camera-museum,Merlin ICMP Flooding,216,216,1.0
+2026,Dense_FedAvg,0,iotsim-ip-camera-museum,Merlin TCP Flooding,423,423,1.0
+2026,Dense_FedAvg,0,iotsim-ip-camera-museum,Merlin UDP Flooding,100,100,1.0
+2026,Dense_FedAvg,0,iotsim-ip-camera-museum,Mirai C&C Communication,10,10,1.0
+2026,Dense_FedAvg,0,iotsim-ip-camera-museum,Mirai GRE Flooding,32694,32694,1.0
+2026,Dense_FedAvg,0,iotsim-ip-camera-museum,Mirai TCP Flooding,34293,34293,1.0
+2026,Dense_FedAvg,0,iotsim-ip-camera-museum,Mirai UDP Flooding,49883,33267,0.6669005472806366
+2026,Dense_FedAvg,0,iotsim-ip-camera-museum,TCP Scan,433,433,1.0
+2026,Dense_FedAvg,0,iotsim-ip-camera-museum,Telnet Brute Force,490,490,1.0
+2026,Dense_FedAvg,0,iotsim-ip-camera-street,Benign,92270,2422,0.026249051696109246
+2026,Dense_FedAvg,0,iotsim-ip-camera-street,File Download,24,24,1.0
+2026,Dense_FedAvg,0,iotsim-ip-camera-street,Ingress Tool Transfer,78,78,1.0
+2026,Dense_FedAvg,0,iotsim-ip-camera-street,Merlin ICMP Flooding,213,213,1.0
+2026,Dense_FedAvg,0,iotsim-ip-camera-street,Merlin TCP Flooding,413,413,1.0
+2026,Dense_FedAvg,0,iotsim-ip-camera-street,Merlin UDP Flooding,103,103,1.0
+2026,Dense_FedAvg,0,iotsim-ip-camera-street,Mirai GRE Flooding,7390,7390,1.0
+2026,Dense_FedAvg,0,iotsim-ip-camera-street,Mirai TCP Flooding,11554,11554,1.0
+2026,Dense_FedAvg,0,iotsim-ip-camera-street,Mirai UDP Flooding,10463,6755,0.6456083341297907
+2026,Dense_FedAvg,0,iotsim-ip-camera-street,Reporting,5,5,1.0
+2026,Dense_FedAvg,0,iotsim-ip-camera-street,TCP Scan,2183,2183,1.0
+2026,Dense_FedAvg,0,iotsim-ip-camera-street,Telnet Brute Force,494,494,1.0
+2026,Dense_FedAvg,0,iotsim-predictive-maintenance,Benign,7426,3741,0.5037705359547535
+2026,Dense_FedAvg,0,iotsim-stream-consumer,Benign,18462,726,0.03932401689957751
+2026,Dense_FedAvg,1,iotsim-combined-cycle-tls,Benign,182,175,0.9615384615384616
+2026,Dense_FedAvg,1,iotsim-ip-camera-museum,Benign,115084,3438,0.029873831288450177
+2026,Dense_FedAvg,1,iotsim-ip-camera-museum,Ingress Tool Transfer,3,3,1.0
+2026,Dense_FedAvg,1,iotsim-ip-camera-museum,Merlin C&C Communication,183,183,1.0
+2026,Dense_FedAvg,1,iotsim-ip-camera-museum,Merlin ICMP Flooding,216,216,1.0
+2026,Dense_FedAvg,1,iotsim-ip-camera-museum,Merlin TCP Flooding,423,423,1.0
+2026,Dense_FedAvg,1,iotsim-ip-camera-museum,Merlin UDP Flooding,100,100,1.0
+2026,Dense_FedAvg,1,iotsim-ip-camera-museum,Mirai C&C Communication,10,10,1.0
+2026,Dense_FedAvg,1,iotsim-ip-camera-museum,Mirai GRE Flooding,32694,32694,1.0
+2026,Dense_FedAvg,1,iotsim-ip-camera-museum,Mirai TCP Flooding,34293,34293,1.0
+2026,Dense_FedAvg,1,iotsim-ip-camera-museum,Mirai UDP Flooding,49883,33267,0.6669005472806366
+2026,Dense_FedAvg,1,iotsim-ip-camera-museum,TCP Scan,433,433,1.0
+2026,Dense_FedAvg,1,iotsim-ip-camera-museum,Telnet Brute Force,490,490,1.0
+2026,Dense_FedAvg,1,iotsim-ip-camera-street,Benign,92270,2422,0.026249051696109246
+2026,Dense_FedAvg,1,iotsim-ip-camera-street,File Download,24,24,1.0
+2026,Dense_FedAvg,1,iotsim-ip-camera-street,Ingress Tool Transfer,78,78,1.0
+2026,Dense_FedAvg,1,iotsim-ip-camera-street,Merlin ICMP Flooding,213,213,1.0
+2026,Dense_FedAvg,1,iotsim-ip-camera-street,Merlin TCP Flooding,413,413,1.0
+2026,Dense_FedAvg,1,iotsim-ip-camera-street,Merlin UDP Flooding,103,103,1.0
+2026,Dense_FedAvg,1,iotsim-ip-camera-street,Mirai GRE Flooding,7390,7390,1.0
+2026,Dense_FedAvg,1,iotsim-ip-camera-street,Mirai TCP Flooding,11554,11554,1.0
+2026,Dense_FedAvg,1,iotsim-ip-camera-street,Mirai UDP Flooding,10463,6755,0.6456083341297907
+2026,Dense_FedAvg,1,iotsim-ip-camera-street,Reporting,5,5,1.0
+2026,Dense_FedAvg,1,iotsim-ip-camera-street,TCP Scan,2183,2183,1.0
+2026,Dense_FedAvg,1,iotsim-ip-camera-street,Telnet Brute Force,494,494,1.0
+2026,Dense_FedAvg,1,iotsim-predictive-maintenance,Benign,7426,3741,0.5037705359547535
+2026,Dense_FedAvg,1,iotsim-stream-consumer,Benign,18462,726,0.03932401689957751
+2026,Dense_FedAvg,2,iotsim-combined-cycle-tls,Benign,182,175,0.9615384615384616
+2026,Dense_FedAvg,2,iotsim-ip-camera-museum,Benign,115084,3438,0.029873831288450177
+2026,Dense_FedAvg,2,iotsim-ip-camera-museum,Ingress Tool Transfer,3,3,1.0
+2026,Dense_FedAvg,2,iotsim-ip-camera-museum,Merlin C&C Communication,183,183,1.0
+2026,Dense_FedAvg,2,iotsim-ip-camera-museum,Merlin ICMP Flooding,216,216,1.0
+2026,Dense_FedAvg,2,iotsim-ip-camera-museum,Merlin TCP Flooding,423,423,1.0
+2026,Dense_FedAvg,2,iotsim-ip-camera-museum,Merlin UDP Flooding,100,100,1.0
+2026,Dense_FedAvg,2,iotsim-ip-camera-museum,Mirai C&C Communication,10,10,1.0
+2026,Dense_FedAvg,2,iotsim-ip-camera-museum,Mirai GRE Flooding,32694,32694,1.0
+2026,Dense_FedAvg,2,iotsim-ip-camera-museum,Mirai TCP Flooding,34293,34293,1.0
+2026,Dense_FedAvg,2,iotsim-ip-camera-museum,Mirai UDP Flooding,49883,33267,0.6669005472806366
+2026,Dense_FedAvg,2,iotsim-ip-camera-museum,TCP Scan,433,433,1.0
+2026,Dense_FedAvg,2,iotsim-ip-camera-museum,Telnet Brute Force,490,490,1.0
+2026,Dense_FedAvg,2,iotsim-ip-camera-street,Benign,92270,2422,0.026249051696109246
+2026,Dense_FedAvg,2,iotsim-ip-camera-street,File Download,24,24,1.0
+2026,Dense_FedAvg,2,iotsim-ip-camera-street,Ingress Tool Transfer,78,78,1.0
+2026,Dense_FedAvg,2,iotsim-ip-camera-street,Merlin ICMP Flooding,213,213,1.0
+2026,Dense_FedAvg,2,iotsim-ip-camera-street,Merlin TCP Flooding,413,413,1.0
+2026,Dense_FedAvg,2,iotsim-ip-camera-street,Merlin UDP Flooding,103,103,1.0
+2026,Dense_FedAvg,2,iotsim-ip-camera-street,Mirai GRE Flooding,7390,7390,1.0
+2026,Dense_FedAvg,2,iotsim-ip-camera-street,Mirai TCP Flooding,11554,11554,1.0
+2026,Dense_FedAvg,2,iotsim-ip-camera-street,Mirai UDP Flooding,10463,6755,0.6456083341297907
+2026,Dense_FedAvg,2,iotsim-ip-camera-street,Reporting,5,5,1.0
+2026,Dense_FedAvg,2,iotsim-ip-camera-street,TCP Scan,2183,2183,1.0
+2026,Dense_FedAvg,2,iotsim-ip-camera-street,Telnet Brute Force,494,494,1.0
+2026,Dense_FedAvg,2,iotsim-predictive-maintenance,Benign,7426,3741,0.5037705359547535
+2026,Dense_FedAvg,2,iotsim-stream-consumer,Benign,18462,726,0.03932401689957751
+2026,FedFeRe_adapted,0,iotsim-combined-cycle-tls,Benign,182,174,0.9560439560439561
+2026,FedFeRe_adapted,0,iotsim-ip-camera-museum,Benign,115084,4024,0.034965764137499564
+2026,FedFeRe_adapted,0,iotsim-ip-camera-museum,Ingress Tool Transfer,3,3,1.0
+2026,FedFeRe_adapted,0,iotsim-ip-camera-museum,Merlin C&C Communication,183,183,1.0
+2026,FedFeRe_adapted,0,iotsim-ip-camera-museum,Merlin ICMP Flooding,216,216,1.0
+2026,FedFeRe_adapted,0,iotsim-ip-camera-museum,Merlin TCP Flooding,423,423,1.0
+2026,FedFeRe_adapted,0,iotsim-ip-camera-museum,Merlin UDP Flooding,100,100,1.0
+2026,FedFeRe_adapted,0,iotsim-ip-camera-museum,Mirai C&C Communication,10,10,1.0
+2026,FedFeRe_adapted,0,iotsim-ip-camera-museum,Mirai GRE Flooding,32694,32694,1.0
+2026,FedFeRe_adapted,0,iotsim-ip-camera-museum,Mirai TCP Flooding,34293,34293,1.0
+2026,FedFeRe_adapted,0,iotsim-ip-camera-museum,Mirai UDP Flooding,49883,33267,0.6669005472806366
+2026,FedFeRe_adapted,0,iotsim-ip-camera-museum,TCP Scan,433,433,1.0
+2026,FedFeRe_adapted,0,iotsim-ip-camera-museum,Telnet Brute Force,490,490,1.0
+2026,FedFeRe_adapted,0,iotsim-ip-camera-street,Benign,92270,2695,0.029207759835266068
+2026,FedFeRe_adapted,0,iotsim-ip-camera-street,File Download,24,24,1.0
+2026,FedFeRe_adapted,0,iotsim-ip-camera-street,Ingress Tool Transfer,78,78,1.0
+2026,FedFeRe_adapted,0,iotsim-ip-camera-street,Merlin ICMP Flooding,213,213,1.0
+2026,FedFeRe_adapted,0,iotsim-ip-camera-street,Merlin TCP Flooding,413,413,1.0
+2026,FedFeRe_adapted,0,iotsim-ip-camera-street,Merlin UDP Flooding,103,103,1.0
+2026,FedFeRe_adapted,0,iotsim-ip-camera-street,Mirai GRE Flooding,7390,7390,1.0
+2026,FedFeRe_adapted,0,iotsim-ip-camera-street,Mirai TCP Flooding,11554,11554,1.0
+2026,FedFeRe_adapted,0,iotsim-ip-camera-street,Mirai UDP Flooding,10463,6755,0.6456083341297907
+2026,FedFeRe_adapted,0,iotsim-ip-camera-street,Reporting,5,5,1.0
+2026,FedFeRe_adapted,0,iotsim-ip-camera-street,TCP Scan,2183,2183,1.0
+2026,FedFeRe_adapted,0,iotsim-ip-camera-street,Telnet Brute Force,494,494,1.0
+2026,FedFeRe_adapted,0,iotsim-predictive-maintenance,Benign,7426,4022,0.5416105575006733
+2026,FedFeRe_adapted,0,iotsim-stream-consumer,Benign,18462,1161,0.0628859278518037
+2026,FedFeRe_adapted,1,iotsim-combined-cycle-tls,Benign,182,174,0.9560439560439561
+2026,FedFeRe_adapted,1,iotsim-ip-camera-museum,Benign,115084,4024,0.034965764137499564
+2026,FedFeRe_adapted,1,iotsim-ip-camera-museum,Ingress Tool Transfer,3,3,1.0
+2026,FedFeRe_adapted,1,iotsim-ip-camera-museum,Merlin C&C Communication,183,183,1.0
+2026,FedFeRe_adapted,1,iotsim-ip-camera-museum,Merlin ICMP Flooding,216,216,1.0
+2026,FedFeRe_adapted,1,iotsim-ip-camera-museum,Merlin TCP Flooding,423,423,1.0
+2026,FedFeRe_adapted,1,iotsim-ip-camera-museum,Merlin UDP Flooding,100,100,1.0
+2026,FedFeRe_adapted,1,iotsim-ip-camera-museum,Mirai C&C Communication,10,10,1.0
+2026,FedFeRe_adapted,1,iotsim-ip-camera-museum,Mirai GRE Flooding,32694,32694,1.0
+2026,FedFeRe_adapted,1,iotsim-ip-camera-museum,Mirai TCP Flooding,34293,34293,1.0
+2026,FedFeRe_adapted,1,iotsim-ip-camera-museum,Mirai UDP Flooding,49883,33267,0.6669005472806366
+2026,FedFeRe_adapted,1,iotsim-ip-camera-museum,TCP Scan,433,433,1.0
+2026,FedFeRe_adapted,1,iotsim-ip-camera-museum,Telnet Brute Force,490,490,1.0
+2026,FedFeRe_adapted,1,iotsim-ip-camera-street,Benign,92270,2695,0.029207759835266068
+2026,FedFeRe_adapted,1,iotsim-ip-camera-street,File Download,24,24,1.0
+2026,FedFeRe_adapted,1,iotsim-ip-camera-street,Ingress Tool Transfer,78,78,1.0
+2026,FedFeRe_adapted,1,iotsim-ip-camera-street,Merlin ICMP Flooding,213,213,1.0
+2026,FedFeRe_adapted,1,iotsim-ip-camera-street,Merlin TCP Flooding,413,413,1.0
+2026,FedFeRe_adapted,1,iotsim-ip-camera-street,Merlin UDP Flooding,103,103,1.0
+2026,FedFeRe_adapted,1,iotsim-ip-camera-street,Mirai GRE Flooding,7390,7390,1.0
+2026,FedFeRe_adapted,1,iotsim-ip-camera-street,Mirai TCP Flooding,11554,11554,1.0
+2026,FedFeRe_adapted,1,iotsim-ip-camera-street,Mirai UDP Flooding,10463,6755,0.6456083341297907
+2026,FedFeRe_adapted,1,iotsim-ip-camera-street,Reporting,5,5,1.0
+2026,FedFeRe_adapted,1,iotsim-ip-camera-street,TCP Scan,2183,2183,1.0
+2026,FedFeRe_adapted,1,iotsim-ip-camera-street,Telnet Brute Force,494,494,1.0
+2026,FedFeRe_adapted,1,iotsim-predictive-maintenance,Benign,7426,4022,0.5416105575006733
+2026,FedFeRe_adapted,1,iotsim-stream-consumer,Benign,18462,1161,0.0628859278518037
+2026,FedFeRe_adapted,2,iotsim-combined-cycle-tls,Benign,182,174,0.9560439560439561
+2026,FedFeRe_adapted,2,iotsim-ip-camera-museum,Benign,115084,4024,0.034965764137499564
+2026,FedFeRe_adapted,2,iotsim-ip-camera-museum,Ingress Tool Transfer,3,3,1.0
+2026,FedFeRe_adapted,2,iotsim-ip-camera-museum,Merlin C&C Communication,183,183,1.0
+2026,FedFeRe_adapted,2,iotsim-ip-camera-museum,Merlin ICMP Flooding,216,216,1.0
+2026,FedFeRe_adapted,2,iotsim-ip-camera-museum,Merlin TCP Flooding,423,423,1.0
+2026,FedFeRe_adapted,2,iotsim-ip-camera-museum,Merlin UDP Flooding,100,100,1.0
+2026,FedFeRe_adapted,2,iotsim-ip-camera-museum,Mirai C&C Communication,10,10,1.0
+2026,FedFeRe_adapted,2,iotsim-ip-camera-museum,Mirai GRE Flooding,32694,32694,1.0
+2026,FedFeRe_adapted,2,iotsim-ip-camera-museum,Mirai TCP Flooding,34293,34293,1.0
+2026,FedFeRe_adapted,2,iotsim-ip-camera-museum,Mirai UDP Flooding,49883,33267,0.6669005472806366
+2026,FedFeRe_adapted,2,iotsim-ip-camera-museum,TCP Scan,433,433,1.0
+2026,FedFeRe_adapted,2,iotsim-ip-camera-museum,Telnet Brute Force,490,490,1.0
+2026,FedFeRe_adapted,2,iotsim-ip-camera-street,Benign,92270,2695,0.029207759835266068
+2026,FedFeRe_adapted,2,iotsim-ip-camera-street,File Download,24,24,1.0
+2026,FedFeRe_adapted,2,iotsim-ip-camera-street,Ingress Tool Transfer,78,78,1.0
+2026,FedFeRe_adapted,2,iotsim-ip-camera-street,Merlin ICMP Flooding,213,213,1.0
+2026,FedFeRe_adapted,2,iotsim-ip-camera-street,Merlin TCP Flooding,413,413,1.0
+2026,FedFeRe_adapted,2,iotsim-ip-camera-street,Merlin UDP Flooding,103,103,1.0
+2026,FedFeRe_adapted,2,iotsim-ip-camera-street,Mirai GRE Flooding,7390,7390,1.0
+2026,FedFeRe_adapted,2,iotsim-ip-camera-street,Mirai TCP Flooding,11554,11554,1.0
+2026,FedFeRe_adapted,2,iotsim-ip-camera-street,Mirai UDP Flooding,10463,6755,0.6456083341297907
+2026,FedFeRe_adapted,2,iotsim-ip-camera-street,Reporting,5,5,1.0
+2026,FedFeRe_adapted,2,iotsim-ip-camera-street,TCP Scan,2183,2183,1.0
+2026,FedFeRe_adapted,2,iotsim-ip-camera-street,Telnet Brute Force,494,494,1.0
+2026,FedFeRe_adapted,2,iotsim-predictive-maintenance,Benign,7426,4022,0.5416105575006733
+2026,FedFeRe_adapted,2,iotsim-stream-consumer,Benign,18462,1161,0.0628859278518037
+2026,FedFeRe_capped,0,iotsim-combined-cycle-tls,Benign,182,174,0.9560439560439561
+2026,FedFeRe_capped,0,iotsim-ip-camera-museum,Benign,115084,1061,0.00921935282054847
+2026,FedFeRe_capped,0,iotsim-ip-camera-museum,Ingress Tool Transfer,3,3,1.0
+2026,FedFeRe_capped,0,iotsim-ip-camera-museum,Merlin C&C Communication,183,183,1.0
+2026,FedFeRe_capped,0,iotsim-ip-camera-museum,Merlin ICMP Flooding,216,216,1.0
+2026,FedFeRe_capped,0,iotsim-ip-camera-museum,Merlin TCP Flooding,423,423,1.0
+2026,FedFeRe_capped,0,iotsim-ip-camera-museum,Merlin UDP Flooding,100,100,1.0
+2026,FedFeRe_capped,0,iotsim-ip-camera-museum,Mirai C&C Communication,10,10,1.0
+2026,FedFeRe_capped,0,iotsim-ip-camera-museum,Mirai GRE Flooding,32694,32694,1.0
+2026,FedFeRe_capped,0,iotsim-ip-camera-museum,Mirai TCP Flooding,34293,34293,1.0
+2026,FedFeRe_capped,0,iotsim-ip-camera-museum,Mirai UDP Flooding,49883,49883,1.0
+2026,FedFeRe_capped,0,iotsim-ip-camera-museum,TCP Scan,433,433,1.0
+2026,FedFeRe_capped,0,iotsim-ip-camera-museum,Telnet Brute Force,490,490,1.0
+2026,FedFeRe_capped,0,iotsim-ip-camera-street,Benign,92270,699,0.007575593367291644
+2026,FedFeRe_capped,0,iotsim-ip-camera-street,File Download,24,24,1.0
+2026,FedFeRe_capped,0,iotsim-ip-camera-street,Ingress Tool Transfer,78,78,1.0
+2026,FedFeRe_capped,0,iotsim-ip-camera-street,Merlin ICMP Flooding,213,213,1.0
+2026,FedFeRe_capped,0,iotsim-ip-camera-street,Merlin TCP Flooding,413,413,1.0
+2026,FedFeRe_capped,0,iotsim-ip-camera-street,Merlin UDP Flooding,103,103,1.0
+2026,FedFeRe_capped,0,iotsim-ip-camera-street,Mirai GRE Flooding,7390,7390,1.0
+2026,FedFeRe_capped,0,iotsim-ip-camera-street,Mirai TCP Flooding,11554,11535,0.9983555478622123
+2026,FedFeRe_capped,0,iotsim-ip-camera-street,Mirai UDP Flooding,10463,10463,1.0
+2026,FedFeRe_capped,0,iotsim-ip-camera-street,Reporting,5,5,1.0
+2026,FedFeRe_capped,0,iotsim-ip-camera-street,TCP Scan,2183,2183,1.0
+2026,FedFeRe_capped,0,iotsim-ip-camera-street,Telnet Brute Force,494,494,1.0
+2026,FedFeRe_capped,0,iotsim-predictive-maintenance,Benign,7426,6266,0.8437920818744951
+2026,FedFeRe_capped,0,iotsim-stream-consumer,Benign,18462,344,0.018632867511645543
+2026,FedFeRe_capped,1,iotsim-combined-cycle-tls,Benign,182,174,0.9560439560439561
+2026,FedFeRe_capped,1,iotsim-ip-camera-museum,Benign,115084,237,0.0020593653331479615
+2026,FedFeRe_capped,1,iotsim-ip-camera-museum,Ingress Tool Transfer,3,3,1.0
+2026,FedFeRe_capped,1,iotsim-ip-camera-museum,Merlin C&C Communication,183,183,1.0
+2026,FedFeRe_capped,1,iotsim-ip-camera-museum,Merlin ICMP Flooding,216,216,1.0
+2026,FedFeRe_capped,1,iotsim-ip-camera-museum,Merlin TCP Flooding,423,423,1.0
+2026,FedFeRe_capped,1,iotsim-ip-camera-museum,Merlin UDP Flooding,100,100,1.0
+2026,FedFeRe_capped,1,iotsim-ip-camera-museum,Mirai C&C Communication,10,10,1.0
+2026,FedFeRe_capped,1,iotsim-ip-camera-museum,Mirai GRE Flooding,32694,32694,1.0
+2026,FedFeRe_capped,1,iotsim-ip-camera-museum,Mirai TCP Flooding,34293,34293,1.0
+2026,FedFeRe_capped,1,iotsim-ip-camera-museum,Mirai UDP Flooding,49883,49883,1.0
+2026,FedFeRe_capped,1,iotsim-ip-camera-museum,TCP Scan,433,433,1.0
+2026,FedFeRe_capped,1,iotsim-ip-camera-museum,Telnet Brute Force,490,490,1.0
+2026,FedFeRe_capped,1,iotsim-ip-camera-street,Benign,92270,66,0.0007152920775983526
+2026,FedFeRe_capped,1,iotsim-ip-camera-street,File Download,24,24,1.0
+2026,FedFeRe_capped,1,iotsim-ip-camera-street,Ingress Tool Transfer,78,78,1.0
+2026,FedFeRe_capped,1,iotsim-ip-camera-street,Merlin ICMP Flooding,213,213,1.0
+2026,FedFeRe_capped,1,iotsim-ip-camera-street,Merlin TCP Flooding,413,413,1.0
+2026,FedFeRe_capped,1,iotsim-ip-camera-street,Merlin UDP Flooding,103,103,1.0
+2026,FedFeRe_capped,1,iotsim-ip-camera-street,Mirai GRE Flooding,7390,7390,1.0
+2026,FedFeRe_capped,1,iotsim-ip-camera-street,Mirai TCP Flooding,11554,11554,1.0
+2026,FedFeRe_capped,1,iotsim-ip-camera-street,Mirai UDP Flooding,10463,10463,1.0
+2026,FedFeRe_capped,1,iotsim-ip-camera-street,Reporting,5,5,1.0
+2026,FedFeRe_capped,1,iotsim-ip-camera-street,TCP Scan,2183,2183,1.0
+2026,FedFeRe_capped,1,iotsim-ip-camera-street,Telnet Brute Force,494,494,1.0
+2026,FedFeRe_capped,1,iotsim-predictive-maintenance,Benign,7426,1835,0.2471047670347428
+2026,FedFeRe_capped,1,iotsim-stream-consumer,Benign,18462,150,0.008124796880077998
+2026,FedFeRe_capped,2,iotsim-combined-cycle-tls,Benign,182,173,0.9505494505494505
+2026,FedFeRe_capped,2,iotsim-ip-camera-museum,Benign,115084,799,0.0069427548573216084
+2026,FedFeRe_capped,2,iotsim-ip-camera-museum,Ingress Tool Transfer,3,3,1.0
+2026,FedFeRe_capped,2,iotsim-ip-camera-museum,Merlin C&C Communication,183,183,1.0
+2026,FedFeRe_capped,2,iotsim-ip-camera-museum,Merlin ICMP Flooding,216,216,1.0
+2026,FedFeRe_capped,2,iotsim-ip-camera-museum,Merlin TCP Flooding,423,423,1.0
+2026,FedFeRe_capped,2,iotsim-ip-camera-museum,Merlin UDP Flooding,100,100,1.0
+2026,FedFeRe_capped,2,iotsim-ip-camera-museum,Mirai C&C Communication,10,10,1.0
+2026,FedFeRe_capped,2,iotsim-ip-camera-museum,Mirai GRE Flooding,32694,32694,1.0
+2026,FedFeRe_capped,2,iotsim-ip-camera-museum,Mirai TCP Flooding,34293,34293,1.0
+2026,FedFeRe_capped,2,iotsim-ip-camera-museum,Mirai UDP Flooding,49883,49883,1.0
+2026,FedFeRe_capped,2,iotsim-ip-camera-museum,TCP Scan,433,433,1.0
+2026,FedFeRe_capped,2,iotsim-ip-camera-museum,Telnet Brute Force,490,490,1.0
+2026,FedFeRe_capped,2,iotsim-ip-camera-street,Benign,92270,416,0.00450850764061992
+2026,FedFeRe_capped,2,iotsim-ip-camera-street,File Download,24,24,1.0
+2026,FedFeRe_capped,2,iotsim-ip-camera-street,Ingress Tool Transfer,78,78,1.0
+2026,FedFeRe_capped,2,iotsim-ip-camera-street,Merlin ICMP Flooding,213,213,1.0
+2026,FedFeRe_capped,2,iotsim-ip-camera-street,Merlin TCP Flooding,413,413,1.0
+2026,FedFeRe_capped,2,iotsim-ip-camera-street,Merlin UDP Flooding,103,103,1.0
+2026,FedFeRe_capped,2,iotsim-ip-camera-street,Mirai GRE Flooding,7390,7390,1.0
+2026,FedFeRe_capped,2,iotsim-ip-camera-street,Mirai TCP Flooding,11554,11554,1.0
+2026,FedFeRe_capped,2,iotsim-ip-camera-street,Mirai UDP Flooding,10463,10463,1.0
+2026,FedFeRe_capped,2,iotsim-ip-camera-street,Reporting,5,5,1.0
+2026,FedFeRe_capped,2,iotsim-ip-camera-street,TCP Scan,2183,2183,1.0
+2026,FedFeRe_capped,2,iotsim-ip-camera-street,Telnet Brute Force,494,494,1.0
+2026,FedFeRe_capped,2,iotsim-predictive-maintenance,Benign,7426,1835,0.2471047670347428
+2026,FedFeRe_capped,2,iotsim-stream-consumer,Benign,18462,303,0.016412089697757554

@@ -1,0 +1,37 @@
+{
+  "reference_monitor": {
+    "cpu_util_pct": 3.6,
+    "logical_cores": 10,
+    "cpu_headroom_cores": 9.64,
+    "available_ram_bytes": 4910170112,
+    "total_ram_bytes": 17179869184
+  },
+  "full_model_capacity_rows_s_per_client": 760505.3929121601,
+  "demands": [
+    {
+      "level": "L1",
+      "multiplier": 0.125,
+      "rows_s": 95063.17411402002
+    },
+    {
+      "level": "L2",
+      "multiplier": 0.25,
+      "rows_s": 190126.34822804003
+    },
+    {
+      "level": "L3",
+      "multiplier": 0.5,
+      "rows_s": 380252.69645608007
+    },
+    {
+      "level": "L4",
+      "multiplier": 1.0,
+      "rows_s": 760505.3929121601
+    },
+    {
+      "level": "L5",
+      "multiplier": 1.5,
+      "rows_s": 1140758.0893682402
+    }
+  ]
+}

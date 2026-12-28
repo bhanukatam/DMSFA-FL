@@ -1,0 +1,21 @@
+{
+  "test_files": 26,
+  "sampled_rows": 385103,
+  "eligible_rows": 385072,
+  "seconds": 32.96467774990015,
+  "manifest": {
+    "all_groups_macro_f1.png": "e28441e6c33b86fde2b9ed3aef7ff8cdd6ec85dba4f577057b635beb93a1d951",
+    "SUMMARY.csv": "e8146b59eafa3ecb6a3b2d1ce48dc2090720599b62d9111e420e54a2aef7f73d",
+    "PAIRED.csv": "5ba6d6286be629cad2da50230c1d020bd084b8e8a8bd2f44c130d53b11572705",
+    "features.png": "60374cbbaa6e8305521c720272e196660124055f0db1b4da056235eb3d22e7df",
+    "FILE_AUDIT.csv": "6e49c1fa48c30b9d6e6aa7923bce295b9f46c1f4259c54d653d96780658001aa",
+    "TEST_PROTOCOL.json": "507823121653e9591b4ce331aa6bbadd209c71279ee752948ff194d941eb3000",
+    "LABEL_RECALL.csv": "1e8889334aad3a02933cddd8c14017f95cc8873a770689e110624ca60932f491",
+    "benign_only_fpr.png": "4c09a26c6fb2648d6dd54ac52d73a3167ad4b91b0e3580d277f24ef7417f58d5",
+    "GROUP_METRICS.csv": "2f02a61fe583a081e3b39233173cbda0317a517053f4cacb02df5253dcc133e9",
+    "PER_SEED.csv": "4120ef819c9608233f47e1cd51176dc9e36bb0b5ca5618c37baaad71e213a2e3",
+    "mixed_macro_f1.png": "c057fe50c466a9c87cbd7f4a5316e4d33dfa68edfc86f8ab9ac6485189f5609b",
+    "PROFILE_POOLS.csv": "ca67d6367d5252fd7d65707afcfe6e99ab1a243969589d4a3c9b8c0a6a40470c",
+    "LABEL_COUNTS.csv": "cbc4998e81c2116db16a116caeb829bf4716c9badfd7e47a37806ab0001aa3d2"
+  }
+}
